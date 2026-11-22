@@ -1,0 +1,1241 @@
+@prefix : <http://ecotourism-bali.example.org/ontology#> .
+@prefix ex: <http://ecotourism-bali.example.org/ontology#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix exd: <http://ecotourism-bali.example.org/resource/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <http://schema.org/> .
+@base <http://ecotourism-bali.example.org/ontology> .
+
+<http://ecotourism-bali.example.org/ontology> rdf:type owl:Ontology ;
+                                               rdfs:comment "T-Box untuk asisten AI personalisasi wisata ramah lingkungan di Bali."@id ;
+                                               rdfs:label "Bali Eco-Tourism Ontology"@en ,
+                                                          "Ontologi Eco-Tourism Bali"@id ;
+                                               owl:versionInfo "1.0.0 (Tahap 1)" .
+
+#################################################################
+#    Annotation properties
+#################################################################
+
+###  http://www.w3.org/2001/XMLSchema#maxInclusive
+xsd:maxInclusive rdf:type owl:AnnotationProperty .
+
+
+###  http://www.w3.org/2001/XMLSchema#minInclusive
+xsd:minInclusive rdf:type owl:AnnotationProperty .
+
+
+#################################################################
+#    Datatypes
+#################################################################
+
+###  http://ecotourism-bali.example.org/ontology#RatingValue
+ex:RatingValue rdf:type rdfs:Datatype ;
+               rdfs:comment "Nilai rating 0.0 - 5.0 (0.0 = belum dinilai)."@id .
+
+
+#################################################################
+#    Object Properties
+#################################################################
+
+###  http://ecotourism-bali.example.org/ontology#containsDestination
+ex:containsDestination rdf:type owl:ObjectProperty ;
+                       owl:inverseOf ex:locatedIn ;
+                       rdfs:domain ex:AdministrativeArea ;
+                       rdfs:range ex:TouristDestination ;
+                       rdfs:label "contains destination"@en ,
+                                  "memiliki destinasi"@id .
+
+
+###  http://ecotourism-bali.example.org/ontology#hasCrowdLevel
+ex:hasCrowdLevel rdf:type owl:ObjectProperty ,
+                          owl:FunctionalProperty ;
+                 rdfs:domain ex:TouristDestination ;
+                 rdfs:range ex:CrowdLevel ;
+                 rdfs:label "has crowd level"@en ,
+                            "memiliki tingkat keramaian"@id .
+
+
+###  http://ecotourism-bali.example.org/ontology#hasImpactLevel
+ex:hasImpactLevel rdf:type owl:ObjectProperty ,
+                           owl:FunctionalProperty ;
+                  rdfs:domain ex:EcoActivity ;
+                  rdfs:range ex:ImpactLevel ;
+                  rdfs:label "has impact level"@en ,
+                             "memiliki tingkat dampak"@id .
+
+
+###  http://ecotourism-bali.example.org/ontology#hasPart
+ex:hasPart rdf:type owl:ObjectProperty ;
+           owl:inverseOf ex:isPartOf ;
+           rdfs:domain ex:AdministrativeArea ;
+           rdfs:range ex:AdministrativeArea ;
+           rdfs:label "has part"@en ,
+                      "memiliki bagian"@id .
+
+
+###  http://ecotourism-bali.example.org/ontology#isPartOf
+ex:isPartOf rdf:type owl:ObjectProperty ,
+                     owl:TransitiveProperty ;
+            rdfs:domain ex:AdministrativeArea ;
+            rdfs:range ex:AdministrativeArea ;
+            rdfs:label "bagian dari"@id ,
+                       "is part of"@en .
+
+
+###  http://ecotourism-bali.example.org/ontology#kabupatenKotaOf
+ex:kabupatenKotaOf rdf:type owl:ObjectProperty ;
+                   rdfs:subPropertyOf ex:isPartOf ;
+                   rdfs:domain ex:KabupatenKota ;
+                   rdfs:range ex:Province ;
+                   rdfs:label "kabupaten/kota dari"@id ,
+                              "regency or city of"@en .
+
+
+###  http://ecotourism-bali.example.org/ontology#kecamatanOf
+ex:kecamatanOf rdf:type owl:ObjectProperty ;
+               rdfs:subPropertyOf ex:isPartOf ;
+               rdfs:domain ex:Kecamatan ;
+               rdfs:range ex:KabupatenKota ;
+               rdfs:label "district of"@en ,
+                          "kecamatan dari"@id .
+
+
+###  http://ecotourism-bali.example.org/ontology#locatedIn
+ex:locatedIn rdf:type owl:ObjectProperty ;
+             rdfs:domain ex:TouristDestination ;
+             rdfs:range ex:AdministrativeArea ;
+             owl:propertyChainAxiom ( ex:locatedInKecamatan
+                                      ex:isPartOf
+                                    ) ;
+             rdfs:label "located in"@en ,
+                        "terletak di"@id .
+
+
+###  http://ecotourism-bali.example.org/ontology#locatedInKabupatenKota
+ex:locatedInKabupatenKota rdf:type owl:ObjectProperty ;
+                          rdfs:subPropertyOf ex:locatedIn ;
+                          rdfs:domain ex:TouristDestination ;
+                          rdfs:range ex:KabupatenKota ;
+                          rdfs:label "located in regency or city"@en ,
+                                     "terletak di kabupaten/kota"@id .
+
+
+###  http://ecotourism-bali.example.org/ontology#locatedInKecamatan
+ex:locatedInKecamatan rdf:type owl:ObjectProperty ;
+                      rdfs:subPropertyOf ex:locatedIn ;
+                      rdfs:domain ex:TouristDestination ;
+                      rdfs:range ex:Kecamatan ;
+                      rdfs:label "located in district"@en ,
+                                 "terletak di kecamatan"@id .
+
+
+###  http://ecotourism-bali.example.org/ontology#nearTo
+ex:nearTo rdf:type owl:ObjectProperty ,
+                   owl:SymmetricProperty ;
+          rdfs:domain ex:TouristDestination ;
+          rdfs:range ex:TouristDestination ;
+          rdfs:label "dekat dengan"@id ,
+                     "near to"@en .
+
+
+###  http://ecotourism-bali.example.org/ontology#offersActivity
+ex:offersActivity rdf:type owl:ObjectProperty ;
+                  rdfs:domain ex:TouristDestination ;
+                  rdfs:range ex:EcoActivity ;
+                  rdfs:label "menawarkan aktivitas"@id ,
+                             "offers activity"@en .
+
+
+###  http://ecotourism-bali.example.org/ontology#preferredArea
+ex:preferredArea rdf:type owl:ObjectProperty ;
+                 rdfs:domain ex:TravelerProfile ;
+                 rdfs:range ex:AdministrativeArea ;
+                 rdfs:label "preferred area"@en ,
+                            "wilayah pilihan"@id .
+
+
+###  http://ecotourism-bali.example.org/ontology#prefersActivity
+ex:prefersActivity rdf:type owl:ObjectProperty ;
+                   rdfs:domain ex:TravelerProfile ;
+                   rdfs:range ex:EcoActivity ;
+                   rdfs:label "menyukai aktivitas"@id ,
+                              "prefers activity"@en .
+
+
+###  http://ecotourism-bali.example.org/ontology#prefersCrowdLevel
+ex:prefersCrowdLevel rdf:type owl:ObjectProperty ;
+                     rdfs:domain ex:TravelerProfile ;
+                     rdfs:range ex:CrowdLevel ;
+                     rdfs:label "menyukai tingkat keramaian"@id ,
+                                "prefers crowd level"@en .
+
+
+###  http://ecotourism-bali.example.org/ontology#recommendedFor
+ex:recommendedFor rdf:type owl:ObjectProperty ;
+                  rdfs:subPropertyOf ex:suitableFor ;
+                  rdfs:domain ex:TouristDestination ;
+                  rdfs:range ex:TravelerProfile ;
+                  rdfs:label "direkomendasikan untuk"@id ,
+                             "recommended for"@en .
+
+
+###  http://ecotourism-bali.example.org/ontology#suitableFor
+ex:suitableFor rdf:type owl:ObjectProperty ;
+               rdfs:domain ex:TouristDestination ;
+               rdfs:range ex:TravelerProfile ;
+               rdfs:label "cocok untuk"@id ,
+                          "suitable for"@en .
+
+
+#################################################################
+#    Data properties
+#################################################################
+
+###  http://ecotourism-bali.example.org/ontology#categoryLabel
+ex:categoryLabel rdf:type owl:DatatypeProperty ,
+                          owl:FunctionalProperty ;
+                 rdfs:domain ex:TouristDestination ;
+                 rdfs:range xsd:string ;
+                 rdfs:label "kategori asli dataset"@id ,
+                            "original dataset category"@en .
+
+
+###  http://ecotourism-bali.example.org/ontology#destinationId
+ex:destinationId rdf:type owl:DatatypeProperty ,
+                          owl:FunctionalProperty ;
+                 rdfs:domain ex:TouristDestination ;
+                 rdfs:range xsd:string ;
+                 rdfs:label "ID destinasi"@id ,
+                            "destination id"@en .
+
+
+###  http://ecotourism-bali.example.org/ontology#ecoScore
+ex:ecoScore rdf:type owl:DatatypeProperty ,
+                     owl:FunctionalProperty ;
+            rdfs:domain ex:TouristDestination ;
+            rdfs:range xsd:decimal ;
+            rdfs:comment "Skor 0-100 turunan (dihitung di Tahap 4/5) dari keramaian, dampak aktivitas, dan rating."@id ;
+            rdfs:label "eco score"@en ,
+                       "skor eco"@id .
+
+
+###  http://ecotourism-bali.example.org/ontology#googleMapsUrl
+ex:googleMapsUrl rdf:type owl:DatatypeProperty ,
+                          owl:FunctionalProperty ;
+                 rdfs:domain ex:TouristDestination ;
+                 rdfs:range xsd:anyURI ;
+                 rdfs:label "Google Maps URL"@en ,
+                            "tautan Google Maps"@id .
+
+
+###  http://ecotourism-bali.example.org/ontology#imageUrl
+ex:imageUrl rdf:type owl:DatatypeProperty ;
+            rdfs:subPropertyOf schema:image ;
+            rdfs:domain ex:TouristDestination ;
+            rdfs:range xsd:anyURI ;
+            rdfs:label "image URL"@en ,
+                       "tautan gambar"@id .
+
+
+###  http://ecotourism-bali.example.org/ontology#latitude
+ex:latitude rdf:type owl:DatatypeProperty ;
+            rdfs:subPropertyOf schema:latitude ;
+            rdf:type owl:FunctionalProperty ;
+            rdfs:domain ex:TouristDestination ;
+            rdfs:range xsd:decimal ;
+            rdfs:label "latitude"@en ,
+                       "lintang"@id .
+
+
+###  http://ecotourism-bali.example.org/ontology#longitude
+ex:longitude rdf:type owl:DatatypeProperty ;
+             rdfs:subPropertyOf schema:longitude ;
+             rdf:type owl:FunctionalProperty ;
+             rdfs:domain ex:TouristDestination ;
+             rdfs:range xsd:decimal ;
+             rdfs:label "bujur"@id ,
+                        "longitude"@en .
+
+
+###  http://ecotourism-bali.example.org/ontology#rating
+ex:rating rdf:type owl:DatatypeProperty ,
+                   owl:FunctionalProperty ;
+          rdfs:domain ex:TouristDestination ;
+          rdfs:range ex:RatingValue ;
+          rdfs:label "rating"@en ,
+                     "rating"@id .
+
+
+###  http://ecotourism-bali.example.org/ontology#ratingCount
+ex:ratingCount rdf:type owl:DatatypeProperty ,
+                        owl:FunctionalProperty ;
+               rdfs:domain ex:TouristDestination ;
+               rdfs:range xsd:nonNegativeInteger ;
+               rdfs:label "jumlah rating"@id ,
+                          "rating count"@en .
+
+
+###  http://ecotourism-bali.example.org/ontology#search_terms
+ex:search_terms rdf:type owl:DatatypeProperty ;
+                rdfs:domain ex:EcoTourismEntity ;
+                rdfs:range xsd:string ;
+                rdfs:comment "Sinonim/variasi istilah (ID & EN) untuk Entity Resolution SBERT di Tahap 2."@id ;
+                rdfs:label "istilah pencarian"@id ,
+                           "search terms"@en .
+
+
+###  http://schema.org/image
+schema:image rdf:type owl:DatatypeProperty .
+
+
+###  http://schema.org/latitude
+schema:latitude rdf:type owl:DatatypeProperty .
+
+
+###  http://schema.org/longitude
+schema:longitude rdf:type owl:DatatypeProperty .
+
+
+#################################################################
+#    Classes
+#################################################################
+
+###  http://ecotourism-bali.example.org/ontology#AdministrativeArea
+ex:AdministrativeArea rdf:type owl:Class ;
+                      rdfs:subClassOf ex:EcoTourismEntity ;
+                      rdfs:label "Administrative Area"@en ,
+                                 "Wilayah Administratif"@id .
+
+
+###  http://ecotourism-bali.example.org/ontology#AdventureActivity
+ex:AdventureActivity rdf:type owl:Class ;
+                     rdfs:subClassOf ex:EcoActivity ;
+                     rdfs:label "Adventure Activity"@en ,
+                                "Aktivitas Petualangan"@id .
+
+
+###  http://ecotourism-bali.example.org/ontology#AdventureSeeker
+ex:AdventureSeeker rdf:type owl:Class ;
+                   rdfs:subClassOf ex:TravelerProfile .
+
+
+###  http://ecotourism-bali.example.org/ontology#AdventureSite
+ex:AdventureSite rdf:type owl:Class ;
+                 rdfs:subClassOf ex:RecreationalDestination .
+
+
+###  http://ecotourism-bali.example.org/ontology#Beach
+ex:Beach rdf:type owl:Class ;
+         rdfs:subClassOf ex:NaturalDestination .
+
+
+###  http://ecotourism-bali.example.org/ontology#City
+ex:City rdf:type owl:Class ;
+        rdfs:subClassOf ex:KabupatenKota ;
+        owl:disjointWith ex:Regency ;
+        rdfs:label "City"@en ,
+                   "Kota"@id .
+
+
+###  http://ecotourism-bali.example.org/ontology#CrowdLevel
+ex:CrowdLevel rdf:type owl:Class ;
+              rdfs:subClassOf ex:EcoTourismEntity ;
+              rdfs:comment "Diturunkan dari jumlah_rating sebagai proksi popularitas/kepadatan pengunjung."@id ;
+              rdfs:label "Crowd Level"@en ,
+                         "Tingkat Keramaian"@id .
+
+
+###  http://ecotourism-bali.example.org/ontology#CulturalActivity
+ex:CulturalActivity rdf:type owl:Class ;
+                    rdfs:subClassOf ex:EcoActivity ;
+                    rdfs:label "Aktivitas Budaya"@id ,
+                               "Cultural Activity"@en .
+
+
+###  http://ecotourism-bali.example.org/ontology#CulturalDestination
+ex:CulturalDestination rdf:type owl:Class ;
+                       rdfs:subClassOf ex:TouristDestination ;
+                       rdfs:comment "Padanan kategori dataset 'Budaya'."@id ;
+                       rdfs:label "Cultural Destination"@en ,
+                                  "Destinasi Budaya"@id .
+
+
+###  http://ecotourism-bali.example.org/ontology#CultureEnthusiast
+ex:CultureEnthusiast rdf:type owl:Class ;
+                     rdfs:subClassOf ex:TravelerProfile .
+
+
+###  http://ecotourism-bali.example.org/ontology#EcoActivity
+ex:EcoActivity rdf:type owl:Class ;
+               rdfs:subClassOf ex:EcoTourismEntity ;
+               rdfs:label "Aktivitas Wisata"@id ,
+                          "Tourism Activity"@en .
+
+
+###  http://ecotourism-bali.example.org/ontology#EcoFriendlyDestination
+ex:EcoFriendlyDestination rdf:type owl:Class ;
+                          rdfs:subClassOf ex:EcoStatus ;
+                          rdfs:comment "Disimpulkan (SWRL): tidak sangat ramai DAN menawarkan aktivitas berdampak rendah."@id ;
+                          rdfs:label "Destinasi Ramah Lingkungan"@id ,
+                                     "Eco-Friendly Destination"@en .
+
+
+###  http://ecotourism-bali.example.org/ontology#EcoStatus
+ex:EcoStatus rdf:type owl:Class ;
+             rdfs:subClassOf ex:TouristDestination ;
+             rdfs:comment "Induk dari kelas status yang disimpulkan secara otomatis oleh reasoner."@id ;
+             rdfs:label "Destination Eco Status"@en ,
+                        "Status Eco Destinasi"@id .
+
+
+###  http://ecotourism-bali.example.org/ontology#EcoTourismEntity
+ex:EcoTourismEntity rdf:type owl:Class ;
+                    rdfs:subClassOf owl:Thing ;
+                    rdfs:comment "Kelas akar tunggal untuk seluruh konsep domain."@id ;
+                    rdfs:label "Eco-Tourism Entity"@en ,
+                               "Entitas Eco-Tourism"@id .
+
+
+###  http://ecotourism-bali.example.org/ontology#FamilyTraveler
+ex:FamilyTraveler rdf:type owl:Class ;
+                  rdfs:subClassOf ex:TravelerProfile .
+
+
+###  http://ecotourism-bali.example.org/ontology#ForestAndMangrove
+ex:ForestAndMangrove rdf:type owl:Class ;
+                     rdfs:subClassOf ex:NaturalDestination .
+
+
+###  http://ecotourism-bali.example.org/ontology#GeneralDestination
+ex:GeneralDestination rdf:type owl:Class ;
+                      rdfs:subClassOf ex:TouristDestination ;
+                      rdfs:comment "Padanan kategori dataset 'Umum' (tidak spesifik)."@id ;
+                      rdfs:label "Destinasi Umum"@id ,
+                                 "General Destination"@en .
+
+
+###  http://ecotourism-bali.example.org/ontology#HiddenGemDestination
+ex:HiddenGemDestination rdf:type owl:Class ;
+                        rdfs:subClassOf ex:EcoStatus ;
+                        rdfs:comment "Disimpulkan (SWRL): sepi DAN rating tinggi - alternatif untuk mengurangi tekanan ke destinasi populer."@id ;
+                        rdfs:label "Hidden Gem Destination"@en ,
+                                   "Permata Tersembunyi"@id .
+
+
+###  http://ecotourism-bali.example.org/ontology#HighCrowdDestination
+ex:HighCrowdDestination rdf:type owl:Class ;
+                        owl:equivalentClass [ rdf:type owl:Restriction ;
+                                              owl:onProperty ex:hasCrowdLevel ;
+                                              owl:hasValue ex:HighCrowd
+                                            ] ;
+                        rdfs:subClassOf ex:EcoStatus ;
+                        rdfs:label "Destinasi Sangat Ramai"@id ,
+                                   "High Crowd Destination"@en .
+
+
+###  http://ecotourism-bali.example.org/ontology#HighImpactActivity
+ex:HighImpactActivity rdf:type owl:Class ;
+                      owl:equivalentClass [ rdf:type owl:Restriction ;
+                                            owl:onProperty ex:hasImpactLevel ;
+                                            owl:hasValue ex:HighImpact
+                                          ] ;
+                      rdfs:subClassOf ex:EcoActivity ;
+                      rdfs:label "Aktivitas Dampak Tinggi"@id ,
+                                 "High Impact Activity"@en .
+
+
+###  http://ecotourism-bali.example.org/ontology#HotSpring
+ex:HotSpring rdf:type owl:Class ;
+             rdfs:subClassOf ex:NaturalDestination .
+
+
+###  http://ecotourism-bali.example.org/ontology#ImpactLevel
+ex:ImpactLevel rdf:type owl:Class ;
+               rdfs:subClassOf ex:EcoTourismEntity ;
+               rdfs:label "Environmental Impact Level"@en ,
+                          "Tingkat Dampak Lingkungan"@id .
+
+
+###  http://ecotourism-bali.example.org/ontology#KabupatenKota
+ex:KabupatenKota rdf:type owl:Class ;
+                 rdfs:subClassOf ex:AdministrativeArea .
+
+
+###  http://ecotourism-bali.example.org/ontology#Kecamatan
+ex:Kecamatan rdf:type owl:Class ;
+             rdfs:subClassOf ex:AdministrativeArea .
+
+
+###  http://ecotourism-bali.example.org/ontology#Lake
+ex:Lake rdf:type owl:Class ;
+        rdfs:subClassOf ex:NaturalDestination .
+
+
+###  http://ecotourism-bali.example.org/ontology#LeisureActivity
+ex:LeisureActivity rdf:type owl:Class ;
+                   rdfs:subClassOf ex:EcoActivity ;
+                   rdfs:label "Aktivitas Santai"@id ,
+                              "Leisure Activity"@en .
+
+
+###  http://ecotourism-bali.example.org/ontology#LowCrowdDestination
+ex:LowCrowdDestination rdf:type owl:Class ;
+                       owl:equivalentClass [ rdf:type owl:Restriction ;
+                                             owl:onProperty ex:hasCrowdLevel ;
+                                             owl:hasValue ex:LowCrowd
+                                           ] ;
+                       rdfs:subClassOf ex:EcoStatus ;
+                       rdfs:label "Destinasi Sepi"@id ,
+                                  "Low Crowd Destination"@en .
+
+
+###  http://ecotourism-bali.example.org/ontology#LowImpactActivity
+ex:LowImpactActivity rdf:type owl:Class ;
+                     owl:equivalentClass [ rdf:type owl:Restriction ;
+                                           owl:onProperty ex:hasImpactLevel ;
+                                           owl:hasValue ex:LowImpact
+                                         ] ;
+                     rdfs:subClassOf ex:EcoActivity ;
+                     rdfs:label "Aktivitas Dampak Rendah"@id ,
+                                "Low Impact Activity"@en .
+
+
+###  http://ecotourism-bali.example.org/ontology#Monument
+ex:Monument rdf:type owl:Class ;
+            rdfs:subClassOf ex:CulturalDestination .
+
+
+###  http://ecotourism-bali.example.org/ontology#MountainAndHill
+ex:MountainAndHill rdf:type owl:Class ;
+                   rdfs:subClassOf ex:NaturalDestination .
+
+
+###  http://ecotourism-bali.example.org/ontology#Museum
+ex:Museum rdf:type owl:Class ;
+          rdfs:subClassOf ex:CulturalDestination .
+
+
+###  http://ecotourism-bali.example.org/ontology#NaturalDestination
+ex:NaturalDestination rdf:type owl:Class ;
+                      rdfs:subClassOf ex:TouristDestination ;
+                      rdfs:comment "Padanan kategori dataset 'Alam'."@id ;
+                      rdfs:label "Destinasi Alam"@id ,
+                                 "Natural Destination"@en .
+
+
+###  http://ecotourism-bali.example.org/ontology#NatureActivity
+ex:NatureActivity rdf:type owl:Class ;
+                  rdfs:subClassOf ex:EcoActivity ;
+                  rdfs:label "Aktivitas Alam"@id ,
+                             "Nature Activity"@en .
+
+
+###  http://ecotourism-bali.example.org/ontology#NatureLover
+ex:NatureLover rdf:type owl:Class ;
+               rdfs:subClassOf ex:TravelerProfile .
+
+
+###  http://ecotourism-bali.example.org/ontology#OvertourismRiskDestination
+ex:OvertourismRiskDestination rdf:type owl:Class ;
+                              rdfs:subClassOf ex:EcoStatus ;
+                              rdfs:comment "Disimpulkan (SWRL): sangat ramai DAN menawarkan aktivitas berdampak tinggi."@id ;
+                              rdfs:label "Destinasi Berisiko Overtourism"@id ,
+                                         "Overtourism Risk Destination"@en .
+
+
+###  http://ecotourism-bali.example.org/ontology#PalaceAndHeritage
+ex:PalaceAndHeritage rdf:type owl:Class ;
+                     rdfs:subClassOf ex:CulturalDestination .
+
+
+###  http://ecotourism-bali.example.org/ontology#Province
+ex:Province rdf:type owl:Class ;
+            rdfs:subClassOf ex:AdministrativeArea .
+
+
+###  http://ecotourism-bali.example.org/ontology#RecommendedEcoDestination
+ex:RecommendedEcoDestination rdf:type owl:Class ;
+                             rdfs:subClassOf ex:EcoStatus ;
+                             rdfs:comment "Disimpulkan (SWRL): cocok dengan profil wisatawan dan lolos kriteria ramah lingkungan."@id ;
+                             rdfs:label "Destinasi Rekomendasi Eco"@id ,
+                                        "Recommended Eco Destination"@en .
+
+
+###  http://ecotourism-bali.example.org/ontology#RecreationalDestination
+ex:RecreationalDestination rdf:type owl:Class ;
+                           rdfs:subClassOf ex:TouristDestination ;
+                           rdfs:comment "Padanan kategori dataset 'Rekreasi'."@id ;
+                           rdfs:label "Destinasi Rekreasi"@id ,
+                                      "Recreational Destination"@en .
+
+
+###  http://ecotourism-bali.example.org/ontology#RecreationalPark
+ex:RecreationalPark rdf:type owl:Class ;
+                    rdfs:subClassOf ex:RecreationalDestination .
+
+
+###  http://ecotourism-bali.example.org/ontology#Regency
+ex:Regency rdf:type owl:Class ;
+           rdfs:subClassOf ex:KabupatenKota ;
+           rdfs:label "Kabupaten"@id ,
+                      "Regency"@en .
+
+
+###  http://ecotourism-bali.example.org/ontology#RiceTerrace
+ex:RiceTerrace rdf:type owl:Class ;
+               rdfs:subClassOf ex:NaturalDestination .
+
+
+###  http://ecotourism-bali.example.org/ontology#Temple
+ex:Temple rdf:type owl:Class ;
+          rdfs:subClassOf ex:CulturalDestination .
+
+
+###  http://ecotourism-bali.example.org/ontology#TouristDestination
+ex:TouristDestination rdf:type owl:Class ;
+                      rdfs:subClassOf ex:EcoTourismEntity ,
+                                      schema:TouristAttraction ;
+                      rdfs:comment "Tempat wisata di Bali (satu baris dataset = satu individu)."@id ;
+                      rdfs:label "Destinasi Wisata"@id ,
+                                 "Tourist Destination"@en .
+
+
+###  http://ecotourism-bali.example.org/ontology#TraditionalVillage
+ex:TraditionalVillage rdf:type owl:Class ;
+                      rdfs:subClassOf ex:CulturalDestination .
+
+
+###  http://ecotourism-bali.example.org/ontology#TravelerProfile
+ex:TravelerProfile rdf:type owl:Class ;
+                   rdfs:subClassOf ex:EcoTourismEntity ;
+                   rdfs:label "Profil Wisatawan"@id ,
+                              "Traveler Profile"@en .
+
+
+###  http://ecotourism-bali.example.org/ontology#Waterfall
+ex:Waterfall rdf:type owl:Class ;
+             rdfs:subClassOf ex:NaturalDestination .
+
+
+###  http://schema.org/TouristAttraction
+schema:TouristAttraction rdf:type owl:Class .
+
+
+#################################################################
+#    Individuals
+#################################################################
+
+###  http://ecotourism-bali.example.org/ontology#ATVRide
+ex:ATVRide rdf:type owl:NamedIndividual ,
+                    ex:AdventureActivity ;
+           ex:hasImpactLevel ex:HighImpact ;
+           ex:search_terms "atv" ,
+                           "motor trail" ,
+                           "offroad" ,
+                           "quad bike" ;
+           rdfs:label "ATV"@en .
+
+
+###  http://ecotourism-bali.example.org/ontology#AdventureSeeker
+ex:AdventureSeeker rdf:type owl:NamedIndividual ;
+                   ex:search_terms "adrenalin" ,
+                                   "adventure" ,
+                                   "ekstrem" ,
+                                   "petualang" .
+
+
+###  http://ecotourism-bali.example.org/ontology#AdventureSite
+ex:AdventureSite rdf:type owl:NamedIndividual ;
+                 ex:search_terms "adventure" ,
+                                 "atv" ,
+                                 "ayunan" ,
+                                 "camping" ,
+                                 "flying fox" ,
+                                 "jeep" ,
+                                 "outbound" ,
+                                 "petualangan" ,
+                                 "rafting" ,
+                                 "swing" ,
+                                 "trekking" .
+
+
+###  http://ecotourism-bali.example.org/ontology#Beach
+ex:Beach rdf:type owl:NamedIndividual ;
+         ex:search_terms "bay" ,
+                         "beach" ,
+                         "cape" ,
+                         "coast" ,
+                         "pantai" ,
+                         "pesisir" ,
+                         "tanjung" ,
+                         "teluk" .
+
+
+###  http://ecotourism-bali.example.org/ontology#BirdWatching
+ex:BirdWatching rdf:type owl:NamedIndividual ,
+                         ex:NatureActivity ;
+                ex:hasImpactLevel ex:LowImpact ;
+                ex:search_terms "bird watching" ,
+                                "birding" ,
+                                "pengamatan burung" ;
+                rdfs:label "Bird watching"@en ,
+                           "Pengamatan burung"@id .
+
+
+###  http://ecotourism-bali.example.org/ontology#Camping
+ex:Camping rdf:type owl:NamedIndividual ,
+                    ex:AdventureActivity ;
+           ex:hasImpactLevel ex:ModerateImpact ;
+           ex:search_terms "berkemah" ,
+                           "camp" ,
+                           "camping" ,
+                           "glamping" ;
+           rdfs:label "Berkemah"@id ,
+                      "Camping"@en .
+
+
+###  http://ecotourism-bali.example.org/ontology#CulturalPerformance
+ex:CulturalPerformance rdf:type owl:NamedIndividual ,
+                                ex:CulturalActivity ;
+                       ex:hasImpactLevel ex:LowImpact ;
+                       ex:search_terms "barong" ,
+                                       "dance" ,
+                                       "kecak" ,
+                                       "legong" ,
+                                       "performance" ,
+                                       "pertunjukan" ,
+                                       "tari" ;
+                       rdfs:label "Cultural performance"@en ,
+                                  "Pertunjukan budaya"@id .
+
+
+###  http://ecotourism-bali.example.org/ontology#CultureEnthusiast
+ex:CultureEnthusiast rdf:type owl:NamedIndividual ;
+                     ex:search_terms "budaya" ,
+                                     "culture lover" ,
+                                     "heritage" ,
+                                     "pecinta budaya" ,
+                                     "sejarah" .
+
+
+###  http://ecotourism-bali.example.org/ontology#Cycling
+ex:Cycling rdf:type owl:NamedIndividual ,
+                    ex:LeisureActivity ;
+           ex:hasImpactLevel ex:LowImpact ;
+           ex:search_terms "bersepeda" ,
+                           "bike" ,
+                           "cycling" ,
+                           "jogging track" ,
+                           "sepeda" ;
+           rdfs:label "Bersepeda"@id ,
+                      "Cycling"@en .
+
+
+###  http://ecotourism-bali.example.org/ontology#Diving
+ex:Diving rdf:type owl:NamedIndividual ,
+                   ex:NatureActivity ;
+          ex:hasImpactLevel ex:ModerateImpact ;
+          ex:search_terms "diving" ,
+                          "menyelam" ,
+                          "selam" ;
+          rdfs:label "Diving"@en ,
+                     "Menyelam"@id .
+
+
+###  http://ecotourism-bali.example.org/ontology#DolphinWatching
+ex:DolphinWatching rdf:type owl:NamedIndividual ,
+                            ex:NatureActivity ;
+                   ex:hasImpactLevel ex:ModerateImpact ;
+                   ex:search_terms "dolphin" ,
+                                   "dolphin watching" ,
+                                   "lumba lumba" ,
+                                   "lumba-lumba" ;
+                   rdfs:label "Dolphin watching"@en ,
+                              "Melihat lumba-lumba"@id .
+
+
+###  http://ecotourism-bali.example.org/ontology#FamilyTraveler
+ex:FamilyTraveler rdf:type owl:NamedIndividual ;
+                  ex:search_terms "anak" ,
+                                  "family" ,
+                                  "keluarga" ,
+                                  "kids" ,
+                                  "santai" .
+
+
+###  http://ecotourism-bali.example.org/ontology#Farmstay
+ex:Farmstay rdf:type owl:NamedIndividual ,
+                     ex:LeisureActivity ;
+            ex:hasImpactLevel ex:LowImpact ;
+            ex:search_terms "agrowisata" ,
+                            "farmstay" ,
+                            "homestay" ,
+                            "petik buah" ,
+                            "strawberry" ;
+            rdfs:label "Farmstay"@en ,
+                       "Menginap di desa/kebun"@id .
+
+
+###  http://ecotourism-bali.example.org/ontology#ForestAndMangrove
+ex:ForestAndMangrove rdf:type owl:NamedIndividual ;
+                     ex:search_terms "bakau" ,
+                                     "bamboo forest" ,
+                                     "cagar alam" ,
+                                     "forest" ,
+                                     "hutan" ,
+                                     "hutan bambu" ,
+                                     "mangrove" ,
+                                     "national park" ,
+                                     "taman nasional" .
+
+
+###  http://ecotourism-bali.example.org/ontology#HighCrowd
+ex:HighCrowd rdf:type owl:NamedIndividual ,
+                      ex:CrowdLevel ;
+             ex:search_terms "crowded" ,
+                             "high crowd" ,
+                             "overtourism" ,
+                             "padat" ,
+                             "populer" ,
+                             "ramai" ;
+             rdfs:label "High crowd"@en ,
+                        "Sangat ramai"@id .
+
+
+###  http://ecotourism-bali.example.org/ontology#HighImpact
+ex:HighImpact rdf:type owl:NamedIndividual ,
+                       ex:ImpactLevel ;
+              ex:search_terms "bising" ,
+                              "dampak tinggi" ,
+                              "high impact" ,
+                              "merusak" ,
+                              "polusi" ;
+              rdfs:label "Dampak tinggi"@id ,
+                         "High impact"@en .
+
+
+###  http://ecotourism-bali.example.org/ontology#HotSpring
+ex:HotSpring rdf:type owl:NamedIndividual ;
+             ex:search_terms "air panas" ,
+                             "hot spring" ,
+                             "kolam alami" ,
+                             "natural pool" ,
+                             "pemandian" ,
+                             "tirta" .
+
+
+###  http://ecotourism-bali.example.org/ontology#HotSpringBathing
+ex:HotSpringBathing rdf:type owl:NamedIndividual ,
+                             ex:NatureActivity ;
+                    ex:hasImpactLevel ex:LowImpact ;
+                    ex:search_terms "air panas" ,
+                                    "berendam" ,
+                                    "hot spring" ,
+                                    "natural pool" ;
+                    rdfs:label "Berendam air panas"@id ,
+                               "Hot spring bathing"@en .
+
+
+###  http://ecotourism-bali.example.org/ontology#JeepTour
+ex:JeepTour rdf:type owl:NamedIndividual ,
+                     ex:AdventureActivity ;
+            ex:hasImpactLevel ex:HighImpact ;
+            ex:search_terms "jeep" ,
+                            "jeep tour" ,
+                            "jip" ,
+                            "lava tour" ,
+                            "sunrise jeep" ;
+            rdfs:label "Jeep tour"@en ,
+                       "Tur jip"@id .
+
+
+###  http://ecotourism-bali.example.org/ontology#KabupatenKota
+ex:KabupatenKota rdf:type owl:NamedIndividual ;
+                 ex:search_terms "city" ,
+                                 "kabupaten" ,
+                                 "kota" ,
+                                 "regency" .
+
+
+###  http://ecotourism-bali.example.org/ontology#Kecamatan
+ex:Kecamatan rdf:type owl:NamedIndividual ;
+             ex:search_terms "district" ,
+                             "kecamatan" ,
+                             "subdistrict" .
+
+
+###  http://ecotourism-bali.example.org/ontology#Lake
+ex:Lake rdf:type owl:NamedIndividual ;
+        ex:search_terms "bendungan" ,
+                        "dam" ,
+                        "danau" ,
+                        "lake" ,
+                        "telaga" ,
+                        "waduk" .
+
+
+###  http://ecotourism-bali.example.org/ontology#LowCrowd
+ex:LowCrowd rdf:type owl:NamedIndividual ,
+                     ex:CrowdLevel ;
+            ex:search_terms "hidden" ,
+                            "low crowd" ,
+                            "quiet" ,
+                            "sepi" ,
+                            "tenang" ,
+                            "tidak ramai" ;
+            rdfs:label "Low crowd"@en ,
+                       "Sepi"@id .
+
+
+###  http://ecotourism-bali.example.org/ontology#LowImpact
+ex:LowImpact rdf:type owl:NamedIndividual ,
+                      ex:ImpactLevel ;
+             ex:search_terms "dampak rendah" ,
+                             "eco-friendly" ,
+                             "low impact" ,
+                             "ramah lingkungan" ;
+             rdfs:label "Dampak rendah"@id ,
+                        "Low impact"@en .
+
+
+###  http://ecotourism-bali.example.org/ontology#ModerateCrowd
+ex:ModerateCrowd rdf:type owl:NamedIndividual ,
+                          ex:CrowdLevel ;
+                 ex:search_terms "cukup ramai" ,
+                                 "moderate" ,
+                                 "sedang" ;
+                 rdfs:label "Moderate crowd"@en ,
+                            "Sedang"@id .
+
+
+###  http://ecotourism-bali.example.org/ontology#ModerateImpact
+ex:ModerateImpact rdf:type owl:NamedIndividual ,
+                           ex:ImpactLevel ;
+                  rdfs:label "Dampak sedang"@id ,
+                             "Moderate impact"@en .
+
+
+###  http://ecotourism-bali.example.org/ontology#Monument
+ex:Monument rdf:type owl:NamedIndividual ;
+            ex:search_terms "monumen" ,
+                            "monument" ,
+                            "patung" ,
+                            "statue" ,
+                            "tugu" .
+
+
+###  http://ecotourism-bali.example.org/ontology#MountainAndHill
+ex:MountainAndHill rdf:type owl:NamedIndividual ;
+                   ex:search_terms "bukit" ,
+                                   "cliff" ,
+                                   "gunung" ,
+                                   "hill" ,
+                                   "mount" ,
+                                   "mountain" ,
+                                   "peak" ,
+                                   "puncak" ,
+                                   "tebing" .
+
+
+###  http://ecotourism-bali.example.org/ontology#Museum
+ex:Museum rdf:type owl:NamedIndividual ;
+          ex:search_terms "art museum" ,
+                          "galeri" ,
+                          "gallery" ,
+                          "museum" ,
+                          "museum seni" .
+
+
+###  http://ecotourism-bali.example.org/ontology#NatureLover
+ex:NatureLover rdf:type owl:NamedIndividual ;
+               ex:search_terms "hiking" ,
+                               "nature lover" ,
+                               "outdoor" ,
+                               "pecinta alam" ,
+                               "suka alam" .
+
+
+###  http://ecotourism-bali.example.org/ontology#PalaceAndHeritage
+ex:PalaceAndHeritage rdf:type owl:NamedIndividual ;
+                     ex:search_terms "cagar budaya" ,
+                                     "gapura" ,
+                                     "heritage" ,
+                                     "istana" ,
+                                     "palace" ,
+                                     "puri" ,
+                                     "warisan" .
+
+
+###  http://ecotourism-bali.example.org/ontology#Province
+ex:Province rdf:type owl:NamedIndividual ;
+            ex:search_terms "bali" ,
+                            "province" ,
+                            "provinsi" .
+
+
+###  http://ecotourism-bali.example.org/ontology#Rafting
+ex:Rafting rdf:type owl:NamedIndividual ,
+                    ex:AdventureActivity ;
+           ex:hasImpactLevel ex:ModerateImpact ;
+           ex:search_terms "arung jeram" ,
+                           "rafting" ,
+                           "white water" ;
+           rdfs:label "Arung jeram"@id ,
+                      "Rafting"@en .
+
+
+###  http://ecotourism-bali.example.org/ontology#RecreationalPark
+ex:RecreationalPark rdf:type owl:NamedIndividual ;
+                    ex:search_terms "alun-alun" ,
+                                    "bird park" ,
+                                    "garden" ,
+                                    "kebun" ,
+                                    "kebun binatang" ,
+                                    "lapangan" ,
+                                    "park" ,
+                                    "recreation" ,
+                                    "rekreasi" ,
+                                    "taman" ,
+                                    "taman burung" ,
+                                    "zoo" .
+
+
+###  http://ecotourism-bali.example.org/ontology#RiceTerrace
+ex:RiceTerrace rdf:type owl:NamedIndividual ;
+               ex:search_terms "jatiluwih" ,
+                               "rice field" ,
+                               "rice terrace" ,
+                               "sawah" ,
+                               "subak" ,
+                               "tegallalang" ,
+                               "terasering" .
+
+
+###  http://ecotourism-bali.example.org/ontology#Sightseeing
+ex:Sightseeing rdf:type owl:NamedIndividual ,
+                        ex:LeisureActivity ;
+               ex:hasImpactLevel ex:LowImpact ;
+               ex:search_terms "panorama" ,
+                               "panoramic" ,
+                               "pemandangan" ,
+                               "sightseeing" ,
+                               "sunrise" ,
+                               "sunset" ,
+                               "view" ,
+                               "viewpoint" ;
+               rdfs:label "Melihat pemandangan"@id ,
+                          "Sightseeing"@en .
+
+
+###  http://ecotourism-bali.example.org/ontology#Snorkeling
+ex:Snorkeling rdf:type owl:NamedIndividual ,
+                       ex:NatureActivity ;
+              ex:hasImpactLevel ex:ModerateImpact ;
+              ex:search_terms "menyelam permukaan" ,
+                              "snorkel" ,
+                              "snorkeling" ;
+              rdfs:label "Snorkeling"@en .
+
+
+###  http://ecotourism-bali.example.org/ontology#Swing
+ex:Swing rdf:type owl:NamedIndividual ,
+                  ex:AdventureActivity ;
+         ex:hasImpactLevel ex:HighImpact ;
+         ex:search_terms "ayunan" ,
+                         "bali swing" ,
+                         "jungle swing" ,
+                         "swing" ;
+         rdfs:label "Ayunan"@id ,
+                    "Swing"@en .
+
+
+###  http://ecotourism-bali.example.org/ontology#Temple
+ex:Temple rdf:type owl:NamedIndividual ;
+          ex:search_terms "candi" ,
+                          "kuil" ,
+                          "merajan" ,
+                          "pemuteran" ,
+                          "pucak" ,
+                          "pura" ,
+                          "temple" .
+
+
+###  http://ecotourism-bali.example.org/ontology#TempleVisit
+ex:TempleVisit rdf:type owl:NamedIndividual ,
+                        ex:CulturalActivity ;
+               ex:hasImpactLevel ex:LowImpact ;
+               ex:search_terms "ibadah" ,
+                               "kunjungan pura" ,
+                               "melukat" ,
+                               "ritual" ,
+                               "temple visit" ;
+               rdfs:label "Kunjungan pura"@id ,
+                          "Temple visit"@en .
+
+
+###  http://ecotourism-bali.example.org/ontology#TraditionalVillage
+ex:TraditionalVillage rdf:type owl:NamedIndividual ;
+                      ex:search_terms "desa" ,
+                                      "desa adat" ,
+                                      "desa wisata" ,
+                                      "kampung" ,
+                                      "tourism village" ,
+                                      "village" .
+
+
+###  http://ecotourism-bali.example.org/ontology#Trekking
+ex:Trekking rdf:type owl:NamedIndividual ,
+                     ex:NatureActivity ;
+            ex:hasImpactLevel ex:LowImpact ;
+            ex:search_terms "hiking" ,
+                            "jalan kaki" ,
+                            "mendaki" ,
+                            "tracking" ,
+                            "trekking" ;
+            rdfs:label "Trekking"@en .
+
+
+###  http://ecotourism-bali.example.org/ontology#Waterfall
+ex:Waterfall rdf:type owl:NamedIndividual ;
+             ex:search_terms "air terjun" ,
+                             "curug" ,
+                             "falls" ,
+                             "tukad cepung" ,
+                             "waterfall" .
+
+
+[ xsd:minInclusive 0.0
+] .
+
+[ xsd:maxInclusive 5.0
+ ] .
+
+#################################################################
+#    Annotations
+#################################################################
+
+ex:AdventureSeeker rdfs:label "Adventure Seeker"@en ,
+                               "Pencari Petualangan"@id .
+
+
+ex:AdventureSite rdfs:label "Adventure Site"@en ,
+                            "Lokasi Wisata Petualangan"@id .
+
+
+ex:Beach rdfs:label "Beach"@en ,
+                    "Pantai"@id ;
+         rdfs:seeAlso schema:Beach ,
+                      wd:Q40080 .
+
+
+ex:CultureEnthusiast rdfs:label "Culture Enthusiast"@en ,
+                                "Pecinta Budaya"@id .
+
+
+ex:FamilyTraveler rdfs:label "Family Traveler"@en ,
+                             "Wisatawan Keluarga"@id .
+
+
+ex:ForestAndMangrove rdfs:label "Forest and Mangrove"@en ,
+                                "Hutan dan Mangrove"@id ;
+                     rdfs:seeAlso wd:Q4421 .
+
+
+ex:HotSpring rdfs:label "Hot Spring"@en ,
+                        "Pemandian Air Panas"@id ;
+             rdfs:seeAlso wd:Q177380 .
+
+
+ex:KabupatenKota rdfs:label "Kabupaten/Kota"@id ,
+                            "Regency or City"@en .
+
+
+ex:Kecamatan rdfs:label "District"@en ,
+                        "Kecamatan"@id .
+
+
+ex:Lake rdfs:label "Danau"@id ,
+                   "Lake"@en ;
+        rdfs:seeAlso wd:Q23397 .
+
+
+ex:Monument rdfs:label "Monumen dan Patung"@id ,
+                       "Monument and Statue"@en .
+
+
+ex:MountainAndHill rdfs:label "Gunung dan Bukit"@id ,
+                              "Mountain and Hill"@en ;
+                   rdfs:seeAlso schema:Mountain ,
+                                wd:Q8502 .
+
+
+ex:Museum rdfs:label "Museum"@en ,
+                     "Museum"@id ;
+          rdfs:seeAlso schema:Museum ,
+                       wd:Q33506 .
+
+
+ex:NatureLover rdfs:label "Nature Lover"@en ,
+                          "Pecinta Alam"@id .
+
+
+ex:PalaceAndHeritage rdfs:label "Palace and Heritage"@en ,
+                                "Puri dan Warisan Sejarah"@id .
+
+
+ex:Province rdfs:label "Province"@en ,
+                       "Provinsi"@id .
+
+
+ex:RecreationalPark rdfs:label "Recreational Park"@en ,
+                               "Taman Rekreasi"@id .
+
+
+ex:RiceTerrace rdfs:label "Rice Terrace"@en ,
+                          "Sawah Terasering"@id .
+
+
+ex:Temple rdfs:label "Pura"@id ,
+                     "Temple"@en ;
+          rdfs:seeAlso schema:HinduTemple ,
+                       wd:Q44539 .
+
+
+ex:TraditionalVillage rdfs:label "Desa Wisata Adat"@id ,
+                                 "Traditional Village"@en .
+
+
+ex:Waterfall rdfs:label "Air Terjun"@id ,
+                        "Waterfall"@en ;
+             rdfs:seeAlso wd:Q34038 .
+
+
+#################################################################
+#    General axioms
+#################################################################
+
+[ rdf:type owl:AllDisjointClasses ;
+  owl:members ( ex:AdministrativeArea
+                ex:CrowdLevel
+                ex:EcoActivity
+                ex:ImpactLevel
+                ex:TouristDestination
+                ex:TravelerProfile
+              )
+] .
+
+
+[ rdf:type owl:AllDisjointClasses ;
+  owl:members ( ex:KabupatenKota
+                ex:Kecamatan
+                ex:Province
+              )
+] .
+
+
+###  Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi

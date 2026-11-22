@@ -1,0 +1,165 @@
+======================================================================
+1. GAMBARAN UMUM DATASET
+======================================================================
+Jumlah baris (destinasi) : 1452
+Jumlah kolom             : 11  -> ['id_tempat', 'nama_tempat_wisata', 'kategori', 'kecamatan', 'kabupaten_kota', 'rating', 'jumlah_rating', 'latitude', 'longitude', 'link_google_maps', 'link_gambar']
+Kab/Kota unik            : 9
+Kecamatan unik           : 56
+
+Missing value per kolom:
+link_gambar    4
+
+Distribusi kategori:
+kategori
+Umum        577
+Alam        529
+Budaya      182
+Rekreasi    164
+
+Distribusi per Kabupaten/Kota:
+kabupaten_kota
+Kabupaten Badung        261
+Kabupaten Gianyar       215
+Kabupaten Tabanan       170
+Kabupaten Buleleng      169
+Kabupaten Karangasem    158
+Kabupaten Klungkung     136
+Kota Denpasar           130
+Kabupaten Bangli        110
+Kabupaten Jembrana      103
+
+======================================================================
+2. KUALITAS DATA (masalah yang harus diselesaikan di pipeline)
+======================================================================
+- Nama destinasi duplikat (kecamatan berbeda): 15 nama / 30 baris
+  -> URI memakai id_tempat, bukan nama, agar tidak bertabrakan.
+- Nama memuat aksara Bali: 29 baris -> dibersihkan ke 'nama_bersih'
+- Rating = 0 (belum dinilai): 15 baris -> ditandai rating_status='unrated'
+- link_gambar kosong: 4 baris
+- Koordinat di luar bounding box Bali: 7 baris
+    BL0402001 Goa Selomangleng (-7.8071875, 111.9726719)
+    BL0402010 Taman Wisata Tirtoyoso Park (-7.8164375, 112.0297484)
+    BL0402013 Air Terjun Dolo (-7.8676892, 111.8334686)
+    BL0402018 Gumul Paradise Island (-7.811681, 112.0611694)
+    BL0402022 Taman Hutan Joyoboyo Kediri (-7.8181385, 112.0297159)
+    BL0402024 Wisata Sempu Exotic Park (-7.9605258, 112.2178886)
+    BL0402028 Air Terjun Irenggolo (-7.8635412, 111.8503515)
+  -> kecamatan pada baris tsb: ['Kediri'] (kab/kota: ['Kabupaten Tabanan']);
+     kemungkinan salah geocoding. Ditandai coord_valid=False; koordinat TIDAK dimasukkan ke A-Box.
+- Kategori 'Umum' (tidak informatif): 577 baris (39.7%) -> perlu klasifikasi subkelas via NLP/SBERT
+
+======================================================================
+3. DISTRIBUSI jumlah_rating (dasar penentuan ambang keramaian)
+======================================================================
+count      1452.0
+mean       1176.2
+std        5268.5
+min           0.0
+25%          24.0
+50%         110.0
+75%         472.0
+90%        1913.7
+95%        4216.8
+99%       22026.0
+max      101523.0
+
+Ambang: LowCrowd < 100 | ModerateCrowd 100-1999 | HighCrowd >= 2000
+
+======================================================================
+2b. FILTER RELEVANSI ECO-TOURISM
+======================================================================
+Sebelum filter: 1452 | Dipertahankan: 570 | Dibuang: 882
+
+Alasan pembuangan:
+exclude_reason
+kategori Umum: tidak terbukti wisata alam                                                           476
+kategori Budaya: tidak terbukti wisata alam                                                         181
+kategori Rekreasi: tidak terbukti wisata alam                                                       150
+kategori Alam tapi bukan wisata alam: tempat ibadah/situs budaya                                     28
+kategori Alam tapi bukan wisata alam: operator wahana/tur komersial (ATV, jip, ayunan, outbound)     15
+kategori Alam tapi bukan wisata alam: wahana/komersial                                                8
+kategori Alam tapi bukan wisata alam: permukiman/banjar/desa wisata                                   8
+kategori Alam tapi bukan wisata alam: fasilitas (parkir/rest area/jembatan)                           7
+koordinat di luar Bali                                                                                7
+kategori Alam tapi bukan wisata alam: museum/monumen                                                  2
+
+Dibuang per kategori dataset:
+eco_relevance  exclude  include
+kategori                       
+Alam                72      457
+Budaya             181        1
+Rekreasi           152       12
+Umum               477      100
+
+(Semua statistik di bawah ini dihitung pada data yang SUDAH difilter.)
+
+Hasil pembagian tingkat keramaian:
+crowd_level
+LowCrowd         271
+ModerateCrowd    249
+HighCrowd         50
+
+Tingkat keramaian per kategori dataset:
+crowd_level  HighCrowd  LowCrowd  ModerateCrowd
+kategori                                       
+Alam                41       220            196
+Budaya               0         1              0
+Rekreasi             2         5              5
+Umum                 7        45             48
+
+======================================================================
+4. UJI CAKUPAN T-BOX (ex:search_terms vs nama destinasi)
+======================================================================
+Entitas ber-search_terms yang terbaca dari T-Box: 42
+
+Baris dengan >=1 subkelas cocok : 501 / 570 (87.9%)
+Cakupan per kategori dataset:
+kategori
+Alam         98.2%
+Budaya        0.0%
+Rekreasi    100.0%
+Umum         40.0%
+
+Jumlah baris per subkelas (multi-label):
+Beach                 230
+Waterfall             130
+MountainAndHill        71
+RecreationalPark       25
+ForestAndMangrove      21
+RiceTerrace            16
+AdventureSite          15
+Lake                   13
+HotSpring              13
+TraditionalVillage      9
+Temple                  4
+Monument                1
+PalaceAndHeritage       0
+Museum                  0
+
+Jumlah baris per aktivitas terdeteksi:
+Sightseeing         32
+Camping             13
+HotSpringBathing    11
+Trekking             7
+DolphinWatching      6
+Snorkeling           1
+
+Baris dengan aktivitas terdeteksi: 67
+
+Contoh baris belum tercakup (kandidat kasus sulit untuk SBERT di Tahap 2):
+id_tempat                               nama_bersih kategori
+BL0402009                   Belimbing Rice Terraces     Umum
+BL0201019                       Objek Wisata Sangeh     Umum
+BL0804012                               Savana Nusu     Umum
+BL0502040                    Dolphin Sunrise Lovina     Umum
+BL0704049                      Kimanis Sunset Point     Umum
+BL0509005                         Sunset View Point     Umum
+BL0602014                  Volcano Sari Hot Springs     Alam
+BL0901022 Kurma Asih Sea Turtle Conservation Center     Umum
+BL0901051                   Alas Utama Medewi (AUM)     Umum
+BL0401012                               Ayudia Camp     Umum
+BL0604011                        Wisata Alam Gredeg     Umum
+BL0307007                           Bali Bird Walks     Umum
+
+CATATAN: pencocokan kata kunci hanyalah baseline. Tahap 2 memakai NER + SBERT
+untuk menutup sisa baris dan menangani variasi ejaan/bahasa.
