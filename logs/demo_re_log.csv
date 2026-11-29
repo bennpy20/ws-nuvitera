@@ -1,0 +1,15 @@
+doc,sent,subject,predicate,object,score,trigger,decision,text
+demo,0,Tegallalang Rice Terrace,offersActivity,Swing,0.404,True,accept,Tegallalang Rice Terrace menawarkan ayunan di tengah sawah terasering dan juga paket ATV
+demo,0,Tegallalang Rice Terrace,offersActivity,ATVRide,0.404,True,accept,Tegallalang Rice Terrace menawarkan ayunan di tengah sawah terasering dan juga paket ATV
+demo,3,Gunung batur,offersActivity,ATVRide,0.611,True,accept,"Wisatawan dapat mencoba quad bike dan jeep tour saat matahari terbit di Gunung Batur, Bangli."
+demo,3,Gunung batur,offersActivity,JeepTour,0.611,True,accept,"Wisatawan dapat mencoba quad bike dan jeep tour saat matahari terbit di Gunung Batur, Bangli."
+demo,4,Pantai Pandawa,offersActivity,Snorkeling,0.399,True,accept,Pandawa Beach in Badung offers snorkeling and sightseeing for visitors.
+demo,4,Pantai Pandawa,offersActivity,Sightseeing,0.399,True,accept,Pandawa Beach in Badung offers snorkeling and sightseeing for visitors.
+demo,5,Pantai Kuta,offersActivity,ATVRide,0.327,True,negated,"Air Terjun Tegenungan sering sangat ramai pada akhir pekan.
+Tidak ada aktivitas ATV di Pantai Kuta karena dilarang.
+Pengunjung bisa melihat lumba lumba di Pantai Lovina pada pagi hari."
+demo,5,Pantai Lovina,offersActivity,DolphinWatching,0.327,True,negated,"Air Terjun Tegenungan sering sangat ramai pada akhir pekan.
+Tidak ada aktivitas ATV di Pantai Kuta karena dilarang.
+Pengunjung bisa melihat lumba lumba di Pantai Lovina pada pagi hari."
+demo,6,Sekumpul waterfall,offersActivity,Trekking,0.465,False,accept,Sekumpul Waterfall is popular for trekking in Buleleng.
+demo,7,Pemandian Air Panas Banjar,offersActivity,HotSpringBathing,0.548,True,accept,Wisatawan bisa berendam di Pemandian Air Panas Banjar di Buleleng.

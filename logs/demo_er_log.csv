@@ -1,0 +1,25 @@
+doc,sent,mention,ner_label,resolved_kind,top1,uri,score,decision,note,top2,score2,top3,score3
+demo,0,Tegallalang Rice Terrace,DESTINATION,DESTINATION,Tegallalang Rice Terrace,http://ecotourism-bali.example.org/resource/BL0302015,1.0,accept,,Rice terrace,0.825,Belimbing Rice Terraces,0.728
+demo,0,ayunan,ACTIVITY,ACTIVITY,Swing,http://ecotourism-bali.example.org/ontology#Swing,1.0,accept,,TempleVisit,0.94,Rafting,0.936
+demo,0,ATV,ACTIVITY,ACTIVITY,ATVRide,http://ecotourism-bali.example.org/ontology#ATVRide,1.0,accept,,JeepTour,0.622,Trekking,0.45
+demo,3,quad bike,ACTIVITY,ACTIVITY,ATVRide,http://ecotourism-bali.example.org/ontology#ATVRide,1.0,accept,,Cycling,0.719,JeepTour,0.461
+demo,3,jeep tour,ACTIVITY,ACTIVITY,JeepTour,http://ecotourism-bali.example.org/ontology#JeepTour,1.0,accept,,ATVRide,0.586,Trekking,0.381
+demo,3,Gunung Batur,DESTINATION,DESTINATION,Gunung batur,http://ecotourism-bali.example.org/resource/BL0602018,1.0,accept,,"Tugu TWA Gunung Batur, Bukit Payang",0.695,Tujuan wisata gunung batur,0.692
+demo,3,Bangli,REGION,REGION,Kabupaten Bangli,http://ecotourism-bali.example.org/resource/Kab_Bangli,1.0,accept,,Bangli,1.0,Banjarangkan,0.473
+demo,4,Pandawa Beach,DESTINATION,DESTINATION,Pantai Pandawa,http://ecotourism-bali.example.org/resource/BL0202001,1.0,accept,ambigu-konteks,Korawa Beach,0.578,Pantai Berawa,0.573
+demo,4,Badung,REGION,REGION,Kabupaten Badung,http://ecotourism-bali.example.org/resource/Kab_Badung,1.0,accept,,Kabupaten Klungkung,0.43,Busungbiu,0.339
+demo,4,snorkeling,ACTIVITY,ACTIVITY,Snorkeling,http://ecotourism-bali.example.org/ontology#Snorkeling,1.0,accept,,Diving,0.591,Rafting,0.51
+demo,4,sightseeing,ACTIVITY,ACTIVITY,Sightseeing,http://ecotourism-bali.example.org/ontology#Sightseeing,1.0,accept,,Trekking,0.69,TempleVisit,0.681
+demo,5,Air Terjun Tegenungan,DESTINATION,DESTINATION,Tegenungan Waterfall,http://ecotourism-bali.example.org/resource/BL0301044,1.0,accept,,Air Terjun Guyangan,0.744,Air Terjun Nungnung,0.74
+demo,5,ATV,ACTIVITY,ACTIVITY,ATVRide,http://ecotourism-bali.example.org/ontology#ATVRide,1.0,accept,,JeepTour,0.622,Trekking,0.45
+demo,5,Pantai Kuta,DESTINATION,DESTINATION,Pantai Kuta,http://ecotourism-bali.example.org/resource/BL0202050,1.0,accept,ambigu-konteks,pantai kuta,1.0,Pantai Kuta Bali,0.826
+demo,5,lumba lumba,ACTIVITY,ACTIVITY,DolphinWatching,http://ecotourism-bali.example.org/ontology#DolphinWatching,1.0,accept,,CulturalPerformance,0.502,Swing,0.471
+demo,5,Pantai Lovina,DESTINATION,DESTINATION,Pantai Lovina,http://ecotourism-bali.example.org/resource/BL0502033,1.0,accept,,Pantai,0.767,Pantai Pasir Putih Lovina,0.748
+demo,6,Sekumpul Waterfall,DESTINATION,DESTINATION,Sekumpul waterfall,http://ecotourism-bali.example.org/resource/BL0503002,1.0,accept,ambigu-popularitas,Pengibul Waterfall,0.748,Suwat Waterfall,0.715
+demo,6,trekking,ACTIVITY,ACTIVITY,Trekking,http://ecotourism-bali.example.org/ontology#Trekking,1.0,accept,,Swing,0.765,ATVRide,0.744
+demo,6,Buleleng,REGION,REGION,Kabupaten Buleleng,http://ecotourism-bali.example.org/resource/Kab_Buleleng,1.0,accept,,Buleleng,1.0,Tegallalang,0.369
+demo,7,berendam,ACTIVITY,ACTIVITY,HotSpringBathing,http://ecotourism-bali.example.org/ontology#HotSpringBathing,1.0,accept,,TempleVisit,0.736,Diving,0.73
+demo,7,Pemandian Air Panas Banjar,DESTINATION,DESTINATION,Pemandian Air Panas Banjar,http://ecotourism-bali.example.org/resource/BL0501001,1.0,accept,,Pemandian Air Panas Belulang,0.779,Pemandian Air Panas Penatahan Kaja,0.724
+demo,7,Buleleng,REGION,REGION,Kabupaten Buleleng,http://ecotourism-bali.example.org/resource/Kab_Buleleng,1.0,accept,,Buleleng,1.0,Tegallalang,0.369
+demo,9,Sacred Monkey Forest,DESTINATION,DESTINATION,Mandala Suci Wenara Wana,http://ecotourism-bali.example.org/resource/BL0301050,1.0,accept,,Sangeh Monkey Forest,0.75,"Monkey Hill, Dawan Klungkung",0.396
+demo,9,Ubud,REGION,REGION,Ubud,http://ecotourism-bali.example.org/resource/Kec_0307,1.0,accept,,Mengwi,0.469,Kuta,0.433

@@ -1,0 +1,15 @@
+id,nama,subkelas,metode,skor
+BL0201019,Objek Wisata Sangeh,RiceTerrace,sbert,0.848
+BL0205007,Alas Kedaton,AdventureSite,sbert,0.769
+BL0206039,Lembah Bidadari,AdventureSite,sbert,0.809
+BL0206051,Wisata Tukad Ngongkong,Beach,sbert,0.796
+BL0401011,Nature camp bedugul,AdventureSite,sbert,0.81
+BL0401012,Ayudia Camp,AdventureSite,sbert,0.826
+BL0503016,Labuhan Kebo Waterfalls,Waterfall,sbert,0.776
+BL0603020,Lembah Pantunan,MountainAndHill,sbert,0.751
+BL0701039,Wisata Kali Unda,AdventureSite,sbert,0.792
+BL0804012,Savana Nusu,Beach,sbert,0.779
+BL0808027,Pelepusa Klod Rice View,RiceTerrace,sbert,0.78
+BL0901060,Wisata tibu bunter,Waterfall,sbert,0.799
+BL0903006,Wisata Alam Teras Pangkung Jangu,RiceTerrace,sbert,0.76
+BL0904006,Wisata Sungai Mdk.tumpeng,Lake,sbert,0.822

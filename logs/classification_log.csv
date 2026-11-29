@@ -1,0 +1,571 @@
+id,nama,subkelas,metode,skor
+BL0101004,Pantai Padang Galak,Beach,keyword,1.0
+BL0101008,Air Terjun Juwuk Manis,Waterfall,keyword,1.0
+BL0101013,Pantai Muntig Siokan Sidakarya,Beach,keyword,1.0
+BL0101014,Pantai Double - Six,Beach,keyword,1.0
+BL0101020,Duyung Beach,Beach,keyword,1.0
+BL0101022,Pantai Perancak,Beach,keyword,1.0
+BL0101028,Pantai Sindhu,Beach,keyword,1.0
+BL0101030,Taman Nasional Bali Barat,ForestAndMangrove|RecreationalPark,keyword,1.0
+BL0101034,Obyek Wisata Alam Green Cliff,MountainAndHill,keyword,1.0
+BL0101039,Pantai Matahari Terbit Sanur,Beach,keyword,1.0
+BL0101043,Pantai Candikusuma,Beach,keyword,1.0
+BL0101050,"Ekowisata Subak Sembung, Peguyangan",RiceTerrace,keyword,1.0
+BL0101053,Pantai Soan Galuh,Beach,keyword,1.0
+BL0101054,Pantai Sanur,Beach,keyword,1.0
+BL0101055,Turtle Conservation And Education Center,,none,0.448
+BL0101056,Pantai,Beach,keyword,1.0
+BL0101058,Gili Putih Sumberkima,,none,0.659
+BL0102002,Pantai Serangan,Beach,keyword,1.0
+BL0102006,Segara Ayu Beach,Beach,keyword,1.0
+BL0102007,Pantai Bopel,Beach,keyword,1.0
+BL0102008,Pantai Bangsal,Beach,keyword,1.0
+BL0102010,Pantai Gumicik,Beach,keyword,1.0
+BL0102015,Taman Hutan Raya (Tahura) Ngurah Rai,ForestAndMangrove|RecreationalPark,keyword,1.0
+BL0102017,Pantai Biaung,Beach,keyword,1.0
+BL0102018,Pengembak beach,Beach,keyword,1.0
+BL0102021,Pantai Duyung,Beach,keyword,1.0
+BL0102028,Pantai Karang,Beach,keyword,1.0
+BL0102029,Pantai Segara Ayu,Beach,keyword,1.0
+BL0102030,Mertasari Beach,Beach,keyword,1.0
+BL0103007,Padang Galak Beach,Beach,keyword,1.0
+BL0103012,Taman Cemara Pantai Padang Galak,Beach|RecreationalPark,keyword,1.0
+BL0103015,Pantai Dermaga,Beach,keyword,1.0
+BL0103019,Taman Wisata mangrove,ForestAndMangrove|RecreationalPark,keyword,1.0
+BL0103021,Pantai Muara Beach Tangtu,Beach,keyword,1.0
+BL0103023,Pantai Campuhan,Beach,keyword,1.0
+BL0103025,Biaung Beach,Beach,keyword,1.0
+BL0201002,Taman Beji Griya Waterfall Temple,Waterfall|Temple|RecreationalPark,keyword,1.0
+BL0201019,Objek Wisata Sangeh,RiceTerrace,sbert,0.848
+BL0201029,Sangeh Monkey Forest,ForestAndMangrove,keyword,1.0
+BL0201053,Air terjun Jemeng,Waterfall,keyword,1.0
+BL0201063,Bongkasa Rice Terrace,RiceTerrace,keyword,1.0
+BL0202001,Pantai Pandawa,Beach,keyword,1.0
+BL0202004,Balangan Beach,Beach,keyword,1.0
+BL0202005,Pantai Nyang Nyang,Beach,keyword,1.0
+BL0202006,Pantai Kuta Bali,Beach,keyword,1.0
+BL0202007,Kubu Beach,Beach,keyword,1.0
+BL0202008,Tanjung Benoa Beach,Beach,keyword,1.0
+BL0202010,Wisata Kuta Beach,Beach,keyword,1.0
+BL0202011,Geger Beach,Beach,keyword,1.0
+BL0202012,Southernmost Point Of Bali Island,,none,0.503
+BL0202013,Pantai Mesari,Beach,keyword,1.0
+BL0202019,Pantai Mengening,Beach,keyword,1.0
+BL0202021,Honeymoon Beach,Beach,keyword,1.0
+BL0202024,Pantai Sempaning,Beach,keyword,1.0
+BL0202025,Pantai Petitenget,Beach,keyword,1.0
+BL0202026,Batu Belig Beach,Beach,keyword,1.0
+BL0202028,Segara Beach,Beach,keyword,1.0
+BL0202037,Pantai Berawa,Beach,keyword,1.0
+BL0202043,Teluk pantai geger,Beach,keyword,1.0
+BL0202044,Pantai Jimbaran,Beach,keyword,1.0
+BL0202046,Pantai Sarinande Seminyak,Beach,keyword,1.0
+BL0202050,Pantai Kuta,Beach,keyword,1.0
+BL0202051,Sekeh Beach,Beach,keyword,1.0
+BL0202054,Pantai Melasti Ungasan,Beach,keyword,1.0
+BL0202057,Pantai Tanah Barak,Beach,keyword,1.0
+BL0202058,Pantai Perancak,Beach,keyword,1.0
+BL0203002,Jaran Hill,MountainAndHill,keyword,1.0
+BL0203003,Pantai Blue Point,Beach,keyword,1.0
+BL0203004,Pantai Mengiat,Beach,keyword,1.0
+BL0203006,Pantai Jimbaran,Beach,keyword,1.0
+BL0203009,Pantai Muaya,Beach,keyword,1.0
+BL0203010,Kelan Beach,Beach,keyword,1.0
+BL0203011,Jimbaran Beach,Beach,keyword,1.0
+BL0203012,Sunset Point Pantai Cemongkak,Beach,keyword,1.0
+BL0203013,pantai suluban blue point pecatu bali,Beach,keyword,1.0
+BL0203014,Pantai Samuh,Beach,keyword,1.0
+BL0203018,Pantai Gunung Payung,Beach|MountainAndHill,keyword,1.0
+BL0203028,DELUANG SARI Penangkaran Penyu Bali Tanjung Benoa,Beach,keyword,1.0
+BL0203029,Pantai Pemutih,Beach,keyword,1.0
+BL0203031,Tebing Panorama Melasti Beach (Tebing Kembar),Beach|MountainAndHill,keyword,1.0
+BL0204005,ekowisata tuban bali - nelayan wanasari,,none,0.657
+BL0204013,Pantai Batu Bolong,Beach,keyword,1.0
+BL0204017,Pantai Kayu Putih,Beach,keyword,1.0
+BL0204018,LAGUNA BEACH BALI,Beach,keyword,1.0
+BL0204019,Pantai Canggu,Beach,keyword,1.0
+BL0204020,Pantai Batu Belig,Beach,keyword,1.0
+BL0204023,Canggu beach,Beach,keyword,1.0
+BL0205007,Alas Kedaton,AdventureSite,sbert,0.769
+BL0205009,Seseh Beach,Beach,keyword,1.0
+BL0205011,Pererenan Beach,Beach,keyword,1.0
+BL0205012,Cemagi Beach,Beach,keyword,1.0
+BL0205015,Babadan beach,Beach,keyword,1.0
+BL0205016,secret waterfall,Waterfall,keyword,1.0
+BL0205017,Grubugan Waterfall Sading,Waterfall,keyword,1.0
+BL0205019,Pesisir pantai cemangi,Beach,keyword,1.0
+BL0205023,Pantai Nyanyi,Beach,keyword,1.0
+BL0206003,Air Terjun Nungnung,Waterfall,keyword,1.0
+BL0206007,GoaGong Waterfall,Waterfall,keyword,1.0
+BL0206010,BUKIT USADHA BALI,MountainAndHill,keyword,1.0
+BL0206012,Suwat Waterfall,Waterfall,keyword,1.0
+BL0206017,Taman Sari Waterfall & Natural Pool,Waterfall|HotSpring|RecreationalPark,keyword,1.0
+BL0206018,Air Terjun Yeh Hoo,Waterfall,keyword,1.0
+BL0206019,Gembleng Waterfall,Waterfall,keyword,1.0
+BL0206024,Air Terjun Tukad Bangkung,Waterfall,keyword,1.0
+BL0206026,Air Terjun Dedari,Waterfall,keyword,1.0
+BL0206028,Pelisan waterfall,Waterfall,keyword,1.0
+BL0206029,Bidadari Ayung Petang Waterfall,Waterfall,keyword,1.0
+BL0206031,Spot view gunung,MountainAndHill,keyword,1.0
+BL0206033,Blahmantung Waterfall,Waterfall,keyword,1.0
+BL0206036,Pelaga Eco Park,RecreationalPark,keyword,1.0
+BL0206037,Air Terjun Lipah Petang,Waterfall,keyword,1.0
+BL0206038,Air Terjun Leke Leke,Waterfall,keyword,1.0
+BL0206039,Lembah Bidadari,AdventureSite,sbert,0.809
+BL0206040,Batulantang Waterfall,Waterfall,keyword,1.0
+BL0206041,Air Terjun Penikit,Waterfall,keyword,1.0
+BL0206045,Air Terjun Pengempu,Waterfall,keyword,1.0
+BL0206046,Hutan Pinus Glagalinggah Lestari,ForestAndMangrove,keyword,1.0
+BL0206048,Air Terjun Kuning,Waterfall,keyword,1.0
+BL0206049,Objek Ekowisata Bukit Cemeng,MountainAndHill,keyword,1.0
+BL0206051,Wisata Tukad Ngongkong,Beach,sbert,0.796
+BL0301003,Campuhan Ridge Walk,,none,0.629
+BL0301007,Pantai Selukat,Beach,keyword,1.0
+BL0301008,Gulung Tikeh Natural Pool and Waterfall,Waterfall|HotSpring,keyword,1.0
+BL0301009,Bukit Yehpulu,MountainAndHill,keyword,1.0
+BL0301011,Pantai Pering,Beach,keyword,1.0
+BL0301012,Pantai Saba,Beach,keyword,1.0
+BL0301016,Taman Sari Bebengan Bukit Jangkrik,MountainAndHill|RecreationalPark,keyword,1.0
+BL0301018,Pantai Masceti,Beach,keyword,1.0
+BL0301022,Goa Rang Reng Waterfall,Waterfall,keyword,1.0
+BL0301027,Sumampan Waterfall,Waterfall,keyword,1.0
+BL0301028,Saba Beach,Beach,keyword,1.0
+BL0301034,Bandung Waterfall,Waterfall,keyword,1.0
+BL0301036,Kanto Lampo Waterfall,Waterfall,keyword,1.0
+BL0301041,Pantai Pering/Segara Wilis,Beach,keyword,1.0
+BL0301043,Pantai Segara Wilis,Beach,keyword,1.0
+BL0301044,Tegenungan Waterfall,Waterfall,keyword,1.0
+BL0301045,Pantai Saba,Beach,keyword,1.0
+BL0301046,Temesi Waterfall,Waterfall,keyword,1.0
+BL0301047,Pantai Keramas,Beach,keyword,1.0
+BL0301048,Skcript Waterfalls,Waterfall,sbert,0.883
+BL0301050,Mandala Suci Wenara Wana,,none,0.666
+BL0301052,Blangsinga Waterfall,Waterfall,keyword,1.0
+BL0301054,Pantai Purnama,Beach,keyword,1.0
+BL0301055,Pondok Padang Legi Beach,Beach,keyword,1.0
+BL0301060,Uma Anyar Waterfall,Waterfall,keyword,1.0
+BL0301062,Secret Waterfall,Waterfall,keyword,1.0
+BL0302007,Pada Wareg Eco Park,RecreationalPark,keyword,1.0
+BL0302010,Manyar Beach,Beach,keyword,1.0
+BL0302011,Toya Selaka Waterfall,Waterfall,keyword,1.0
+BL0302013,Banjar mancingan Rice trekking,AdventureSite,keyword,1.0
+BL0302015,Tegallalang Rice Terrace,RiceTerrace,keyword,1.0
+BL0302019,Air Terjun Manuaba,Waterfall,keyword,1.0
+BL0302020,Tukad cepung waterfall,Waterfall,keyword,1.0
+BL0302021,Bukit Jati Sunrise Point,MountainAndHill,keyword,1.0
+BL0302025,Siyut Beach,Beach,keyword,1.0
+BL0302027,Pantai Pabean Ketewel,Beach,keyword,1.0
+BL0303002,Toyo Bulan Waterfall,Waterfall,keyword,1.0
+BL0303004,Rice fields,RiceTerrace,sbert,0.985
+BL0303006,Taman Magenda Eco Park Payangan,RecreationalPark,keyword,1.0
+BL0303010,Kebun Raya Gianyar,RecreationalPark,keyword,1.0
+BL0303014,Abian Desa Rice Terrace,RiceTerrace|TraditionalVillage,keyword,1.0
+BL0303023,Wisata Bukit Belong,MountainAndHill,keyword,1.0
+BL0303026,Lateng kayu Waterfall,Waterfall,keyword,1.0
+BL0303031,Jasan Waterfall,Waterfall,keyword,1.0
+BL0303041,Hutan Bambu,ForestAndMangrove,keyword,1.0
+BL0305005,Ancut Petanu River & Waterfall,Waterfall,keyword,1.0
+BL0305006,Sangaya camping ground,AdventureSite,keyword,1.0
+BL0305016,Goa Rajo Waterfall,Waterfall,keyword,1.0
+BL0305020,Mancingan Rice Terrace Bali,RiceTerrace,keyword,1.0
+BL0305021,Paras Petanu Camp Club,,none,0.653
+BL0305025,Melayang Waterfall,Waterfall,keyword,1.0
+BL0305028,Ricefield banjar kulub,,none,0.648
+BL0305030,Tanah Ampo Waterfall,Waterfall,keyword,1.0
+BL0306003,Mupu Rice Terrace,RiceTerrace,keyword,1.0
+BL0306008,Ricefields Tegalalang Real,,none,0.743
+BL0306015,Batu Belah Waterfall,Waterfall,keyword,1.0
+BL0306024,Air Terjun Desa Bayad,Waterfall|TraditionalVillage,keyword,1.0
+BL0306025,Tangkup waterfall,Waterfall,keyword,1.0
+BL0306026,Yeh Pikat Waterfall,Waterfall,keyword,1.0
+BL0307007,Bali Bird Walks,,none,0.422
+BL0307011,Kajeng Rice Field,RiceTerrace,keyword,1.0
+BL0401004,Wisata Hutan Bambu Sandan,ForestAndMangrove,keyword,1.0
+BL0401005,Bukit Kahyangan,MountainAndHill,keyword,1.0
+BL0401011,Nature camp bedugul,AdventureSite,sbert,0.81
+BL0401012,Ayudia Camp,AdventureSite,sbert,0.826
+BL0401013,Air Panas Angseri,HotSpring,keyword,1.0
+BL0401016,Besikalung Waterfall,Waterfall,keyword,1.0
+BL0401017,Tirta Mampeh Waterfall,Waterfall|HotSpring,keyword,1.0
+BL0401019,B'Duur Camping Bedugul,AdventureSite,keyword,1.0
+BL0401025,Botanical Garden Lake View,Lake|RecreationalPark,keyword,1.0
+BL0401028,Taman Danu Camp Bedugul,RecreationalPark,keyword,1.0
+BL0401030,Air Terjun Sing Sing Angin,Waterfall,keyword,1.0
+BL0401033,New Rekreasi Tepi Danau Beratan,Lake|RecreationalPark,keyword,1.0
+BL0401034,Jatiluwih,RiceTerrace,keyword,1.0
+BL0401037,View pinggir danau Beratan Bedugul Bali,Lake,keyword,1.0
+BL0401039,Pemandian Air Panas Belulang,HotSpring,keyword,1.0
+BL0401042,Tibu Sampi Waterfall,Waterfall,keyword,1.0
+BL0401044,Campuhan Antapan Waterfall,Waterfall,keyword,1.0
+BL0401050,Puncak Indah Bedugul,MountainAndHill,keyword,1.0
+BL0401051,Kebun Raya Eka Karya Bali,RecreationalPark,keyword,1.0
+BL0401052,Eka Tirta Natural Hot Spring,HotSpring,keyword,1.0
+BL0401053,TAPSA (Taman Alas Permata Sari),RecreationalPark,keyword,1.0
+BL0402005,Air Terjun Blemantung,Waterfall,keyword,1.0
+BL0402007,Pantai Kutikan,Beach,keyword,1.0
+BL0402008,Pantai Yeh Leh,Beach,keyword,1.0
+BL0402009,Belimbing Rice Terraces,RiceTerrace,sbert,0.952
+BL0402012,Pantai Bonian,Beach,keyword,1.0
+BL0402019,Tanjung Kedungu,Beach,keyword,1.0
+BL0402020,Air terjun pangkung tibah,Waterfall,keyword,1.0
+BL0402023,Air terjun Timan Agung,Waterfall,keyword,1.0
+BL0402025,Air terjun buwit,Waterfall,keyword,1.0
+BL0402030,Pantai Panggungan,Beach,keyword,1.0
+BL0402032,Pantai Kelecung,Beach,keyword,1.0
+BL0402034,Pantai Abian Kapas,Beach,keyword,1.0
+BL0402035,Pantai Selabih,Beach,keyword,1.0
+BL0403001,Pantai Batu Tampih,Beach,keyword,1.0
+BL0403002,Pantai Kelating,Beach,keyword,1.0
+BL0403003,Pantai Pasut,Beach,keyword,1.0
+BL0403004,Pantai Pasut,Beach,keyword,1.0
+BL0403007,Wisata Alam Dudu,,none,0.632
+BL0403010,Kelating Beach,Beach,keyword,1.0
+BL0404003,Pantai Pandawa,Beach,keyword,1.0
+BL0404009,Centre Point Jatiluwih,RiceTerrace,keyword,1.0
+BL0404010,Pantai Soka,Beach,keyword,1.0
+BL0404013,Pantai Mejan,Beach,keyword,1.0
+BL0404015,Pantai Antap,Beach,keyword,1.0
+BL0404016,Bumi Perkemahan Wana Harum Sekartaji,,none,0.612
+BL0404017,pantai kuta,Beach,keyword,1.0
+BL0405001,Air Panas Penatahan,HotSpring,keyword,1.0
+BL0405003,Desa Wisata Jatiluwih Rice Terrace,RiceTerrace|TraditionalVillage,keyword,1.0
+BL0406002,Pemandian Air Panas Penatahan Kaja,HotSpring,keyword,1.0
+BL0406006,Yeh Aya Waterfall,Waterfall,keyword,1.0
+BL0406008,Waterfall Pupuan,Waterfall,keyword,1.0
+BL0406011,Singing Sade Waterfall,Waterfall,keyword,1.0
+BL0406015,Rice Field Viewpoint,RiceTerrace,keyword,1.0
+BL0408001,pertigaan sawah--belimbing,RiceTerrace,keyword,1.0
+BL0408003,Pantai Batu Lumbang,Beach,keyword,1.0
+BL0408009,Tebing Balian,MountainAndHill,keyword,1.0
+BL0408010,LOVE RIVE WATERFALL,Waterfall,keyword,1.0
+BL0408013,View persawahan,,none,0.499
+BL0409003,Kemetug Eco Reserve,,none,0.392
+BL0409004,The Hidden Waterfall of Pangkung Bengkel,Waterfall,keyword,1.0
+BL0409005,Pantai Bebali,Beach,keyword,1.0
+BL0410002,Hutan Bambu,ForestAndMangrove,keyword,1.0
+BL0410004,Pantai Nyanyi,Beach,keyword,1.0
+BL0410006,PANGKUNG TIBAH BEACH,Beach,keyword,1.0
+BL0501001,Pemandian Air Panas Banjar,HotSpring,keyword,1.0
+BL0501002,Gitgit Waterfall,Waterfall,keyword,1.0
+BL0501003,Air Terjun Bertingkat,Waterfall,keyword,1.0
+BL0501004,Air Terjun Kroya Sambangan,Waterfall,keyword,1.0
+BL0501005,Banyumala Waterfall,Waterfall,keyword,1.0
+BL0501006,Pantai Kerobokan Singaraja,Beach,keyword,1.0
+BL0501007,"Air Terjun Jembong, Ambengan",Waterfall,keyword,1.0
+BL0501008,Air Terjun Sing Sing,Waterfall,keyword,1.0
+BL0501009,Air Terjun Melanting,Waterfall,keyword,1.0
+BL0501013,Puncak Wanagiri,MountainAndHill,keyword,1.0
+BL0501014,Pantai Giri Emas,Beach,keyword,1.0
+BL0501015,wisata lumba lumba lovina_dolphin35,,none,0.48
+BL0501016,Aling-Aling Waterfall,Waterfall,keyword,1.0
+BL0501017,Wanagiri Hidden Hill Bali,MountainAndHill,keyword,1.0
+BL0502001,Bengbengan Waterfall,Waterfall,keyword,1.0
+BL0502002,Pantai Celuk Agung Anturan,Beach,keyword,1.0
+BL0502004,Lovina Dolphin Watching,,none,0.443
+BL0502005,Happy Beach Tukad Mungga,Beach,keyword,1.0
+BL0502008,Air Terjun Candikuning,Waterfall,keyword,1.0
+BL0502010,Wana Ayu Waterfall,Waterfall,keyword,1.0
+BL0502011,Fiji Waterfall,Waterfall,keyword,1.0
+BL0502013,Air Terjun Golden Valley,Waterfall,keyword,1.0
+BL0502015,Gerokgak Sunrise View Point (Nyoman Hendradika),,none,0.477
+BL0502016,Dolphin Watching Lovina,,none,0.399
+BL0502017,Wisata Pantai penimbangan,Beach,keyword,1.0
+BL0502018,Air Terjun Cemara wanagiri,Waterfall,keyword,1.0
+BL0502021,Colek Pamor Waterfall,Waterfall,keyword,1.0
+BL0502022,Taman Wisata Alam Danau Buyan - Danau Tamblingan,Lake|RecreationalPark,keyword,1.0
+BL0502024,Bali Twin Lake Trekking Point,Lake|AdventureSite,keyword,1.0
+BL0502025,Air Terjun Carat,Waterfall,keyword,1.0
+BL0502027,Red Coral waterfall,Waterfall,keyword,1.0
+BL0502029,Bukit Teletubies Kubutambahan,MountainAndHill,keyword,1.0
+BL0502031,Pantai Skip,Beach,keyword,1.0
+BL0502033,Pantai Lovina,Beach,keyword,1.0
+BL0502036,TWA Danau Buyan-Danau Tamblingan,Lake,keyword,1.0
+BL0502037,Pantai Pasir Putih Lovina,Beach,keyword,1.0
+BL0502040,Dolphin Sunrise Lovina,,none,0.55
+BL0502041,Blue Lagoon Sambangan,,none,0.641
+BL0502042,Air Terjun Tirta Buana,Waterfall|HotSpring,keyword,1.0
+BL0502044,Pantai Camplung,Beach,keyword,1.0
+BL0502045,Air Terjun Tembok Barak,Waterfall,keyword,1.0
+BL0502046,Wisata Dolphin Lovina,,none,0.528
+BL0503002,Sekumpul waterfall,Waterfall,keyword,1.0
+BL0503005,Rice terrace,RiceTerrace,keyword,1.0
+BL0503008,Pantai Tanjung Karang Patas (TKP),Beach,keyword,1.0
+BL0503009,Danau Tamblingan,Lake,keyword,1.0
+BL0503010,taman rekreasi camping ground new buyan liang,AdventureSite|RecreationalPark,keyword,1.0
+BL0503011,Mesusun waterfall,Waterfall,keyword,1.0
+BL0503012,Twin Waterfall Wanagiri,Waterfall,keyword,1.0
+BL0503016,Labuhan Kebo Waterfalls,Waterfall,sbert,0.776
+BL0503019,Buyan Lake View,Lake,keyword,1.0
+BL0503021,Santhipala Spring Waterfall,Waterfall,keyword,1.0
+BL0503025,Buyan Lake,Lake,keyword,1.0
+BL0503028,Taman Denbukit Camping Ground,AdventureSite|RecreationalPark,keyword,1.0
+BL0503031,Banyu Wana Amertha Waterfall,Waterfall,keyword,1.0
+BL0503032,Sekumpul and fiji waterfalls trekking start point (Hillside),AdventureSite,keyword,1.0
+BL0503033,Air Terjun Umejero,Waterfall,keyword,1.0
+BL0503034,Gitgit dukuh waterfall,Waterfall,keyword,1.0
+BL0503036,Sekumpul waterfall,Waterfall,keyword,1.0
+BL0504001,Pantai Pemuteran Bali,Beach|Temple,keyword,1.0
+BL0504003,Pantai Gerokgak,Beach,keyword,1.0
+BL0506002,Air Terjun Yeh Mampeh,Waterfall,keyword,1.0
+BL0506004,Pantai Umeanyar,Beach,keyword,1.0
+BL0506005,Teben Kayoan Hill,MountainAndHill,keyword,1.0
+BL0506006,SEKUMPUL WATERFALL OFFICIAL (POST 1),Waterfall,keyword,1.0
+BL0506011,Banyuwedang Hot Spring,HotSpring,keyword,1.0
+BL0507002,Pantai Tangguwisia Bali,Beach,keyword,1.0
+BL0507004,Air Terjun Munduk,Waterfall,keyword,1.0
+BL0507007,Air terjun yeh selem,Waterfall,keyword,1.0
+BL0507010,Pantai lokapaksa,Beach,keyword,1.0
+BL0507011,PANTAI SERIRIT,Beach,keyword,1.0
+BL0507013,Pantai Penimbangan Timur Pura,Beach|Temple,keyword,1.0
+BL0508006,Cekik Amerta Bhuana Waterfall,Waterfall,keyword,1.0
+BL0508007,Lesung Permai Waterfall Ambengan,Waterfall,keyword,1.0
+BL0508010,Munduk Ngandang Camping Ground,AdventureSite,keyword,1.0
+BL0508013,View Sunset Bedugul,,none,0.471
+BL0508014,waterfall bayumala,Waterfall,keyword,1.0
+BL0508015,Camping Ground Taman Wisata Gangga Buyan Pancasari,AdventureSite|RecreationalPark,keyword,1.0
+BL0508016,Grombong Waterfall,Waterfall,keyword,1.0
+BL0508017,Bali Waterfall Trekking,Waterfall|AdventureSite,keyword,1.0
+BL0508018,"Wanagiri,Pucak manik waterfall",Waterfall|Temple,keyword,1.0
+BL0509001,Denkavi Beach,Beach,keyword,1.0
+BL0509002,Pantai sanih,Beach,keyword,1.0
+BL0509005,Sunset View Point,,none,0.473
+BL0509006,Pantai Julah,Beach,keyword,1.0
+BL0509007,Pantai Sembiran,Beach,keyword,1.0
+BL0509010,Bukit ceking,MountainAndHill,keyword,1.0
+BL0509011,Pantai Dolphin Tejakula,Beach,keyword,1.0
+BL0509012,Pantai Palisan,Beach,keyword,1.0
+BL0509013,Bukit Mende,MountainAndHill,keyword,1.0
+BL0509014,Bukit Ganesha,MountainAndHill,keyword,1.0
+BL0509015,Pantai Tegal Desa,Beach|TraditionalVillage,keyword,1.0
+BL0509016,PANTAI PONJOK BATU,Beach,keyword,1.0
+BL0509017,Bembeng Beach,Beach,keyword,1.0
+BL0601002,Pengibul Waterfall,Waterfall,keyword,1.0
+BL0601003,Tibumana Waterfall,Waterfall,keyword,1.0
+BL0601004,Air Terjun Desa Kutuh Bangli,Waterfall|TraditionalVillage,keyword,1.0
+BL0602008,Gunung Abang,MountainAndHill,keyword,1.0
+BL0602009,Pinggir danau batur,Lake,keyword,1.0
+BL0602012,Segara Healing Bali Natural Hot Spring,HotSpring,keyword,1.0
+BL0602014,Volcano Sari Hot Springs,,none,0.542
+BL0602015,Pulak Hill Sunrise Point,MountainAndHill,keyword,1.0
+BL0602016,Mount Batur View Point,MountainAndHill,keyword,1.0
+BL0602018,Gunung batur,MountainAndHill,keyword,1.0
+BL0602019,Tujuan wisata gunung batur,MountainAndHill,keyword,1.0
+BL0602022,"Tugu TWA Gunung Batur, Bukit Payang",MountainAndHill|Monument,keyword,1.0
+BL0602025,GEOSITE TUMULI TOYA BUNGKAH,,none,0.672
+BL0602026,Bukit Trunyan,MountainAndHill,keyword,1.0
+BL0602029,Mount Batur Trek And Natural Hot Spring Toya bungkah,MountainAndHill|HotSpring,keyword,1.0
+BL0602032,Lava Tumuli Gunung Batur,MountainAndHill,keyword,1.0
+BL0602034,Kintamani mountain,MountainAndHill,keyword,1.0
+BL0602037,Hutan Pinus Desa Batur Selatan,ForestAndMangrove|TraditionalVillage,keyword,1.0
+BL0602042,BLACK LAVA GUNUNG BATUR,MountainAndHill,keyword,1.0
+BL0602043,Hutan Folklore,ForestAndMangrove,keyword,1.0
+BL0602044,Jembatan Kuning di Hutan Pinus,ForestAndMangrove,keyword,1.0
+BL0602048,Sukawana Sunrise Spot,,none,0.441
+BL0602050,Mount batur sunrise trekking,MountainAndHill|AdventureSite,keyword,1.0
+BL0602055,Pinggan Sunrise View Pohon Cinta,,none,0.469
+BL0602056,HUTAN PINUS SAYONG ASRI,ForestAndMangrove,keyword,1.0
+BL0602058,Taman Pinus Glagahlinggah,RecreationalPark,keyword,1.0
+BL0602059,Mount Batur Sunrise Trekking Bali,MountainAndHill|AdventureSite,keyword,1.0
+BL0602063,Bukit Payang,MountainAndHill,keyword,1.0
+BL0603003,Danau Batur,Lake,keyword,1.0
+BL0603010,Wisata Alam kutuh,Beach,sbert,0.922
+BL0603018,Air Terjun Langgahan,Waterfall,keyword,1.0
+BL0603019,Air Terjun Krisik,Waterfall,keyword,1.0
+BL0603020,Lembah Pantunan,MountainAndHill,sbert,0.751
+BL0603021,Air Terjun Goa Giri Campuhan,Waterfall,keyword,1.0
+BL0603022,Objek Wisata Tukad Batu Liuu,Waterfall,sbert,0.909
+BL0603023,Tejataki Hill Pinggan,MountainAndHill,keyword,1.0
+BL0604001,Yangapi Waterfall,Waterfall,keyword,1.0
+BL0604002,Grudugan waterfall,Waterfall,keyword,1.0
+BL0604003,CASCATA BALI (BALI WATERFALL)GGC WATERFALL ENTRANCE,Waterfall,keyword,1.0
+BL0604004,Krisik Waterfall,Waterfall,keyword,1.0
+BL0604005,Air Terjun Tangkup,Waterfall,keyword,1.0
+BL0604008,Dukuh Hill,MountainAndHill,keyword,1.0
+BL0604010,Angel Waterfall Sidewaas,Waterfall,keyword,1.0
+BL0604011,Wisata Alam Gredeg,AdventureSite,sbert,0.944
+BL0604012,Bugbugan waterfall,Waterfall,keyword,1.0
+BL0604013,Aan secret waterfall,Waterfall,keyword,1.0
+BL0701007,Pantai Karangnadi,Beach,keyword,1.0
+BL0701012,"Monkey Hill, Dawan Klungkung",MountainAndHill,keyword,1.0
+BL0701013,Pantai Tegal Besar 2,Beach,keyword,1.0
+BL0701014,Tirai Air Terjun Tukad Unda,Waterfall,keyword,1.0
+BL0701015,Pantai Kusamba,Beach,keyword,1.0
+BL0701018,Danau Yeh Malet,Lake,keyword,1.0
+BL0701023,Pantai Segara Kusamba,Beach,keyword,1.0
+BL0701031,Bakas Bird Walking,,none,0.478
+BL0701032,Pantai Sidayu,Beach,keyword,1.0
+BL0701035,Air Terjun Tebing Katik Sai,Waterfall|MountainAndHill,keyword,1.0
+BL0701038,Wisata Bukit,MountainAndHill,keyword,1.0
+BL0701039,Wisata Kali Unda,AdventureSite,sbert,0.792
+BL0701041,Air Terjun petapan,Waterfall,keyword,1.0
+BL0701043,Pantai Klotok Klungkung,Beach,keyword,1.0
+BL0701044,Pantai Batu Tumpeng,Beach,keyword,1.0
+BL0701046,Pantai Jumpai,Beach,keyword,1.0
+BL0701051,Pantai Tegal Besar,Beach,keyword,1.0
+BL0701052,"Pantai Monggalan, Klungkung",Beach,keyword,1.0
+BL0702001,Pantai Pesinggahan,Beach,keyword,1.0
+BL0702004,Bukit Abah camping ground,MountainAndHill|AdventureSite,keyword,1.0
+BL0702005,Bukit Tengah,MountainAndHill,keyword,1.0
+BL0702006,Pantai Wates Karangasem,Beach,keyword,1.0
+BL0702007,Kawasan Wisata Desa Romantic Hill,MountainAndHill|TraditionalVillage,keyword,1.0
+BL0704001,Teluk Gamat,Beach,keyword,1.0
+BL0704002,Saren Cliff Point,MountainAndHill,keyword,1.0
+BL0704004,Teletubbies Hill,MountainAndHill,keyword,1.0
+BL0704007,"IKI SUNSET POIN,nusa penida",,none,0.604
+BL0704008,Green Lagoon Lembongan,,none,0.724
+BL0704011,Crystal Bay Beach,Beach,keyword,1.0
+BL0704013,Banah Cliff Point,MountainAndHill,keyword,1.0
+BL0704014,Seganing Waterfall,Waterfall,keyword,1.0
+BL0704015,Tembeling beach,Beach,keyword,1.0
+BL0704016,Song Lambung Beach,Beach,keyword,1.0
+BL0704017,Pantai Sental Nusa Penida,Beach,keyword,1.0
+BL0704018,Pasih Andus (Smoky Beach),Beach,keyword,1.0
+BL0704019,tanjung kuning,Beach,keyword,1.0
+BL0704022,Hutan Mangrove,ForestAndMangrove,keyword,1.0
+BL0704024,Tembeling Beach and Forest,Beach|ForestAndMangrove,keyword,1.0
+BL0704025,Song Tepo Beach,Beach,keyword,1.0
+BL0704028,DIAMOND BEACH NUSA PENIDA,Beach,keyword,1.0
+BL0704032,Mentigi beach,Beach,keyword,1.0
+BL0704033,Manta Bay,Beach,keyword,1.0
+BL0704035,Broken Beach,Beach,keyword,1.0
+BL0704036,Mangrove Point,ForestAndMangrove,keyword,1.0
+BL0704038,Lumangan Beach,Beach,keyword,1.0
+BL0704039,Smoke Beach Nusa Penida,Beach,keyword,1.0
+BL0704040,Paluang Cliff,MountainAndHill,keyword,1.0
+BL0704044,Tebing Atuh,MountainAndHill,keyword,1.0
+BL0704045,Air Terjun Guyangan,Waterfall,keyword,1.0
+BL0704047,PRAPAT BEACH,Beach,keyword,1.0
+BL0704048,Mangrove Tour,ForestAndMangrove,keyword,1.0
+BL0704049,Kimanis Sunset Point,,none,0.463
+BL0704050,Blue Lagoon Nusa Ceningan,,none,0.631
+BL0704051,Panorama point,,none,0.616
+BL0704052,pantai Diamond pelilit,Beach,keyword,1.0
+BL0704053,Sunset Point,,none,0.506
+BL0704054,Temeling Beach and Spring Water,Beach,keyword,1.0
+BL0704055,Korawa Beach,Beach,keyword,1.0
+BL0704061,Nusa Penida Tour - Atuh Beach,Beach,keyword,1.0
+BL0704063,Sampalan Beach,Beach,keyword,1.0
+BL0704064,Puyung Beach,Beach,keyword,1.0
+BL0801001,Candidasa Lotus Lagoon,,none,0.616
+BL0801002,Air Terjun Yeh Labuh,Waterfall,keyword,1.0
+BL0801003,Puncak Gunung Agung Bali,MountainAndHill,keyword,1.0
+BL0801008,Pantai Belatung,Beach,keyword,1.0
+BL0801010,Bukit Asah Desa Bugbug,MountainAndHill|TraditionalVillage,keyword,1.0
+BL0801013,Jembatan Bukit Avatar,MountainAndHill,keyword,1.0
+BL0801015,Pantai Pasir Hitam,Beach,keyword,1.0
+BL0801016,Pasir Putih,,none,0.634
+BL0801017,Pantai Taman Ujung,Beach|RecreationalPark,keyword,1.0
+BL0801018,Pantai Indrawati Ulakan,Beach,keyword,1.0
+BL0801019,Pantai Melasti Amed,Beach,keyword,1.0
+BL0801020,Bukit CINTA PANGI,MountainAndHill,keyword,1.0
+BL0801023,Pantai Bias Tugel,Beach,keyword,1.0
+BL0801024,Wanna Sunrise volcano & rice view,,none,0.596
+BL0801025,Pantai Peselatan,Beach,keyword,1.0
+BL0801026,Air Terjun Jagasatru,Waterfall,keyword,1.0
+BL0801033,Pantai Lipah,Beach,keyword,1.0
+BL0801035,Pantai Prasi,Beach,keyword,1.0
+BL0801038,Bayu Beach Bali. Bebayu,Beach,keyword,1.0
+BL0801039,Blue Lagoon Beach,Beach,keyword,1.0
+BL0801041,Pantai Jemeluk,Beach,keyword,1.0
+BL0801044,Virgin Beach,Beach,keyword,1.0
+BL0801049,Telaga Waja Waterfall,Waterfall|Lake,keyword,1.0
+BL0801052,Bukit Asmara,MountainAndHill,keyword,1.0
+BL0801053,Bukit Asah Bali - Tempat Camping di Bali,MountainAndHill|AdventureSite,keyword,1.0
+BL0802001,Pantai Jasri,Beach,keyword,1.0
+BL0802003,Bukit surga,MountainAndHill,keyword,1.0
+BL0802004,Pantai Yeh Malet Kabupaten Karang Asem Bali,Beach,keyword,1.0
+BL0802007,Bukit Guungan,MountainAndHill,keyword,1.0
+BL0802009,Gunung Agung Bali,MountainAndHill,keyword,1.0
+BL0802013,Bukit cemara,MountainAndHill,keyword,1.0
+BL0802014,Tanjung Beach,Beach,keyword,1.0
+BL0802015,Sibetan Rice Terrace,RiceTerrace,keyword,1.0
+BL0802018,Pantai Candidasa,Beach,keyword,1.0
+BL0802019,Bukit Pemukuran,MountainAndHill,keyword,1.0
+BL0803003,Pantai Payung Teduh,Beach,keyword,1.0
+BL0803006,"Virgin Beach, Karangasem, Bali",Beach,keyword,1.0
+BL0803008,"Pantai Bugbug, Manggis, Karangasem",Beach,keyword,1.0
+BL0804001,Savana Tianyar,AdventureSite,sbert,0.888
+BL0804002,Pantai Baturinggit,Beach,keyword,1.0
+BL0804003,Pantai Labuan Jelung,Beach,keyword,1.0
+BL0804004,Pantai Ketapang Mas Tianyar,Beach,keyword,1.0
+BL0804005,bukit asah,MountainAndHill,keyword,1.0
+BL0804007,Pantai Tulamben Kubu,Beach,keyword,1.0
+BL0804010,Bukit Dap Dap,MountainAndHill,keyword,1.0
+BL0804012,Savana Nusu,Beach,sbert,0.779
+BL0804014,Pantai Tukad Sayung,Beach,keyword,1.0
+BL0804015,Tulamben Beach Viewpoint,Beach,keyword,1.0
+BL0805001,Pantai Wates Yeh Malet,Beach,keyword,1.0
+BL0805002,Sengkidu Beach,Beach,keyword,1.0
+BL0805003,Pantai Tanah Ampo,Beach,keyword,1.0
+BL0805004,Pantai Candidasa,Beach,keyword,1.0
+BL0805005,"Sunrise Pantai Ujung Pesisi, Karangasem. Bali",Beach,keyword,1.0
+BL0805006,Bukit pantira,MountainAndHill,keyword,1.0
+BL0805008,Bukit Bulgari,MountainAndHill,keyword,1.0
+BL0805009,Pantai buitan,Beach,keyword,1.0
+BL0805010,Pantai Nyuh Gading Mendira,Beach,keyword,1.0
+BL0805011,Virgin Beach Karangasem Bali,Beach,keyword,1.0
+BL0805013,Pantai Pasih Kelod,Beach,keyword,1.0
+BL0805014,Snorkeling Blue Lagoon Amuk bay,Beach,keyword,1.0
+BL0805016,Sawah Agung,RiceTerrace,keyword,1.0
+BL0805017,Bukit cinta,MountainAndHill,keyword,1.0
+BL0805018,Pantai Bangklangan Perasi,Beach,keyword,1.0
+BL0805019,Batu Engsel Waterfall,Waterfall,keyword,1.0
+BL0806002,Air terjun cebure / cebure waterfall,Waterfall,keyword,1.0
+BL0806003,Bukit Jambul,MountainAndHill,keyword,1.0
+BL0806009,KarangAwesome Hill,MountainAndHill,keyword,1.0
+BL0807001,Pantai Sosro,Beach,keyword,1.0
+BL0808002,SUNSET point in Sidemen,,none,0.449
+BL0808003,Obyek wisata tibu gantung,,none,0.74
+BL0808004,Buah Gangga Waterfall,Waterfall,keyword,1.0
+BL0808008,Bukit Asaba Globe Bali,MountainAndHill,keyword,1.0
+BL0808011,Bukit Miasa,MountainAndHill,keyword,1.0
+BL0808024,SIDEMEN RICE TERRACE,RiceTerrace,keyword,1.0
+BL0808027,Pelepusa Klod Rice View,RiceTerrace,sbert,0.78
+BL0808030,Panorama Sidemen,,none,0.53
+BL0901001,Dlod berawah beach,Beach,keyword,1.0
+BL0901005,Pantai Karang Impian,Beach,keyword,1.0
+BL0901009,Pantai Cupel 1,Beach,keyword,1.0
+BL0901013,Sidi Tapa Waterfall,Waterfall,keyword,1.0
+BL0901017,Pantai Cupel,Beach,keyword,1.0
+BL0901019,Pantai Medewi,Beach,keyword,1.0
+BL0901021,Pantai Dlod Berawah,Beach,keyword,1.0
+BL0901022,Kurma Asih Sea Turtle Conservation Center,,none,0.521
+BL0901023,Pantai Melaya,Beach,keyword,1.0
+BL0901024,Manistutu Camping Ground,AdventureSite,keyword,1.0
+BL0901025,Pengambengan Sunset View,,none,0.468
+BL0901026,Pantai Baluk Rening,Beach,keyword,1.0
+BL0901027,Air Terjun Kayangan Sawe,Waterfall,keyword,1.0
+BL0901028,"Air Terjun Bidadari, Jembrana",Waterfall,keyword,1.0
+BL0901030,Ekowisata Tracking Mangrove,ForestAndMangrove,keyword,1.0
+BL0901032,Wisata Puncak JR Jembrana Bali,MountainAndHill,keyword,1.0
+BL0901033,"Pantai Karangsewu, Balai Taman Nasional Bali Barat",Beach|ForestAndMangrove|RecreationalPark,keyword,1.0
+BL0901040,Puncak dingin sandat kembar,MountainAndHill,keyword,1.0
+BL0901042,Hutan Belajar Bali Barat,ForestAndMangrove,keyword,1.0
+BL0901043,Air Terjun Grojogan Yehembang Kauh (entrance),Waterfall,keyword,1.0
+BL0901046,Pantai Tembles,Beach,keyword,1.0
+BL0901047,Pantai air kuning,Beach,keyword,1.0
+BL0901048,Puncak Mawar Jembrana Bali,MountainAndHill,keyword,1.0
+BL0901051,Alas Utama Medewi (AUM),,none,0.74
+BL0901054,Perancak Sunset Point,,none,0.478
+BL0901055,Mecha Sunset View,,none,0.46
+BL0901059,Wisata Gelar River,Lake,sbert,0.85
+BL0901060,Wisata tibu bunter,Waterfall,sbert,0.799
+BL0902001,Teluk Gilimanuk,Beach,keyword,1.0
+BL0902002,Air Terjun Yeh Buah,Waterfall,keyword,1.0
+BL0902004,YMC Waterfall,Waterfall,keyword,1.0
+BL0902008,Grojogan waterfall,Waterfall,keyword,1.0
+BL0902010,Pantai Pebuahan,Beach,keyword,1.0
+BL0902013,Tuwed Mangrove Park,ForestAndMangrove|RecreationalPark,keyword,1.0
+BL0902017,Air Terjun Pegubugan,Waterfall,keyword,1.0
+BL0902020,Pantai Pekutatan,Beach,keyword,1.0
+BL0902021,Alam Karangsewu,,none,0.707
+BL0903002,Pantai Pulukan,Beach,keyword,1.0
+BL0903003,Tibu boni tempat permandian alami,,none,0.673
+BL0903004,Hutan Desa,ForestAndMangrove|TraditionalVillage,keyword,1.0
+BL0903005,Pantai Medewi,Beach,keyword,1.0
+BL0903006,Wisata Alam Teras Pangkung Jangu,RiceTerrace,sbert,0.76
+BL0903008,KARTIKA CINAWING BEACH,Beach,keyword,1.0
+BL0904001,Pantai pabrik sumina,Beach,keyword,1.0
+BL0904003,UPTD Kebun Raya Jagatnatha,RecreationalPark,keyword,1.0
+BL0904006,Wisata Sungai Mdk.tumpeng,Lake,sbert,0.822
+BL0905003,Kelapa Beach,Beach,keyword,1.0

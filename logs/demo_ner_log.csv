@@ -1,0 +1,25 @@
+doc,sent,mention,label,source
+demo,0,Tegallalang Rice Terrace,DESTINATION,EntityRuler
+demo,0,ayunan,ACTIVITY,EntityRuler
+demo,0,ATV,ACTIVITY,EntityRuler
+demo,3,quad bike,ACTIVITY,EntityRuler
+demo,3,jeep tour,ACTIVITY,EntityRuler
+demo,3,Gunung Batur,DESTINATION,EntityRuler
+demo,3,Bangli,REGION,EntityRuler
+demo,4,Pandawa Beach,DESTINATION,EntityRuler
+demo,4,Badung,REGION,EntityRuler
+demo,4,snorkeling,ACTIVITY,EntityRuler
+demo,4,sightseeing,ACTIVITY,EntityRuler
+demo,5,Air Terjun Tegenungan,DESTINATION,EntityRuler
+demo,5,ATV,ACTIVITY,EntityRuler
+demo,5,Pantai Kuta,DESTINATION,EntityRuler
+demo,5,lumba lumba,ACTIVITY,EntityRuler
+demo,5,Pantai Lovina,DESTINATION,EntityRuler
+demo,6,Sekumpul Waterfall,DESTINATION,EntityRuler
+demo,6,trekking,ACTIVITY,EntityRuler
+demo,6,Buleleng,REGION,EntityRuler
+demo,7,berendam,ACTIVITY,EntityRuler
+demo,7,Pemandian Air Panas Banjar,DESTINATION,EntityRuler
+demo,7,Buleleng,REGION,EntityRuler
+demo,9,Sacred Monkey Forest,DESTINATION,EntityRuler
+demo,9,Ubud,REGION,EntityRuler

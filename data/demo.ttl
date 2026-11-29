@@ -1,0 +1,15 @@
+@prefix ex: <http://ecotourism-bali.example.org/ontology#> .
+
+<http://ecotourism-bali.example.org/resource/BL0202001> ex:offersActivity ex:Sightseeing,
+        ex:Snorkeling .
+
+<http://ecotourism-bali.example.org/resource/BL0302015> ex:offersActivity ex:ATVRide,
+        ex:Swing .
+
+<http://ecotourism-bali.example.org/resource/BL0501001> ex:offersActivity ex:HotSpringBathing .
+
+<http://ecotourism-bali.example.org/resource/BL0503002> ex:offersActivity ex:Trekking .
+
+<http://ecotourism-bali.example.org/resource/BL0602018> ex:offersActivity ex:ATVRide,
+        ex:JeepTour .
+

@@ -1,0 +1,9 @@
+# KODE: K07 | JENIS: Regulasi | SUMBER: UU No. 10 Tahun 2009 tentang Kepariwisataan [18]
+# STATUS: parafrase penulis dari teks asli UU (peraturan.go.id/files/uu10-2009.pdf; Pasal 1, 5, 23, 25, 59). Diakses: 29 Nov 2026.
+# CATATAN: UU ini sudah beberapa kali diubah (sebuah Perda mengutip UU No. 18 Tahun 2025 sebagai perubahan ketiga). Cek versi terbaru di JDIH dan tulis di pustaka sebagai 'sebagaimana telah diubah'.
+Menurut UU Nomor 10 Tahun 2009, wisata adalah perjalanan yang dilakukan seseorang atau sekelompok orang ke tempat tertentu untuk rekreasi, pengembangan pribadi, atau mempelajari keunikan daya tarik wisata dalam jangka waktu sementara.
+Daya tarik wisata didefinisikan sebagai segala sesuatu yang memiliki keunikan, keindahan, dan nilai berupa keanekaragaman kekayaan alam, budaya, dan hasil buatan manusia yang menjadi tujuan kunjungan wisatawan.
+Destinasi pariwisata adalah kawasan geografis dalam satu atau lebih wilayah administratif yang memuat daya tarik wisata, fasilitas umum, fasilitas pariwisata, aksesibilitas, dan masyarakat yang saling terkait.
+Kepariwisataan diselenggarakan dengan prinsip, antara lain, memelihara kelestarian alam dan lingkungan hidup serta memberdayakan masyarakat setempat.
+Setiap wisatawan berkewajiban memelihara dan melestarikan lingkungan, sedangkan pemerintah dan pemerintah daerah berkewajiban mengawasi dan mengendalikan kegiatan kepariwisataan agar dampak negatif bagi masyarakat luas dapat dicegah.
+Pemerintah daerah juga diwajibkan mengalokasikan sebagian pendapatan dari penyelenggaraan pariwisata untuk pelestarian alam dan budaya.

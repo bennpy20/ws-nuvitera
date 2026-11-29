@@ -1,0 +1,46 @@
+doc,sent,mention,label,source
+K01,0,Bali,CANDIDATE,transformer:GPE
+K01,1,Bali,CANDIDATE,transformer:GPE
+K02,0,Banjir,CANDIDATE,transformer:GPE
+K02,0,Denpasar,REGION,EntityRuler
+K02,2,Bali,CANDIDATE,transformer:GPE
+K03,0,Bali,CANDIDATE,transformer:GPE
+K03,2,Bali,CANDIDATE,transformer:GPE
+K04,0,Bali,CANDIDATE,transformer:GPE
+K05,0,Tegallalang Rice Terrace,DESTINATION,EntityRuler
+K05,1,ayunan,ACTIVITY,EntityRuler
+K05,1,pemandangan,ACTIVITY,EntityRuler
+K05,1,panorama,ACTIVITY,EntityRuler
+K05,3,Tegallalang,REGION,EntityRuler
+K05,5,ayunan,ACTIVITY,EntityRuler
+K05,8,Transnational Institute,CANDIDATE,transformer:ORG
+K06,2,Tegallalang Rice Terrace,DESTINATION,EntityRuler
+K07,0,UU Nomor,CANDIDATE,transformer:ORG
+K09,0,Bali,CANDIDATE,transformer:GPE
+K09,0,Bali,CANDIDATE,transformer:GPE
+K10,0,Peraturan Gubernur,CANDIDATE,transformer:ORG
+K11,0,Peraturan Gubernur,CANDIDATE,transformer:ORG
+K11,0,Peraturan Gubernur,CANDIDATE,transformer:ORG
+K12,2,Bali,CANDIDATE,transformer:GPE
+K12,2,Lombok,CANDIDATE,transformer:GPE
+K14,0,Bali,CANDIDATE,transformer:GPE
+K14,1,Penta-Helix,CANDIDATE,transformer:ORG
+K14,3,SEM-PLS,CANDIDATE,transformer:ORG
+K14,3,Penta-Helix,CANDIDATE,transformer:ORG
+K15,0,ATV,ACTIVITY,EntityRuler
+K15,2,Tegallalang Rice Terrace,DESTINATION,EntityRuler
+K15,4,ayunan,ACTIVITY,EntityRuler
+K15,6,antar-jemput hotel,CANDIDATE,transformer:ORG
+K16,0,Tegallalang,REGION,EntityRuler
+K16,0,Kabupaten Gianyar,REGION,EntityRuler
+K16,2,ayunan,ACTIVITY,EntityRuler
+K16,2,Tegallalang Rice Terrace,DESTINATION,EntityRuler
+K16,2,pemandangan,ACTIVITY,EntityRuler
+K16,3,ATV,ACTIVITY,EntityRuler
+K16,3,Ubud,REGION,EntityRuler
+K16,3,Pura Tirta Empul,CANDIDATE,transformer:FAC
+K17,0,Top Bali Day Tours,CANDIDATE,transformer:ORG
+K17,0,Bali,CANDIDATE,transformer:GPE
+K17,1,ATV,ACTIVITY,EntityRuler
+K17,1,sunrise,ACTIVITY,EntityRuler
+K17,1,rafting,ACTIVITY,EntityRuler

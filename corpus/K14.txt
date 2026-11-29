@@ -1,0 +1,7 @@
+# KODE: K14 | JENIS: Preprint | SUMBER: I. G. P. B. S. Mananda dkk., Preprints.org (10 Okt 2025), 'From overtourism to regeneration: A Penta-Helix governance model...' [22]
+# STATUS: parafrase penulis dari abstrak (preprint belum peer review). Diakses: 29 Nov 2026.
+# CATATAN: versi peer-review sudah terbit: Tourism and Hospitality 2025, 6(5), 240, doi 10.3390/tourhosp6050240. Lebih baik sitasi versi jurnal ini dan ubah jenis dokumen di Tabel 1.8 dari 'Preprint' menjadi 'Jurnal'.
+Studi ini menyatakan bahwa overtourism di Bali merusak keutuhan ekologi, keaslian budaya, dan mata pencaharian masyarakat lokal.
+Model Penta-Helix melibatkan lima unsur, yaitu pemerintah, akademisi, pelaku usaha, masyarakat, dan media, sebagai kerangka tata kelola kolaboratif.
+Dengan desain metode campuran dan analisis SEM-PLS, penelitian ini melaporkan bahwa kolaborasi Penta-Helix meningkatkan praktik pariwisata regeneratif (koefisien 0,62).
+Praktik pariwisata regeneratif tersebut selanjutnya dilaporkan menurunkan dampak overtourism (koefisien 0,58).
