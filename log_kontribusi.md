@@ -16,5 +16,8 @@ Anggota Kelompok:
 | 1 | *Marcel* | *Mencari dataset, ontology_tbox.ttl, data_profiling.py, Bab II (2.1 - 2.2)* |
 | 1 | *Mary* | *Mencari dataset, ontology_tbox.ttl, data_profiling.py, Bab II (2.3 - 2.4)* |
 | 1 | *Davin* | *Mencari dataset, ontology_tbox.ttl, validate_tbox.py, Bab I (1.3 - 1.4)* |
-
+| 2 | *Eben* | *build_abox.py, memeriksa classification_log.csv, menjelaskan 69 destinasi hasil klasifikasi SBERT, dan menyusun BAB III (3.1).* |
+| 2 | *Marcel* | *Menjalankan --synonym-test, mengkalibrasi threshold, serta membantu penyusunan BAB III (3.2–3.3).* |
+| 2 | *Mary* | *NER dan RE, memeriksa ner_log.csv dan re_log.csv, menyiapkan demo --text, dan menyusun BAB III (3.3).* |
+| 2 | *Davin* | *Mengumpulkan korpus K01–K17 ke dalam berkas .txt, mengelola aliases.csv, dan menyusun BAB III (3.2).* |
 ---

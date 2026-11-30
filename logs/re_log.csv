@@ -1,3 +1,21 @@
-doc,sent,subject,predicate,object,score,trigger,decision,text
-K16,2,Tegallalang Rice Terrace,offersActivity,Swing,0.585,True,accept,Peserta dapat naik ayunan di atas Tegallalang Rice Terrace sambil menikmati pemandangan sawah berundak.
-K16,2,Tegallalang Rice Terrace,offersActivity,Sightseeing,0.585,True,accept,Peserta dapat naik ayunan di atas Tegallalang Rice Terrace sambil menikmati pemandangan sawah berundak.
+doc,sent,subject,predicate,object,score,decision,text
+contoh_uji,0,Tegallalang Rice Terrace,offersActivity,Swing,0.404,accept,Tegallalang Rice Terrace menawarkan ayunan di tengah sawah terasering dan juga paket ATV
+contoh_uji,0,Tegallalang Rice Terrace,offersActivity,ATVRide,0.404,accept,Tegallalang Rice Terrace menawarkan ayunan di tengah sawah terasering dan juga paket ATV
+contoh_uji,3,Gunung batur,offersActivity,ATVRide,0.611,accept,"Wisatawan dapat mencoba quad bike dan jeep tour saat matahari terbit di Gunung Batur, Bangli."
+contoh_uji,3,Gunung batur,offersActivity,JeepTour,0.611,accept,"Wisatawan dapat mencoba quad bike dan jeep tour saat matahari terbit di Gunung Batur, Bangli."
+contoh_uji,4,Pantai Pandawa,offersActivity,Snorkeling,0.399,reject,Pandawa Beach in Badung offers snorkeling and sightseeing for visitors.
+contoh_uji,4,Pantai Pandawa,offersActivity,Sightseeing,0.399,reject,Pandawa Beach in Badung offers snorkeling and sightseeing for visitors.
+contoh_uji,5,Pantai Kuta,offersActivity,ATVRide,0.327,negated,"Air Terjun Tegenungan sering sangat ramai pada akhir pekan.
+Tidak ada aktivitas ATV di Pantai Kuta karena dilarang.
+Pengunjung bisa melihat lumba lumba di Pantai Lovina pada pagi hari."
+contoh_uji,5,Pantai Lovina,offersActivity,DolphinWatching,0.327,negated,"Air Terjun Tegenungan sering sangat ramai pada akhir pekan.
+Tidak ada aktivitas ATV di Pantai Kuta karena dilarang.
+Pengunjung bisa melihat lumba lumba di Pantai Lovina pada pagi hari."
+contoh_uji,6,Sekumpul waterfall,offersActivity,Trekking,0.465,accept,Sekumpul Waterfall is popular for trekking in Buleleng.
+contoh_uji,7,Pemandian Air Panas Banjar,offersActivity,HotSpringBathing,0.548,accept,Wisatawan bisa berendam di Pemandian Air Panas Banjar di Buleleng.
+K05,0,Tegallalang Rice Terrace,offersActivity,Swing,0.659,accept,Wisatawan dapat mencoba ayunan di Tegallalang Rice Terrace yang terkenal dengan sawah terasering hijau dan pemandangan panorama.
+K05,0,Tegallalang Rice Terrace,offersActivity,Sightseeing,0.659,accept,Wisatawan dapat mencoba ayunan di Tegallalang Rice Terrace yang terkenal dengan sawah terasering hijau dan pemandangan panorama.
+K05,0,Tegallalang Rice Terrace,offersActivity,Sightseeing,0.659,accept,Wisatawan dapat mencoba ayunan di Tegallalang Rice Terrace yang terkenal dengan sawah terasering hijau dan pemandangan panorama.
+K16,2,Tegallalang Rice Terrace,offersActivity,Swing,0.585,accept,Peserta dapat naik ayunan di atas Tegallalang Rice Terrace sambil menikmati pemandangan sawah berundak.
+K16,2,Tegallalang Rice Terrace,offersActivity,Sightseeing,0.585,accept,Peserta dapat naik ayunan di atas Tegallalang Rice Terrace sambil menikmati pemandangan sawah berundak.
+K16,3,Tirta Mampeh Waterfall,offersActivity,ATVRide,0.44,accept,"Itinerari paket juga mencakup naik ATV di Ubud, kunjungan ke Pura Tirta Empul,"

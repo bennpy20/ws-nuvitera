@@ -1,24 +1,24 @@
-variasi,jenis,diharapkan,prediksi,skor,benar,baseline_pred,baseline_skor,baseline_benar,sbert_pred,sbert_skor,sbert_benar
-ayunan,ACTI,Swing,Swing,1.0,True,Swing,1.0,True,Swing,1.0,True
-quad bike,ACTI,ATVRide,ATVRide,1.0,True,ATVRide,1.0,True,ATVRide,1.0,True
-jip,ACTI,JeepTour,JeepTour,1.0,True,JeepTour,1.0,True,JeepTour,1.0,True
-lumba lumba,ACTI,DolphinWatching,DolphinWatching,1.0,True,DolphinWatching,1.0,True,DolphinWatching,1.0,True
-mendaki,ACTI,Trekking,Trekking,1.0,True,Trekking,1.0,True,Trekking,1.0,True
-berkemah,ACTI,Camping,Camping,1.0,True,Camping,1.0,True,Camping,1.0,True
-arung jeram,ACTI,Rafting,Rafting,1.0,True,Rafting,1.0,True,Rafting,1.0,True
-swing ride,ACTI,Swing,Swing,0.87,True,Swing,0.688,True,Swing,0.87,True
-jeep safari,ACTI,JeepTour,JeepTour,0.855,True,JeepTour,0.577,True,JeepTour,0.855,True
-motor quad,ACTI,ATVRide,ATVRide,0.842,True,ATVRide,0.451,True,ATVRide,0.842,True
-treking,ACTI,Trekking,Trekking,0.821,True,Trekking,0.716,True,Trekking,0.821,True
-snorkling,ACTI,Snorkeling,Snorkeling,0.925,True,Snorkeling,0.668,True,Snorkeling,0.925,True
-scuba,ACTI,Diving,Diving,0.717,True,DolphinWatching,0.102,False,Diving,0.717,True
-river rafting,ACTI,Rafting,Rafting,0.926,True,Rafting,0.721,True,Rafting,0.926,True
-camp site,ACTI,Camping,Camping,0.885,True,Camping,0.642,True,Camping,0.885,True
-melihat lumba lumba di laut,ACTI,DolphinWatching,DolphinWatching,0.946,True,DolphinWatching,0.887,True,DolphinWatching,0.946,True
-Pandawa Beach,DEST,Pantai Pandawa,Pantai Pandawa,1.0,True,Pantai Pandawa,1.0,True,Pantai Pandawa,1.0,True
-Kuta Beach,DEST,Pantai Kuta,Pantai Kuta,1.0,True,Pantai Kuta,1.0,True,Pantai Kuta,1.0,True
-Air Terjun Tegenungan,DEST,Tegenungan Waterfall,Tegenungan Waterfall,1.0,True,Tegenungan Waterfall,1.0,True,Tegenungan Waterfall,1.0,True
-Tegalalang Rice Terraces,DEST,Tegallalang Rice Terrace,Tegallalang Rice Terrace,0.903,True,Tegallalang Rice Terrace,0.863,True,Belimbing Rice Terraces,0.978,False
-Sawah Terasering Tegallalang,DEST,Tegallalang Rice Terrace,Tegallalang Rice Terrace,0.451,True,Tegallalang Rice Terrace,0.492,True,Batulantang Waterfall,0.759,False
-Tegenungan Falls,DEST,Tegenungan Waterfall,Tegenungan Waterfall,0.658,True,Tegenungan Waterfall,0.783,True,Yangapi Waterfall,0.781,False
-Monkey Forest Ubud,DEST,Mandala Suci Wenara Wana,Mandala Suci Wenara Wana,0.944,True,Mandala Suci Wenara Wana,0.914,True,Mandala Suci Wenara Wana,0.99,True
+variasi,jenis,diharapkan,prediksi,skor,benar,baseline_pred,baseline_skor,baseline_benar
+ayunan,ACTI,Swing,Swing,1.0,True,Swing,1.0,True
+quad bike,ACTI,ATVRide,ATVRide,1.0,True,ATVRide,1.0,True
+jip,ACTI,JeepTour,JeepTour,1.0,True,JeepTour,1.0,True
+lumba lumba,ACTI,DolphinWatching,DolphinWatching,1.0,True,DolphinWatching,1.0,True
+mendaki,ACTI,Trekking,Trekking,1.0,True,Trekking,1.0,True
+berkemah,ACTI,Camping,Camping,1.0,True,Camping,1.0,True
+arung jeram,ACTI,Rafting,Rafting,1.0,True,Rafting,1.0,True
+swing ride,ACTI,Swing,Swing,0.87,True,Swing,0.688,True
+jeep safari,ACTI,JeepTour,JeepTour,0.855,True,JeepTour,0.577,True
+motor quad,ACTI,ATVRide,ATVRide,0.842,True,ATVRide,0.451,True
+treking,ACTI,Trekking,Trekking,0.821,True,Trekking,0.716,True
+snorkling,ACTI,Snorkeling,Snorkeling,0.925,True,Snorkeling,0.668,True
+scuba,ACTI,Diving,Diving,0.717,True,DolphinWatching,0.102,False
+river rafting,ACTI,Rafting,Rafting,0.926,True,Rafting,0.721,True
+camp site,ACTI,Camping,Camping,0.885,True,Camping,0.642,True
+melihat lumba lumba di laut,ACTI,DolphinWatching,DolphinWatching,0.946,True,DolphinWatching,0.887,True
+Pandawa Beach,DEST,Pantai Pandawa,Pantai Pandawa,1.0,True,Pantai Pandawa,1.0,True
+Kuta Beach,DEST,Pantai Kuta,Pantai Kuta,1.0,True,Pantai Kuta,1.0,True
+Air Terjun Tegenungan,DEST,Tegenungan Waterfall,Tegenungan Waterfall,1.0,True,Tegenungan Waterfall,1.0,True
+Tegalalang Rice Terraces,DEST,Tegallalang Rice Terrace,Belimbing Rice Terraces,0.978,False,Tegallalang Rice Terrace,0.863,True
+Sawah Terasering Tegallalang,DEST,Tegallalang Rice Terrace,Batulantang Waterfall,0.759,False,Tegallalang Rice Terrace,0.492,True
+Tegenungan Falls,DEST,Tegenungan Waterfall,Yangapi Waterfall,0.781,False,Tegenungan Waterfall,0.783,True
+Monkey Forest Ubud,DEST,Mandala Suci Wenara Wana,Mandala Suci Wenara Wana,0.99,True,Mandala Suci Wenara Wana,0.914,True

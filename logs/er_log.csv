@@ -1,46 +1,73 @@
 doc,sent,mention,ner_label,resolved_kind,top1,uri,score,decision,note,top2,score2,top3,score3
-K01,0,Bali,CANDIDATE,ACTIVITY,Swing,http://ecotourism-bali.example.org/ontology#Swing,0.738,review,,BUKIT USADHA BALI,0.665,Bukit Asah Bali - Tempat Camping di Bali,0.645
-K01,1,Bali,CANDIDATE,ACTIVITY,Swing,http://ecotourism-bali.example.org/ontology#Swing,0.738,review,,BUKIT USADHA BALI,0.665,Bukit Asah Bali - Tempat Camping di Bali,0.645
-K02,0,Banjir,CANDIDATE,ACTIVITY,HotSpringBathing,http://ecotourism-bali.example.org/ontology#HotSpringBathing,0.774,nil,tak-ada-di-KB,,,,
-K02,0,Denpasar,REGION,REGION,Kota Denpasar,http://ecotourism-bali.example.org/resource/Kota_Denpasar,1.0,accept,,Denpasar Timur,0.674,Denpasar Selatan,0.643
-K02,2,Bali,CANDIDATE,ACTIVITY,Swing,http://ecotourism-bali.example.org/ontology#Swing,0.738,review,,BUKIT USADHA BALI,0.665,Bukit Asah Bali - Tempat Camping di Bali,0.645
-K03,0,Bali,CANDIDATE,ACTIVITY,Swing,http://ecotourism-bali.example.org/ontology#Swing,0.738,review,,BUKIT USADHA BALI,0.665,Bukit Asah Bali - Tempat Camping di Bali,0.645
-K03,2,Bali,CANDIDATE,ACTIVITY,Swing,http://ecotourism-bali.example.org/ontology#Swing,0.738,review,,BUKIT USADHA BALI,0.665,Bukit Asah Bali - Tempat Camping di Bali,0.645
-K04,0,Bali,CANDIDATE,ACTIVITY,Swing,http://ecotourism-bali.example.org/ontology#Swing,0.738,review,,BUKIT USADHA BALI,0.665,Bukit Asah Bali - Tempat Camping di Bali,0.645
-K05,0,Tegallalang Rice Terrace,DESTINATION,DESTINATION,Tegallalang Rice Terrace,http://ecotourism-bali.example.org/resource/BL0302015,1.0,accept,,Rice terrace,0.825,Belimbing Rice Terraces,0.728
-K05,1,ayunan,ACTIVITY,ACTIVITY,Swing,http://ecotourism-bali.example.org/ontology#Swing,1.0,accept,,TempleVisit,0.94,Rafting,0.936
-K05,1,pemandangan,ACTIVITY,ACTIVITY,Sightseeing,http://ecotourism-bali.example.org/ontology#Sightseeing,1.0,accept,,Trekking,0.727,Swing,0.702
-K05,1,panorama,ACTIVITY,ACTIVITY,Sightseeing,http://ecotourism-bali.example.org/ontology#Sightseeing,1.0,accept,,Trekking,0.592,Swing,0.582
-K05,3,Tegallalang,REGION,REGION,Tegallalang,http://ecotourism-bali.example.org/resource/Kec_0306,1.0,accept,,Petang,0.555,Tembuku,0.497
-K05,5,ayunan,ACTIVITY,ACTIVITY,Swing,http://ecotourism-bali.example.org/ontology#Swing,1.0,accept,,TempleVisit,0.94,Rafting,0.936
-K05,8,Transnational Institute,CANDIDATE,ACTIVITY,ATVRide,http://ecotourism-bali.example.org/ontology#ATVRide,0.567,review,,Trekking,0.403,CulturalPerformance,0.395
-K06,2,Tegallalang Rice Terrace,DESTINATION,DESTINATION,Tegallalang Rice Terrace,http://ecotourism-bali.example.org/resource/BL0302015,1.0,accept,,Rice terrace,0.825,Belimbing Rice Terraces,0.728
-K07,0,UU Nomor,CANDIDATE,ACTIVITY,Swing,http://ecotourism-bali.example.org/ontology#Swing,0.444,reject,,Trekking,0.442,ATVRide,0.436
-K09,0,Bali,CANDIDATE,ACTIVITY,Swing,http://ecotourism-bali.example.org/ontology#Swing,0.738,review,,BUKIT USADHA BALI,0.665,Bukit Asah Bali - Tempat Camping di Bali,0.645
-K09,0,Bali,CANDIDATE,ACTIVITY,Swing,http://ecotourism-bali.example.org/ontology#Swing,0.738,review,,BUKIT USADHA BALI,0.665,Bukit Asah Bali - Tempat Camping di Bali,0.645
-K10,0,Peraturan Gubernur,CANDIDATE,ACTIVITY,Camping,http://ecotourism-bali.example.org/ontology#Camping,0.483,reject,tak-ada-di-KB,,,,
-K11,0,Peraturan Gubernur,CANDIDATE,ACTIVITY,Camping,http://ecotourism-bali.example.org/ontology#Camping,0.483,reject,tak-ada-di-KB,,,,
-K11,0,Peraturan Gubernur,CANDIDATE,ACTIVITY,Camping,http://ecotourism-bali.example.org/ontology#Camping,0.483,reject,tak-ada-di-KB,,,,
-K12,2,Bali,CANDIDATE,ACTIVITY,Swing,http://ecotourism-bali.example.org/ontology#Swing,0.738,review,,BUKIT USADHA BALI,0.665,Bukit Asah Bali - Tempat Camping di Bali,0.645
-K12,2,Lombok,CANDIDATE,ACTIVITY,CulturalPerformance,http://ecotourism-bali.example.org/ontology#CulturalPerformance,0.528,reject,,Rafting,0.483,Swing,0.467
-K14,0,Bali,CANDIDATE,ACTIVITY,Swing,http://ecotourism-bali.example.org/ontology#Swing,0.738,review,,BUKIT USADHA BALI,0.665,Bukit Asah Bali - Tempat Camping di Bali,0.645
-K14,1,Penta-Helix,CANDIDATE,ACTIVITY,Swing,http://ecotourism-bali.example.org/ontology#Swing,0.523,reject,,CulturalPerformance,0.522,ATVRide,0.501
-K14,3,SEM-PLS,CANDIDATE,ACTIVITY,JeepTour,http://ecotourism-bali.example.org/ontology#JeepTour,0.521,reject,tak-ada-di-KB,,,,
-K14,3,Penta-Helix,CANDIDATE,ACTIVITY,Swing,http://ecotourism-bali.example.org/ontology#Swing,0.523,reject,,CulturalPerformance,0.522,ATVRide,0.501
+contoh_uji,0,Tegallalang Rice Terrace,DESTINATION,DESTINATION,Tegallalang Rice Terrace,http://ecotourism-bali.example.org/resource/BL0302015,1.0,accept,,Belimbing Rice Terraces,0.975,Rice terrace,0.97
+contoh_uji,0,ayunan,ACTIVITY,ACTIVITY,Swing,http://ecotourism-bali.example.org/ontology#Swing,1.0,accept,,TempleVisit,0.94,Rafting,0.936
+contoh_uji,0,ATV,ACTIVITY,ACTIVITY,ATVRide,http://ecotourism-bali.example.org/ontology#ATVRide,1.0,accept,,JeepTour,0.622,Trekking,0.45
+contoh_uji,3,quad bike,ACTIVITY,ACTIVITY,ATVRide,http://ecotourism-bali.example.org/ontology#ATVRide,1.0,accept,,Cycling,0.719,JeepTour,0.461
+contoh_uji,3,jeep tour,ACTIVITY,ACTIVITY,JeepTour,http://ecotourism-bali.example.org/ontology#JeepTour,1.0,accept,,ATVRide,0.586,Trekking,0.381
+contoh_uji,3,Gunung Batur,DESTINATION,DESTINATION,Gunung batur,http://ecotourism-bali.example.org/resource/BL0602018,1.0,accept,,"Tugu TWA Gunung Batur, Bukit Payang",0.835,Bukit Payang,0.82
+contoh_uji,3,Bangli,REGION,REGION,Kabupaten Bangli,http://ecotourism-bali.example.org/resource/Kab_Bangli,1.0,accept,,Bangli,1.0,Kuta,0.711
+contoh_uji,4,Pandawa Beach,DESTINATION,DESTINATION,Pantai Pandawa,http://ecotourism-bali.example.org/resource/BL0202001,1.0,accept,ambigu-konteks,PANTAI PONJOK BATU,0.722,Canggu beach,0.706
+contoh_uji,4,Badung,REGION,REGION,Kabupaten Badung,http://ecotourism-bali.example.org/resource/Kab_Badung,1.0,accept,,Sawan,0.661,Busungbiu,0.605
+contoh_uji,4,snorkeling,ACTIVITY,ACTIVITY,Snorkeling,http://ecotourism-bali.example.org/ontology#Snorkeling,1.0,accept,,Diving,0.591,Rafting,0.51
+contoh_uji,4,sightseeing,ACTIVITY,ACTIVITY,Sightseeing,http://ecotourism-bali.example.org/ontology#Sightseeing,1.0,accept,,Trekking,0.69,TempleVisit,0.681
+contoh_uji,5,Air Terjun Tegenungan,DESTINATION,DESTINATION,Tegenungan Waterfall,http://ecotourism-bali.example.org/resource/BL0301044,1.0,accept,,Air Terjun Langgahan,0.946,Air Terjun Pengempu,0.94
+contoh_uji,5,ATV,ACTIVITY,ACTIVITY,ATVRide,http://ecotourism-bali.example.org/ontology#ATVRide,1.0,accept,,JeepTour,0.622,Trekking,0.45
+contoh_uji,5,Pantai Kuta,DESTINATION,DESTINATION,Pantai Kuta,http://ecotourism-bali.example.org/resource/BL0202050,1.0,accept,ambigu-konteks,pantai kuta,1.0,Korawa Beach,0.933
+contoh_uji,5,lumba lumba,ACTIVITY,ACTIVITY,DolphinWatching,http://ecotourism-bali.example.org/ontology#DolphinWatching,1.0,accept,,CulturalPerformance,0.502,Swing,0.471
+contoh_uji,5,Pantai Lovina,DESTINATION,DESTINATION,Pantai Lovina,http://ecotourism-bali.example.org/resource/BL0502033,1.0,accept,,Cemagi Beach,0.951,Pantai Sembiran,0.948
+contoh_uji,6,Sekumpul Waterfall,DESTINATION,DESTINATION,Sekumpul waterfall,http://ecotourism-bali.example.org/resource/BL0503002,1.0,accept,ambigu-popularitas,Tegenungan Waterfall,0.977,Temesi Waterfall,0.976
+contoh_uji,6,trekking,ACTIVITY,ACTIVITY,Trekking,http://ecotourism-bali.example.org/ontology#Trekking,1.0,accept,,Swing,0.765,ATVRide,0.744
+contoh_uji,6,Buleleng,REGION,REGION,Kabupaten Buleleng,http://ecotourism-bali.example.org/resource/Kab_Buleleng,1.0,accept,,Buleleng,1.0,Abiansemal,0.703
+contoh_uji,7,berendam,ACTIVITY,ACTIVITY,HotSpringBathing,http://ecotourism-bali.example.org/ontology#HotSpringBathing,1.0,accept,,TempleVisit,0.736,Diving,0.73
+contoh_uji,7,Pemandian Air Panas Banjar,DESTINATION,DESTINATION,Pemandian Air Panas Banjar,http://ecotourism-bali.example.org/resource/BL0501001,1.0,accept,,Pemandian Air Panas Belulang,0.843,Pemandian Air Panas Penatahan Kaja,0.838
+contoh_uji,7,Buleleng,REGION,REGION,Kabupaten Buleleng,http://ecotourism-bali.example.org/resource/Kab_Buleleng,1.0,accept,,Buleleng,1.0,Abiansemal,0.703
+contoh_uji,9,Sacred Monkey Forest,DESTINATION,DESTINATION,Mandala Suci Wenara Wana,http://ecotourism-bali.example.org/resource/BL0301050,1.0,accept,,Sangeh Monkey Forest,0.874,Hutan Desa,0.714
+contoh_uji,9,Ubud,REGION,REGION,Ubud,http://ecotourism-bali.example.org/resource/Kec_0307,1.0,accept,,Kuta,0.866,Mengwi,0.823
+K01,0,Bali,CANDIDATE,,,,,skip,nama terlalu umum,,,,
+K01,1,Bali,CANDIDATE,,,,,skip,nama terlalu umum,,,,
+K02,0,Banjir,CANDIDATE,DESTINATION,Campuhan Antapan Waterfall,http://ecotourism-bali.example.org/resource/BL0401044,0.772,accept,,Krisik Waterfall,0.746,Air Terjun Blemantung,0.745
+K02,0,Denpasar,REGION,REGION,Kota Denpasar,http://ecotourism-bali.example.org/resource/Kota_Denpasar,1.0,accept,,Susut,0.71,Penebel,0.707
+K02,2,Bali,CANDIDATE,,,,,skip,nama terlalu umum,,,,
+K03,0,Bali,CANDIDATE,,,,,skip,nama terlalu umum,,,,
+K03,2,Bali,CANDIDATE,,,,,skip,nama terlalu umum,,,,
+K04,0,Bali,CANDIDATE,,,,,skip,nama terlalu umum,,,,
+K05,0,ayunan,ACTIVITY,ACTIVITY,Swing,http://ecotourism-bali.example.org/ontology#Swing,1.0,accept,,TempleVisit,0.94,Rafting,0.936
+K05,0,Tegallalang Rice Terrace,DESTINATION,DESTINATION,Tegallalang Rice Terrace,http://ecotourism-bali.example.org/resource/BL0302015,1.0,accept,,Belimbing Rice Terraces,0.975,Rice terrace,0.97
+K05,0,pemandangan,ACTIVITY,ACTIVITY,Sightseeing,http://ecotourism-bali.example.org/ontology#Sightseeing,1.0,accept,,Trekking,0.727,Swing,0.702
+K05,0,panorama,ACTIVITY,ACTIVITY,Sightseeing,http://ecotourism-bali.example.org/ontology#Sightseeing,1.0,accept,,Trekking,0.592,Swing,0.582
+K05,2,Tegallalang,REGION,REGION,Tegallalang,http://ecotourism-bali.example.org/resource/Kec_0306,1.0,accept,,Mengwi,0.945,Tembuku,0.933
+K05,4,ayunan,ACTIVITY,ACTIVITY,Swing,http://ecotourism-bali.example.org/ontology#Swing,1.0,accept,,TempleVisit,0.94,Rafting,0.936
+K05,5,Bali,CANDIDATE,,,,,skip,nama terlalu umum,,,,
+K05,7,Transnational Institute,CANDIDATE,REGION,Negara,http://ecotourism-bali.example.org/resource/Kec_0904,0.585,review,,GEOSITE TUMULI TOYA BUNGKAH,0.501,Pantai Jumpai,0.492
+K05,7,Bali,CANDIDATE,,,,,skip,nama terlalu umum,,,,
+K05,9,Bali,CANDIDATE,,,,,skip,nama terlalu umum,,,,
+K06,2,Tegallalang Rice Terrace,DESTINATION,DESTINATION,Tegallalang Rice Terrace,http://ecotourism-bali.example.org/resource/BL0302015,1.0,accept,,Belimbing Rice Terraces,0.975,Rice terrace,0.97
+K07,0,UU Nomor,CANDIDATE,REGION,Negara,http://ecotourism-bali.example.org/resource/Kec_0904,0.473,reject,,Air Terjun Langgahan,0.464,Jaran Hill,0.461
+K09,0,Bali,CANDIDATE,,,,,skip,nama terlalu umum,,,,
+K09,0,Bali,CANDIDATE,,,,,skip,nama terlalu umum,,,,
+K10,0,Peraturan Gubernur,CANDIDATE,REGION,Negara,http://ecotourism-bali.example.org/resource/Kec_0904,0.552,review,,Jaran Hill,0.484,Pantai Bonian,0.48
+K11,0,Peraturan Gubernur,CANDIDATE,REGION,Negara,http://ecotourism-bali.example.org/resource/Kec_0904,0.552,review,,Jaran Hill,0.484,Pantai Bonian,0.48
+K11,0,Peraturan Gubernur,CANDIDATE,REGION,Negara,http://ecotourism-bali.example.org/resource/Kec_0904,0.552,review,,Jaran Hill,0.484,Pantai Bonian,0.48
+K12,2,Bali,CANDIDATE,,,,,skip,nama terlalu umum,,,,
+K12,2,Lombok,CANDIDATE,DESTINATION,Air Terjun Munduk,http://ecotourism-bali.example.org/resource/BL0507004,0.609,review,,Bukit Yehpulu,0.582,Air terjun yeh selem,0.58
+K14,0,Bali,CANDIDATE,,,,,skip,nama terlalu umum,,,,
+K14,1,Penta-Helix,CANDIDATE,DESTINATION,Air Terjun Penikit,http://ecotourism-bali.example.org/resource/BL0206041,0.78,accept,,Penebel,0.711,Nusa Penida,0.685
+K14,3,SEM-PLS,CANDIDATE,DESTINATION,Air terjun yeh selem,http://ecotourism-bali.example.org/resource/BL0507007,0.578,review,,Seganing Waterfall,0.571,Seseh Beach,0.534
+K14,3,Penta-Helix,CANDIDATE,DESTINATION,Air Terjun Penikit,http://ecotourism-bali.example.org/resource/BL0206041,0.78,accept,,Penebel,0.711,Nusa Penida,0.685
 K15,0,ATV,ACTIVITY,ACTIVITY,ATVRide,http://ecotourism-bali.example.org/ontology#ATVRide,1.0,accept,,JeepTour,0.622,Trekking,0.45
-K15,2,Tegallalang Rice Terrace,DESTINATION,DESTINATION,Tegallalang Rice Terrace,http://ecotourism-bali.example.org/resource/BL0302015,1.0,accept,,Rice terrace,0.825,Belimbing Rice Terraces,0.728
+K15,2,Tegallalang Rice Terrace,DESTINATION,DESTINATION,Tegallalang Rice Terrace,http://ecotourism-bali.example.org/resource/BL0302015,1.0,accept,,Belimbing Rice Terraces,0.975,Rice terrace,0.97
 K15,4,ayunan,ACTIVITY,ACTIVITY,Swing,http://ecotourism-bali.example.org/ontology#Swing,1.0,accept,,TempleVisit,0.94,Rafting,0.936
-K15,6,antar-jemput hotel,CANDIDATE,ACTIVITY,TempleVisit,http://ecotourism-bali.example.org/ontology#TempleVisit,0.535,reject,tak-ada-di-KB,,,,
-K16,0,Tegallalang,REGION,REGION,Tegallalang,http://ecotourism-bali.example.org/resource/Kec_0306,1.0,accept,,Petang,0.555,Tembuku,0.497
-K16,0,Kabupaten Gianyar,REGION,REGION,Kabupaten Gianyar,http://ecotourism-bali.example.org/resource/Kab_Gianyar,1.0,accept,,Gianyar,0.737,Kabupaten Karangasem,0.623
+K15,6,antar-jemput hotel,CANDIDATE,DESTINATION,Wisata Kuta Beach,http://ecotourism-bali.example.org/resource/BL0202010,0.597,review,,Obyek wisata tibu gantung,0.566,B'Duur Camping Bedugul,0.558
+K16,0,Tegallalang,REGION,REGION,Tegallalang,http://ecotourism-bali.example.org/resource/Kec_0306,1.0,accept,,Mengwi,0.945,Tembuku,0.933
+K16,0,Kabupaten Gianyar,REGION,REGION,Kabupaten Gianyar,http://ecotourism-bali.example.org/resource/Kab_Gianyar,1.0,accept,,Gianyar,0.846,Kabupaten Karangasem,0.757
 K16,2,ayunan,ACTIVITY,ACTIVITY,Swing,http://ecotourism-bali.example.org/ontology#Swing,1.0,accept,,TempleVisit,0.94,Rafting,0.936
-K16,2,Tegallalang Rice Terrace,DESTINATION,DESTINATION,Tegallalang Rice Terrace,http://ecotourism-bali.example.org/resource/BL0302015,1.0,accept,,Rice terrace,0.825,Belimbing Rice Terraces,0.728
+K16,2,Tegallalang Rice Terrace,DESTINATION,DESTINATION,Tegallalang Rice Terrace,http://ecotourism-bali.example.org/resource/BL0302015,1.0,accept,,Belimbing Rice Terraces,0.975,Rice terrace,0.97
 K16,2,pemandangan,ACTIVITY,ACTIVITY,Sightseeing,http://ecotourism-bali.example.org/ontology#Sightseeing,1.0,accept,,Trekking,0.727,Swing,0.702
 K16,3,ATV,ACTIVITY,ACTIVITY,ATVRide,http://ecotourism-bali.example.org/ontology#ATVRide,1.0,accept,,JeepTour,0.622,Trekking,0.45
-K16,3,Ubud,REGION,REGION,Ubud,http://ecotourism-bali.example.org/resource/Kec_0307,1.0,accept,,Mengwi,0.469,Kuta,0.433
-K16,3,Pura Tirta Empul,CANDIDATE,ACTIVITY,TempleVisit,http://ecotourism-bali.example.org/ontology#TempleVisit,0.717,nil,tak-ada-di-KB,,,,
-K17,0,Top Bali Day Tours,CANDIDATE,ACTIVITY,Swing,http://ecotourism-bali.example.org/ontology#Swing,0.59,nil,tak-ada-di-KB,,,,
-K17,0,Bali,CANDIDATE,ACTIVITY,Swing,http://ecotourism-bali.example.org/ontology#Swing,0.738,review,,BUKIT USADHA BALI,0.665,Bukit Asah Bali - Tempat Camping di Bali,0.645
+K16,3,Ubud,REGION,REGION,Ubud,http://ecotourism-bali.example.org/resource/Kec_0307,1.0,accept,,Kuta,0.866,Mengwi,0.823
+K16,3,Pura Tirta Empul,CANDIDATE,DESTINATION,Tirta Mampeh Waterfall,http://ecotourism-bali.example.org/resource/BL0401017,0.884,accept,,Air Terjun Tirta Buana,0.867,PANTAI SERIRIT,0.779
+K17,0,Top Bali Day Tours,CANDIDATE,DESTINATION,Wisata Puncak JR Jembrana Bali,http://ecotourism-bali.example.org/resource/BL0901032,0.801,accept,,Bukit Asah Bali - Tempat Camping di Bali,0.733,Bukit Asaba Globe Bali,0.731
+K17,0,Bali,CANDIDATE,,,,,skip,nama terlalu umum,,,,
 K17,1,ATV,ACTIVITY,ACTIVITY,ATVRide,http://ecotourism-bali.example.org/ontology#ATVRide,1.0,accept,,JeepTour,0.622,Trekking,0.45
 K17,1,sunrise,ACTIVITY,ACTIVITY,Sightseeing,http://ecotourism-bali.example.org/ontology#Sightseeing,1.0,accept,,JeepTour,0.681,ATVRide,0.527
 K17,1,rafting,ACTIVITY,ACTIVITY,Rafting,http://ecotourism-bali.example.org/ontology#Rafting,1.0,accept,,Diving,0.523,HotSpringBathing,0.484

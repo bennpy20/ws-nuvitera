@@ -1,4 +1,28 @@
 doc,sent,mention,label,source
+contoh_uji,0,Tegallalang Rice Terrace,DESTINATION,EntityRuler
+contoh_uji,0,ayunan,ACTIVITY,EntityRuler
+contoh_uji,0,ATV,ACTIVITY,EntityRuler
+contoh_uji,3,quad bike,ACTIVITY,EntityRuler
+contoh_uji,3,jeep tour,ACTIVITY,EntityRuler
+contoh_uji,3,Gunung Batur,DESTINATION,EntityRuler
+contoh_uji,3,Bangli,REGION,EntityRuler
+contoh_uji,4,Pandawa Beach,DESTINATION,EntityRuler
+contoh_uji,4,Badung,REGION,EntityRuler
+contoh_uji,4,snorkeling,ACTIVITY,EntityRuler
+contoh_uji,4,sightseeing,ACTIVITY,EntityRuler
+contoh_uji,5,Air Terjun Tegenungan,DESTINATION,EntityRuler
+contoh_uji,5,ATV,ACTIVITY,EntityRuler
+contoh_uji,5,Pantai Kuta,DESTINATION,EntityRuler
+contoh_uji,5,lumba lumba,ACTIVITY,EntityRuler
+contoh_uji,5,Pantai Lovina,DESTINATION,EntityRuler
+contoh_uji,6,Sekumpul Waterfall,DESTINATION,EntityRuler
+contoh_uji,6,trekking,ACTIVITY,EntityRuler
+contoh_uji,6,Buleleng,REGION,EntityRuler
+contoh_uji,7,berendam,ACTIVITY,EntityRuler
+contoh_uji,7,Pemandian Air Panas Banjar,DESTINATION,EntityRuler
+contoh_uji,7,Buleleng,REGION,EntityRuler
+contoh_uji,9,Sacred Monkey Forest,DESTINATION,EntityRuler
+contoh_uji,9,Ubud,REGION,EntityRuler
 K01,0,Bali,CANDIDATE,transformer:GPE
 K01,1,Bali,CANDIDATE,transformer:GPE
 K02,0,Banjir,CANDIDATE,transformer:GPE
@@ -7,13 +31,16 @@ K02,2,Bali,CANDIDATE,transformer:GPE
 K03,0,Bali,CANDIDATE,transformer:GPE
 K03,2,Bali,CANDIDATE,transformer:GPE
 K04,0,Bali,CANDIDATE,transformer:GPE
+K05,0,ayunan,ACTIVITY,EntityRuler
 K05,0,Tegallalang Rice Terrace,DESTINATION,EntityRuler
-K05,1,ayunan,ACTIVITY,EntityRuler
-K05,1,pemandangan,ACTIVITY,EntityRuler
-K05,1,panorama,ACTIVITY,EntityRuler
-K05,3,Tegallalang,REGION,EntityRuler
-K05,5,ayunan,ACTIVITY,EntityRuler
-K05,8,Transnational Institute,CANDIDATE,transformer:ORG
+K05,0,pemandangan,ACTIVITY,EntityRuler
+K05,0,panorama,ACTIVITY,EntityRuler
+K05,2,Tegallalang,REGION,EntityRuler
+K05,4,ayunan,ACTIVITY,EntityRuler
+K05,5,Bali,CANDIDATE,transformer:GPE
+K05,7,Transnational Institute,CANDIDATE,transformer:ORG
+K05,7,Bali,CANDIDATE,transformer:GPE
+K05,9,Bali,CANDIDATE,transformer:GPE
 K06,2,Tegallalang Rice Terrace,DESTINATION,EntityRuler
 K07,0,UU Nomor,CANDIDATE,transformer:ORG
 K09,0,Bali,CANDIDATE,transformer:GPE

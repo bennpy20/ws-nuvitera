@@ -453,7 +453,8 @@ exd:BL0201002 a ex:RecreationalPark,
     ex:rating 4.5 ;
     ex:ratingCount "7116"^^xsd:nonNegativeInteger .
 
-exd:BL0201019 a ex:RiceTerrace ;
+exd:BL0201019 a ex:AdventureSite,
+        ex:NaturalDestination ;
     rdfs:label "Objek Wisata Sangeh" ;
     ex:categoryLabel "Umum" ;
     ex:destinationId "BL0201019" ;
@@ -1055,8 +1056,7 @@ exd:BL0204023 a ex:Beach ;
     ex:rating 4.5 ;
     ex:ratingCount "696"^^xsd:nonNegativeInteger .
 
-exd:BL0205007 a ex:AdventureSite,
-        ex:NaturalDestination ;
+exd:BL0205007 a ex:NaturalDestination ;
     rdfs:label "Alas Kedaton" ;
     ex:categoryLabel "Umum" ;
     ex:destinationId "BL0205007" ;
@@ -1359,8 +1359,7 @@ exd:BL0206038 a ex:Waterfall ;
     ex:rating 4.5 ;
     ex:ratingCount "3357"^^xsd:nonNegativeInteger .
 
-exd:BL0206039 a ex:AdventureSite,
-        ex:NaturalDestination ;
+exd:BL0206039 a ex:NaturalDestination ;
     rdfs:label "Lembah Bidadari" ;
     ex:categoryLabel "Umum" ;
     ex:destinationId "BL0206039" ;
@@ -1444,7 +1443,7 @@ exd:BL0206049 a ex:MountainAndHill ;
     ex:rating 4.4 ;
     ex:ratingCount "45"^^xsd:nonNegativeInteger .
 
-exd:BL0206051 a ex:Beach ;
+exd:BL0206051 a ex:NaturalDestination ;
     rdfs:label "Wisata Tukad Ngongkong" ;
     ex:categoryLabel "Umum" ;
     ex:destinationId "BL0206051" ;
@@ -2661,7 +2660,8 @@ exd:BL0403004 a ex:Beach ;
     ex:rating 4.8 ;
     ex:ratingCount "68"^^xsd:nonNegativeInteger .
 
-exd:BL0403007 a ex:NaturalDestination ;
+exd:BL0403007 a ex:AdventureSite,
+        ex:NaturalDestination ;
     rdfs:label "Wisata Alam Dudu" ;
     ex:categoryLabel "Umum" ;
     ex:destinationId "BL0403007" ;
@@ -4485,7 +4485,8 @@ exd:BL0603003 a ex:Lake ;
     ex:rating 4.6 ;
     ex:ratingCount "66"^^xsd:nonNegativeInteger .
 
-exd:BL0603010 a ex:Beach ;
+exd:BL0603010 a ex:AdventureSite,
+        ex:NaturalDestination ;
     rdfs:label "Wisata Alam kutuh" ;
     ex:categoryLabel "Umum" ;
     ex:destinationId "BL0603010" ;
@@ -4521,7 +4522,7 @@ exd:BL0603019 a ex:Waterfall ;
     ex:rating 4.6 ;
     ex:ratingCount "120"^^xsd:nonNegativeInteger .
 
-exd:BL0603020 a ex:MountainAndHill ;
+exd:BL0603020 a ex:NaturalDestination ;
     rdfs:label "Lembah Pantunan" ;
     ex:categoryLabel "Umum" ;
     ex:destinationId "BL0603020" ;
@@ -4545,7 +4546,8 @@ exd:BL0603021 a ex:Waterfall ;
     ex:rating 4.7 ;
     ex:ratingCount "483"^^xsd:nonNegativeInteger .
 
-exd:BL0603022 a ex:Waterfall ;
+exd:BL0603022 a ex:AdventureSite,
+        ex:NaturalDestination ;
     rdfs:label "Objek Wisata Tukad Batu Liuu" ;
     ex:categoryLabel "Umum" ;
     ex:destinationId "BL0603022" ;
@@ -5887,8 +5889,7 @@ exd:BL0803008 a ex:Beach ;
     ex:rating 4.4 ;
     ex:ratingCount "212"^^xsd:nonNegativeInteger .
 
-exd:BL0804001 a ex:AdventureSite,
-        ex:NaturalDestination ;
+exd:BL0804001 a ex:NaturalDestination ;
     rdfs:label "Savana Tianyar" ;
     ex:categoryLabel "Umum" ;
     ex:destinationId "BL0804001" ;
@@ -5972,7 +5973,7 @@ exd:BL0804010 a ex:MountainAndHill ;
     ex:rating 4.3 ;
     ex:ratingCount "3"^^xsd:nonNegativeInteger .
 
-exd:BL0804012 a ex:Beach ;
+exd:BL0804012 a ex:NaturalDestination ;
     rdfs:label "Savana Nusu" ;
     ex:categoryLabel "Umum" ;
     ex:destinationId "BL0804012" ;
@@ -6671,7 +6672,7 @@ exd:BL0901059 a ex:Lake ;
     ex:rating 4.6 ;
     ex:ratingCount "501"^^xsd:nonNegativeInteger .
 
-exd:BL0901060 a ex:Waterfall ;
+exd:BL0901060 a ex:NaturalDestination ;
     rdfs:label "Wisata tibu bunter" ;
     ex:categoryLabel "Umum" ;
     ex:destinationId "BL0901060" ;
@@ -6841,7 +6842,8 @@ exd:BL0903005 a ex:Beach ;
     ex:rating 4.5 ;
     ex:ratingCount "709"^^xsd:nonNegativeInteger .
 
-exd:BL0903006 a ex:RiceTerrace ;
+exd:BL0903006 a ex:AdventureSite,
+        ex:NaturalDestination ;
     rdfs:label "Wisata Alam Teras Pangkung Jangu" ;
     ex:categoryLabel "Umum" ;
     ex:destinationId "BL0903006" ;
@@ -6889,7 +6891,7 @@ exd:BL0904003 a ex:NaturalDestination,
     ex:rating 4.7 ;
     ex:ratingCount "25"^^xsd:nonNegativeInteger .
 
-exd:BL0904006 a ex:Lake ;
+exd:BL0904006 a ex:NaturalDestination ;
     rdfs:label "Wisata Sungai Mdk.tumpeng" ;
     ex:categoryLabel "Umum" ;
     ex:destinationId "BL0904006" ;

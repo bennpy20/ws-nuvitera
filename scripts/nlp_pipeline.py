@@ -23,6 +23,7 @@ from semantic_utils import (EX, Embedder, Resolver, build_kb, decide, default_th
 
 NER_LABELS = ("DESTINATION", "ACTIVITY", "REGION")
 GENERIC_LABELS = {"GPE", "LOC", "FAC", "ORG"}                    # label NER umum spaCy yang dicoba di-resolve
+GENERIC_NAMES = {"bali", "pulau bali", "indonesia", "jawa", "java", "asia"}
 PRIORITY = {"DESTINATION": 0, "ACTIVITY": 1, "REGION": 2}
 TRIGGERS = re.compile(r"\b(menawarkan|menyediakan|tersedia|terdapat|bisa|dapat|mencoba|offers?|offering|provides?|"
                         r"available|enjoy|try|includes?|paket|package|tours?)\b", re.I)
@@ -158,7 +159,11 @@ def process(doc_id, text, ner, resolver, emb, protos, acc, rev, rel_thr):
         resolved = []
         for m in s["mentions"]:
             ner_rows.append(dict(doc=doc_id, sent=si, mention=m["text"], label=m["label"], source=m["source"]))
-            kinds = {"DESTINATION", "ACTIVITY", "REGION"} if m["label"] == "CANDIDATE" else {m["label"]}
+            if m["label"] == "CANDIDATE" and norm(m["text"]) in GENERIC_NAMES:
+                er_rows.append(dict(doc=doc_id, sent=si, mention=m["text"], ner_label=m["label"],
+                decision="skip", note="nama terlalu umum"))
+                continue
+            kinds = {"DESTINATION", "REGION"} if m["label"] == "CANDIDATE" else {m["label"]}
             cands = resolver.resolve(m["text"], kinds=kinds)
             if not cands:
                 continue

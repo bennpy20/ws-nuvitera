@@ -1,0 +1,11 @@
+doc,sent,mention,ner_label,resolved_kind,top1,uri,score,decision,note,top2,score2,top3,score3
+demo,0,Pandawa Beach,DESTINATION,DESTINATION,Pantai Pandawa,http://ecotourism-bali.example.org/resource/BL0202001,1.0,accept,ambigu-konteks,PANTAI PONJOK BATU,0.722,Canggu beach,0.706
+demo,0,Badung,REGION,REGION,Kabupaten Badung,http://ecotourism-bali.example.org/resource/Kab_Badung,1.0,accept,,Sawan,0.661,Busungbiu,0.605
+demo,0,snorkeling,ACTIVITY,ACTIVITY,Snorkeling,http://ecotourism-bali.example.org/ontology#Snorkeling,1.0,accept,,Diving,0.591,Rafting,0.51
+demo,0,sightseeing,ACTIVITY,ACTIVITY,Sightseeing,http://ecotourism-bali.example.org/ontology#Sightseeing,1.0,accept,,Trekking,0.69,TempleVisit,0.681
+demo,1,Tegalalang Rice Terraces,CANDIDATE,DESTINATION,Belimbing Rice Terraces,http://ecotourism-bali.example.org/resource/BL0402009,0.978,accept,,Tegallalang Rice Terrace,0.964,Rice terrace,0.953
+demo,1,bali swing,ACTIVITY,ACTIVITY,Swing,http://ecotourism-bali.example.org/ontology#Swing,1.0,accept,,CulturalPerformance,0.447,Rafting,0.439
+demo,1,quad bike,ACTIVITY,ACTIVITY,ATVRide,http://ecotourism-bali.example.org/ontology#ATVRide,1.0,accept,,Cycling,0.719,JeepTour,0.461
+demo,2,ATV,ACTIVITY,ACTIVITY,ATVRide,http://ecotourism-bali.example.org/ontology#ATVRide,1.0,accept,,JeepTour,0.622,Trekking,0.45
+demo,2,Pantai Kuta,DESTINATION,DESTINATION,Pantai Kuta,http://ecotourism-bali.example.org/resource/BL0202050,1.0,accept,ambigu-popularitas,pantai kuta,1.0,Korawa Beach,0.933
+demo,3,Air Terjun Tegenungan,DESTINATION,DESTINATION,Tegenungan Waterfall,http://ecotourism-bali.example.org/resource/BL0301044,1.0,accept,,Air Terjun Langgahan,0.946,Air Terjun Pengempu,0.94
