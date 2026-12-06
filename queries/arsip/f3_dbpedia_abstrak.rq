@@ -1,0 +1,26 @@
+# F3 (federasi: Fuseki lokal + DBpedia) - abstrak bahasa Inggris dari DBpedia untuk 5 destinasi terpopuler
+# yang bertaut owl:sameAs ke dbr:Resource.
+PREFIX ex:   <http://ecotourism-bali.example.org/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX owl:  <http://www.w3.org/2002/07/owl#>
+PREFIX dbo:  <http://dbpedia.org/ontology/>
+
+SELECT ?nama ?dbr ?abstrak
+WHERE {
+  {
+    SELECT ?d ?nama ?ulasan ?dbr
+    WHERE {
+      ?d ex:destinationId ?id ;
+         rdfs:label ?nama ;
+         ex:ratingCount ?ulasan ;
+         owl:sameAs ?dbr .
+      FILTER(STRSTARTS(STR(?dbr), "http://dbpedia.org/resource/"))
+    }
+    ORDER BY DESC(?ulasan)
+    LIMIT 5
+  }
+  SERVICE <https://dbpedia.org/sparql> {
+    ?dbr dbo:abstract ?abstrak .
+    FILTER(LANG(?abstrak) = "en")
+  }
+}

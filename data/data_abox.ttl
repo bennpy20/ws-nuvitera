@@ -1827,8 +1827,7 @@ exd:BL0302015 a ex:RiceTerrace ;
     ex:latitude -8.4317112 ;
     ex:locatedInKecamatan exd:Kec_0302 ;
     ex:longitude 115.279303 ;
-    ex:offersActivity ex:ATVRide,
-        ex:Sightseeing,
+    ex:offersActivity ex:Sightseeing,
         ex:Swing ;
     ex:rating 4.4 ;
     ex:ratingCount "52316"^^xsd:nonNegativeInteger .
@@ -2282,7 +2281,6 @@ exd:BL0401017 a ex:HotSpring,
     ex:latitude -8.2542302 ;
     ex:locatedInKecamatan exd:Kec_0401 ;
     ex:longitude 115.179959 ;
-    ex:offersActivity ex:ATVRide ;
     ex:rating 4.8 ;
     ex:ratingCount "31"^^xsd:nonNegativeInteger .
 
@@ -2999,7 +2997,6 @@ exd:BL0501001 a ex:HotSpring ;
     ex:latitude -8.2106057 ;
     ex:locatedInKecamatan exd:Kec_0501 ;
     ex:longitude 114.9670186 ;
-    ex:offersActivity ex:HotSpringBathing ;
     ex:rating 4.3 ;
     ex:ratingCount "4032"^^xsd:nonNegativeInteger .
 
@@ -3507,7 +3504,6 @@ exd:BL0503002 a ex:Waterfall ;
     ex:latitude -8.1775308 ;
     ex:locatedInKecamatan exd:Kec_0503 ;
     ex:longitude 115.1825825 ;
-    ex:offersActivity ex:Trekking ;
     ex:rating 4.3 ;
     ex:ratingCount "2134"^^xsd:nonNegativeInteger .
 
@@ -4254,8 +4250,6 @@ exd:BL0602018 a ex:MountainAndHill ;
     ex:latitude -8.259093 ;
     ex:locatedInKecamatan exd:Kec_0602 ;
     ex:longitude 115.3374441 ;
-    ex:offersActivity ex:ATVRide,
-        ex:JeepTour ;
     ex:rating 5.0 ;
     ex:ratingCount "16"^^xsd:nonNegativeInteger .
 

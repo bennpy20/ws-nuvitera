@@ -1,0 +1,343 @@
+﻿kind,local_id,local_name,rank,wd_qid,wd_label,wd_classes,dist_km,name_score,dbpedia,decision,approve,note
+DESTINATION,BL0101022,Pantai Perancak,1,Q14656084,Perancak,desa,0.55,0.9,,review,,
+DESTINATION,BL0101028,Pantai Sindhu,1,Q25326485,Sindhu,beach,0.02,0.9,,auto,,
+DESTINATION,BL0101039,Pantai Matahari Terbit Sanur,1,Q1789991,Sanur Beach,beach,1.5,0.629,,review,,QID dipakai entitas lain dengan skor lebih tinggi
+DESTINATION,BL0101043,Pantai Candikusuma,1,Q12478291,Candikusuma,desa,0.09,0.9,,review,,
+DESTINATION,BL0101054,Pantai Sanur,1,Q1789991,Sanur Beach,beach,1.13,1.0,,auto,,
+DESTINATION,BL0101054,Pantai Sanur,2,Q19739056,Sanur,kelurahan,1.33,0.9,,review,,
+DESTINATION,BL0101055,Turtle Conservation And Education Center,1,Q124962509,Turtle Conservation And Education Center,geographical feature; museum,0.0,1.0,,review,,
+DESTINATION,BL0101056,Pantai,1,Q125739035,Stuja di Pantai,geographical feature; café,1.37,0.616,,review,,
+DESTINATION,BL0101058,Gili Putih Sumberkima,1,Q115371197,Gili Putih,island,0.51,0.681,,review,,
+DESTINATION,BL0101058,Gili Putih Sumberkima,2,Q2042304,Sumberkima,desa,1.99,0.681,http://dbpedia.org/resource/Sumberkima,review,,
+DESTINATION,BL0102002,Pantai Serangan,1,Q7452686,Serangan,kelurahan,1.59,0.9,http://dbpedia.org/resource/Serangan_Island,review,,
+DESTINATION,BL0102002,Pantai Serangan,2,Q24837977,Serangan Island,islet,1.56,0.647,,review,,
+DESTINATION,BL0102030,Mertasari Beach,1,Q111100303,RedDoorz near Mertasari Beach 2,guest house,1.73,0.689,,review,,
+DESTINATION,BL0201063,Bongkasa Rice Terrace,1,Q13546587,Bongkasa,desa,1.24,0.9,,review,,
+DESTINATION,BL0201063,Bongkasa Rice Terrace,2,Q13546586,Bongkasa Pertiwi,desa,4.87,0.626,,review,,
+DESTINATION,BL0202001,Pantai Pandawa,1,Q19746970,Pandawa Beach,beach,0.11,1.0,http://dbpedia.org/resource/Pandawa_Beach,auto,,
+DESTINATION,BL0202004,Balangan Beach,1,Q136117567,Balangan Beach,beach,0.14,1.0,,auto,,
+DESTINATION,BL0202004,Balangan Beach,2,Q25020266,Balangan River,river,0.1,0.671,,review,,
+DESTINATION,BL0202005,Pantai Nyang Nyang,1,Q124394607,Nyang Nyang Beach,beach,0.11,1.0,,auto,,
+DESTINATION,BL0202006,Pantai Kuta Bali,1,Q7475907,Pantai Kuta,beach,0.21,0.823,,review,,QID dipakai entitas lain dengan skor lebih tinggi
+DESTINATION,BL0202008,Tanjung Benoa Beach,1,Q12711085,Tanjung Benoa,kelurahan,0.36,0.9,http://dbpedia.org/resource/Tanjung_Benoa,review,,
+DESTINATION,BL0202008,Tanjung Benoa Beach,2,Q25005863,Tanjung Benoa,point,0.38,0.9,,review,,
+DESTINATION,BL0202010,Wisata Kuta Beach,1,Q7475907,Pantai Kuta,beach,0.27,0.682,,review,,QID dipakai entitas lain dengan skor lebih tinggi
+DESTINATION,BL0202025,Pantai Petitenget,1,Q56247112,Pura Petitenget,Balinese temple; Hindu temple; geographical feature,0.17,0.728,,review,,
+DESTINATION,BL0202026,Batu Belig Beach,1,Q26728686,Pantai Batubelig,beach,0.06,0.813,,review,,
+DESTINATION,BL0202044,Pantai Jimbaran,1,Q670243,Jimbaran,kelurahan,1.75,0.9,http://dbpedia.org/resource/Jimbaran,review,,QID dipakai entitas lain dengan skor lebih tinggi
+DESTINATION,BL0202044,Pantai Jimbaran,2,Q111441890,Jimbaran Beach Club,beach club,0.05,0.854,,review,,
+DESTINATION,BL0202046,Pantai Sarinande Seminyak,1,Q12502896,Pantai Seminyak,beach,0.22,0.743,,review,,
+DESTINATION,BL0202050,Pantai Kuta,1,Q7475907,Pantai Kuta,beach,0.27,1.0,,auto,,
+DESTINATION,BL0202050,Pantai Kuta,2,Q994499,Kuta,kecamatan,0.63,0.607,http://dbpedia.org/resource/Kuta_District,review,,
+DESTINATION,BL0202054,Pantai Melasti Ungasan,1,Q116269439,Melasti Beach,beach,0.34,0.687,,review,,
+DESTINATION,BL0202054,Pantai Melasti Ungasan,2,Q12712150,Ungasan,desa,2.5,0.603,,review,,
+DESTINATION,BL0203006,Pantai Jimbaran,1,Q670243,Jimbaran,kelurahan,0.42,0.9,http://dbpedia.org/resource/Jimbaran,review,,
+DESTINATION,BL0203006,Pantai Jimbaran,2,Q111441890,Jimbaran Beach Club,beach club,1.39,0.854,,review,,
+DESTINATION,BL0203011,Jimbaran Beach,1,Q670243,Jimbaran,kelurahan,0.69,0.9,http://dbpedia.org/resource/Jimbaran,review,,QID dipakai entitas lain dengan skor lebih tinggi
+DESTINATION,BL0203011,Jimbaran Beach,2,Q111441890,Jimbaran Beach Club,beach club,1.18,0.854,,review,,
+DESTINATION,BL0203013,pantai suluban blue point pecatu bali,1,Q26751679,Pantai Suluban,beach,0.63,0.608,,review,,
+DESTINATION,BL0204019,Pantai Canggu,1,Q2543000,Canggu,desa,2.5,0.9,http://dbpedia.org/resource/Canggu,review,,QID dipakai entitas lain dengan skor lebih tinggi
+DESTINATION,BL0204019,Pantai Canggu,2,Q111441889,Vue Beach Club Canggu,beach club,1.31,0.651,,review,,
+DESTINATION,BL0204020,Pantai Batu Belig,1,Q26728686,Pantai Batubelig,beach,0.06,0.813,,review,,QID dipakai entitas lain dengan skor lebih tinggi
+DESTINATION,BL0204023,Canggu beach,1,Q2543000,Canggu,desa,2.44,0.9,http://dbpedia.org/resource/Canggu,review,,
+DESTINATION,BL0204023,Canggu beach,2,Q111441889,Vue Beach Club Canggu,beach club,1.81,0.651,,review,,
+DESTINATION,BL0205007,Alas Kedaton,1,Q83528895,Alas Kedaton,sanctuary; park,0.28,1.0,,auto,,
+DESTINATION,BL0205009,Seseh Beach,1,Q26751652,Pantai Selasih,beach,0.06,0.602,,review,,
+DESTINATION,BL0205011,Pererenan Beach,1,Q12504938,Pererenan,desa,1.43,0.9,,review,,
+DESTINATION,BL0205012,Cemagi Beach,1,Q12684913,Cemagi,desa,1.77,0.9,,review,,
+DESTINATION,BL0206012,Suwat Waterfall,1,Q12518259,Suwat,desa,1.71,0.9,,review,,
+DESTINATION,BL0206024,Air Terjun Tukad Bangkung,1,Q25287783,Tukad Bangkung,river,4.02,0.9,,review,,
+DESTINATION,BL0206037,Air Terjun Lipah Petang,1,Q37740,Petang,kecamatan,2.51,0.622,http://dbpedia.org/resource/Petang,review,,
+DESTINATION,BL0206037,Air Terjun Lipah Petang,2,Q37238,Petang,desa,2.6,0.622,,review,,
+DESTINATION,BL0206038,Air Terjun Leke Leke,1,Q125420231,Leke-leke Waterfall,waterfall,0.34,1.0,,auto,,
+DESTINATION,BL0206048,Air Terjun Kuning,1,Q25325464,Tukad Kuning,river,0.9,0.622,,review,,
+DESTINATION,BL0301003,Campuhan Ridge Walk,1,Q123510205,Campuhan Ridge Walk,hiking trail,0.02,1.0,,review,,
+DESTINATION,BL0301011,Pantai Pering,1,Q12504979,Pering,desa,2.22,0.9,,review,,
+DESTINATION,BL0301012,Pantai Saba,1,Q13546584,Saba,desa,2.81,0.607,,review,,QID dipakai entitas lain dengan skor lebih tinggi
+DESTINATION,BL0301022,Goa Rang Reng Waterfall,1,Q125471816,Goa Rang Reng Waterfall,waterfall,0.07,1.0,,auto,,
+DESTINATION,BL0301028,Saba Beach,1,Q13546584,Saba,desa,2.75,0.607,,review,,QID dipakai entitas lain dengan skor lebih tinggi
+DESTINATION,BL0301036,Kanto Lampo Waterfall,1,Q113010681,Kanto lampo,waterfall,0.02,0.9,,auto,,
+DESTINATION,BL0301044,Tegenungan Waterfall,1,Q25462922,Tegenungan Waterfall,waterfall,0.19,1.0,http://dbpedia.org/resource/Tegenungan_Waterfall,auto,,
+DESTINATION,BL0301045,Pantai Saba,1,Q13546584,Saba,desa,2.8,0.607,,review,,
+DESTINATION,BL0301046,Temesi Waterfall,1,Q12520679,Temesi,desa,0.59,0.9,,review,,
+DESTINATION,BL0301047,Pantai Keramas,1,Q12491066,Keramas,desa,3.17,0.9,,review,,
+DESTINATION,BL0301047,Pantai Keramas,2,Q106309230,Pura Panti Keramas,Balinese temple,3.08,0.651,,review,,
+DESTINATION,BL0302015,Tegallalang Rice Terrace,1,Q136101419,Tegallalang Rice Terrace,scenic viewpoint,0.13,1.0,,auto,,
+DESTINATION,BL0302015,Tegallalang Rice Terrace,2,Q123510179,Tegallalang Rice Terraces,group of physical objects; agricultural land; geographical feature,0.19,0.941,,review,,
+DESTINATION,BL0302020,Tukad cepung waterfall,1,Q124343186,Tukad Cepung Waterfall,waterfall,0.19,1.0,,auto,,
+DESTINATION,BL0302027,Pantai Pabean Ketewel,1,Q14635004,Ketewel,desa,1.77,0.624,,review,,
+DESTINATION,BL0305016,Goa Rajo Waterfall,1,Q125480757,Goa Raja,waterfall,0.53,0.66,,review,,
+DESTINATION,BL0306003,Mupu Rice Terrace,1,Q136101419,Tegallalang Rice Terrace,scenic viewpoint,0.07,0.615,,review,,QID dipakai entitas lain dengan skor lebih tinggi
+DESTINATION,BL0401011,Nature camp bedugul,1,Q123328922,Nature Camp Bedugul,campsite; geographical feature,0.0,1.0,,review,,
+DESTINATION,BL0401013,Air Panas Angseri,1,Q12472159,Angseri,desa,1.05,0.628,,review,,
+DESTINATION,BL0401034,Jatiluwih,1,Q14632658,Jatiluwih,desa,2.67,1.0,,review,,
+DESTINATION,BL0401034,Jatiluwih,2,Q111100362,Homestay Jatiluwih 259,guest house,0.16,0.629,,review,,
+DESTINATION,BL0401044,Campuhan Antapan Waterfall,1,Q12472236,Antapan,desa,3.8,0.608,,review,,
+DESTINATION,BL0402008,Pantai Yeh Leh,1,Q124347585,Yeh Leh Beach,beach,0.15,1.0,,auto,,
+DESTINATION,BL0402008,Pantai Yeh Leh,2,Q25287933,Yeh Leh,river,0.23,0.9,,review,,
+DESTINATION,BL0402009,Belimbing Rice Terraces,1,Q124347575,Belimbing Rice Terraces,cultural landscape,0.0,1.0,,auto,,
+DESTINATION,BL0402009,Belimbing Rice Terraces,2,Q20463085,Belimbing,desa,3.84,0.9,,review,,
+DESTINATION,BL0402012,Pantai Bonian,1,Q127999043,Tukad Bonian,river,0.07,0.622,,review,,
+DESTINATION,BL0402019,Tanjung Kedungu,1,Q25301131,Enjung Kedung,point,0.52,0.742,,review,,
+DESTINATION,BL0402020,Air terjun pangkung tibah,1,Q14653242,Pangkung Tibah,desa,1.66,0.9,,review,,QID dipakai entitas lain dengan skor lebih tinggi
+DESTINATION,BL0402020,Air terjun pangkung tibah,2,Q25301146,Pangkung Labah,river,4.98,0.6,,review,,
+DESTINATION,BL0402025,Air terjun buwit,1,Q13493495,Buwit,desa,1.56,0.9,,review,,
+DESTINATION,BL0402035,Pantai Selabih,1,Q14719341,Selabih,desa,0.73,0.9,,review,,
+DESTINATION,BL0402035,Pantai Selabih,2,Q25287916,Tukad Selabih,river,0.91,0.649,,review,,
+DESTINATION,BL0403002,Pantai Kelating,1,Q12490538,Kelating,desa,1.06,0.9,,review,,
+DESTINATION,BL0403010,Kelating Beach,1,Q12490538,Kelating,desa,1.06,0.9,,review,,QID dipakai entitas lain dengan skor lebih tinggi
+DESTINATION,BL0404009,Centre Point Jatiluwih,1,Q14632658,Jatiluwih,desa,3.12,0.629,,review,,QID dipakai entitas lain dengan skor lebih tinggi
+DESTINATION,BL0404015,Pantai Antap,1,Q13487819,Antap,desa,1.68,0.9,,review,,
+DESTINATION,BL0405001,Air Panas Penatahan,1,Q12504481,Penatahan,desa,3.34,0.678,,review,,
+DESTINATION,BL0405003,Desa Wisata Jatiluwih Rice Terrace,1,Q116266189,Jatiluwih Rice Terraces,group of physical objects; geographical feature; Subak,0.95,0.754,,review,,
+DESTINATION,BL0406006,Yeh Aya Waterfall,1,Q25287936,Yeh Aya,river,1.8,0.9,,auto,n,
+DESTINATION,BL0410006,PANGKUNG TIBAH BEACH,1,Q14653242,Pangkung Tibah,desa,0.88,0.9,,review,,
+DESTINATION,BL0410006,PANGKUNG TIBAH BEACH,2,Q25301146,Pangkung Labah,river,4.78,0.6,,review,,
+DESTINATION,BL0501002,Gitgit Waterfall,1,Q37648,Gitgit Waterfall,waterfall; geographical feature,0.43,1.0,http://dbpedia.org/resource/Gitgit_Waterfall,auto,,
+DESTINATION,BL0501002,Gitgit Waterfall,2,Q12484221,Gitgit,desa,0.15,0.9,,review,,
+DESTINATION,BL0501004,Air Terjun Kroya Sambangan,1,Q12702424,Sambangan,desa,0.84,0.689,,review,,
+DESTINATION,BL0501005,Banyumala Waterfall,1,Q56392780,Banyumala Waterfall,waterfall,0.0,1.0,,auto,,
+DESTINATION,BL0501005,Banyumala Waterfall,2,Q122202594,Banyu Wana Waterfalls,waterfall,2.05,0.627,,review,,
+DESTINATION,BL0501006,Pantai Kerobokan Singaraja,1,Q12491250,Kerobokan,desa,1.59,0.61,,review,,
+DESTINATION,BL0501007,"Air Terjun Jembong, Ambengan",1,Q12471766,Ambengan,desa,2.56,0.626,,review,,
+DESTINATION,BL0501009,Air Terjun Melanting,1,Q132195807,Belong Waterfall,waterfall,0.6,0.62,,review,,
+DESTINATION,BL0501013,Puncak Wanagiri,1,Q12523986,Wanagiri,desa,2.89,0.719,,review,,
+DESTINATION,BL0501014,Pantai Giri Emas,1,Q14629668,Giri Emas,desa,2.23,0.9,,review,,
+DESTINATION,BL0501017,Wanagiri Hidden Hill Bali,1,Q125509363,Wanagiri Hidden Hill,scenic viewpoint,0.07,0.897,,auto,,
+DESTINATION,BL0502002,Pantai Celuk Agung Anturan,1,Q25326479,Celuk Agung,bay,0.51,0.678,,review,,
+DESTINATION,BL0502013,Air Terjun Golden Valley,1,Q122203119,Golden Valley Waterfall,waterfall,0.0,1.0,,auto,,
+DESTINATION,BL0502018,Air Terjun Cemara wanagiri,1,Q122202516,Twin Waterfall Wanagiri,waterfall,1.4,0.694,,review,,QID dipakai entitas lain dengan skor lebih tinggi
+DESTINATION,BL0502018,Air Terjun Cemara wanagiri,2,Q12523986,Wanagiri,desa,2.35,0.647,,review,,
+DESTINATION,BL0502022,Taman Wisata Alam Danau Buyan - Danau Tamblingan,1,Q121528074,Cagar Alam Danau Tamblingan,,3.65,0.687,,review,,
+DESTINATION,BL0502027,Red Coral waterfall,1,Q123239394,Red Coral Waterfall,geographical feature; waterfall,0.0,1.0,,auto,,
+DESTINATION,BL0502029,Bukit Teletubies Kubutambahan,1,Q14635772,Kubutambahan,desa,2.88,0.647,,review,,
+DESTINATION,BL0502033,Pantai Lovina,1,Q1872519,Lovina Beach,beach,0.45,1.0,http://dbpedia.org/resource/Lovina_Beach,auto,,
+DESTINATION,BL0502033,Pantai Lovina,2,Q111111389,Lovina Loca,hostel,1.24,0.679,,review,,
+DESTINATION,BL0502036,TWA Danau Buyan-Danau Tamblingan,1,Q121528074,Cagar Alam Danau Tamblingan,,0.09,0.618,,review,,QID dipakai entitas lain dengan skor lebih tinggi
+DESTINATION,BL0502037,Pantai Pasir Putih Lovina,1,Q1872519,Lovina Beach,beach,0.19,0.7,http://dbpedia.org/resource/Lovina_Beach,review,,QID dipakai entitas lain dengan skor lebih tinggi
+DESTINATION,BL0502041,Blue Lagoon Sambangan,1,Q12702424,Sambangan,desa,1.37,0.644,,review,,QID dipakai entitas lain dengan skor lebih tinggi
+DESTINATION,BL0503002,Sekumpul waterfall,1,Q110660812,Sekumpul waterfall,waterfall,0.01,1.0,,auto,,
+DESTINATION,BL0503002,Sekumpul waterfall,2,Q12513167,Sekumpul,desa,1.08,0.9,,review,,
+DESTINATION,BL0503009,Danau Tamblingan,1,Q17999895,Lake Tamblingan,lake,1.02,0.897,http://dbpedia.org/resource/Lake_Tamblingan,auto,,
+DESTINATION,BL0503009,Danau Tamblingan,2,Q121528074,Cagar Alam Danau Tamblingan,,4.56,0.765,,review,,
+DESTINATION,BL0503012,Twin Waterfall Wanagiri,1,Q122202516,Twin Waterfall Wanagiri,waterfall,0.0,1.0,,auto,,
+DESTINATION,BL0503012,Twin Waterfall Wanagiri,2,Q122202936,Wanagiri Pucak Manik Waterfall,waterfall,0.8,0.635,,review,,
+DESTINATION,BL0503019,Buyan Lake View,1,Q12480808,Lake Buyan,lake,1.96,0.682,,review,,QID dipakai entitas lain dengan skor lebih tinggi
+DESTINATION,BL0503025,Buyan Lake,1,Q12480808,Lake Buyan,lake,0.23,0.842,,review,,
+DESTINATION,BL0503031,Banyu Wana Amertha Waterfall,1,Q122947425,Banyu Wana Amertha Waterfall,geographical feature; waterfall,0.64,1.0,,auto,,
+DESTINATION,BL0503031,Banyu Wana Amertha Waterfall,2,Q122202594,Banyu Wana Waterfalls,waterfall,0.6,0.768,,review,,
+DESTINATION,BL0503033,Air Terjun Umejero,1,Q12523218,Umejero,desa,0.82,0.9,,review,,
+DESTINATION,BL0503034,Gitgit dukuh waterfall,1,Q37648,Gitgit Waterfall,waterfall; geographical feature,0.37,0.778,http://dbpedia.org/resource/Gitgit_Waterfall,review,,QID dipakai entitas lain dengan skor lebih tinggi
+DESTINATION,BL0503034,Gitgit dukuh waterfall,2,Q12484221,Gitgit,desa,0.12,0.649,,review,,
+DESTINATION,BL0503036,Sekumpul waterfall,1,Q110660812,Sekumpul waterfall,waterfall,0.02,1.0,,review,,QID dipakai entitas lain dengan skor lebih tinggi
+DESTINATION,BL0503036,Sekumpul waterfall,2,Q12513167,Sekumpul,desa,1.07,0.9,,review,,
+DESTINATION,BL0504001,Pantai Pemuteran Bali,1,Q2068508,Pemuteran,desa,1.7,0.714,,review,,
+DESTINATION,BL0504003,Pantai Gerokgak,1,Q12484021,Gerokgak,desa,0.85,0.745,,review,,
+DESTINATION,BL0504003,Pantai Gerokgak,2,Q5265024,Gerokgak,kecamatan,0.85,0.745,"http://dbpedia.org/resource/Gerokgak,_Buleleng",review,,
+DESTINATION,BL0506002,Air Terjun Yeh Mampeh,1,Q124343196,Yeh Mampeh Waterfall,waterfall,0.11,1.0,,auto,,
+DESTINATION,BL0506004,Pantai Umeanyar,1,Q13547073,Umeanyar,desa,0.8,0.9,,review,,
+DESTINATION,BL0506006,SEKUMPUL WATERFALL OFFICIAL (POST 1),1,Q110660812,Sekumpul waterfall,waterfall,0.75,0.723,,review,,QID dipakai entitas lain dengan skor lebih tinggi
+DESTINATION,BL0507002,Pantai Tangguwisia Bali,1,Q12519287,Tangguwisia,desa,1.71,0.741,,review,,
+DESTINATION,BL0507004,Air Terjun Munduk,1,Q24855165,Munduk waterfall,,1.62,1.0,,review,,
+DESTINATION,BL0507004,Air Terjun Munduk,2,Q3327834,Munduk,desa,3.5,0.9,,review,,
+DESTINATION,BL0507010,Pantai lokapaksa,1,Q13094728,Lokapaksa,desa,2.89,0.9,,review,,
+DESTINATION,BL0507011,PANTAI SERIRIT,1,Q25294156,Seririt,desa; Wikimedia duplicated page,1.07,0.721,,review,,
+DESTINATION,BL0507011,PANTAI SERIRIT,2,Q2297206,Seririt,kelurahan,1.29,0.721,http://dbpedia.org/resource/Seririt_(town),review,,
+DESTINATION,BL0508014,waterfall bayumala,1,Q56392780,Banyumala Waterfall,waterfall,2.57,0.75,,review,,QID dipakai entitas lain dengan skor lebih tinggi
+DESTINATION,BL0508018,"Wanagiri,Pucak manik waterfall",1,Q122202936,Wanagiri Pucak Manik Waterfall,waterfall,0.01,1.0,,auto,,
+DESTINATION,BL0508018,"Wanagiri,Pucak manik waterfall",2,Q122202516,Twin Waterfall Wanagiri,waterfall,0.8,0.635,,review,,
+DESTINATION,BL0509006,Pantai Julah,1,Q2916805,Julah,desa,2.47,0.9,http://dbpedia.org/resource/Julah,review,,
+DESTINATION,BL0509007,Pantai Sembiran,1,Q12513402,Sembiran,desa,4.01,0.9,,review,,
+DESTINATION,BL0509011,Pantai Dolphin Tejakula,1,Q13547025,Tejakula,desa,1.64,0.626,,review,,
+DESTINATION,BL0509011,Pantai Dolphin Tejakula,2,Q5264970,Tejakula,kecamatan,1.99,0.626,"http://dbpedia.org/resource/Tejakula,_Buleleng",review,,
+DESTINATION,BL0509016,PANTAI PONJOK BATU,1,Q118313809,Ponjok Batu Temple,Balinese temple,0.12,0.697,,review,,
+DESTINATION,BL0601003,Tibumana Waterfall,1,Q123511543,Tibumana Waterfall,waterfall,0.0,1.0,,auto,,
+DESTINATION,BL0602008,Gunung Abang,1,Q25017813,Mount Abang,mountain,0.01,0.857,,auto,,
+DESTINATION,BL0602012,Segara Healing Bali Natural Hot Spring,1,Q124733688,Batur Natural Hot Spring,geographical feature; swimming center,1.54,0.633,,review,,QID dipakai entitas lain dengan skor lebih tinggi
+DESTINATION,BL0602016,Mount Batur View Point,1,Q43876,Mount Batur,volcano; mountain,4.68,0.716,http://dbpedia.org/resource/Mount_Batur,review,,QID dipakai entitas lain dengan skor lebih tinggi
+DESTINATION,BL0602018,Gunung batur,1,Q43876,Mount Batur,volcano; mountain,4.55,0.857,http://dbpedia.org/resource/Mount_Batur,review,,
+DESTINATION,BL0602022,"Tugu TWA Gunung Batur, Bukit Payang",1,Q121528040,Cagar Alam Gunung Batur Bukit Payang,,2.28,0.719,,review,,
+DESTINATION,BL0602026,Bukit Trunyan,1,Q4260571,Trunyan,desa,0.51,0.9,http://dbpedia.org/resource/Trunyan,review,,
+DESTINATION,BL0602029,Mount Batur Trek And Natural Hot Spring Toya bungkah,1,Q124733688,Batur Natural Hot Spring,geographical feature; swimming center,0.06,0.658,,review,,
+DESTINATION,BL0602034,Kintamani mountain,1,Q39173,Kintamani,kecamatan,1.55,0.718,"http://dbpedia.org/resource/Kintamani,_Bali",review,,
+DESTINATION,BL0602034,Kintamani mountain,2,Q12491723,Kintamani,desa,1.73,0.718,,review,,
+DESTINATION,BL0602048,Sukawana Sunrise Spot,1,Q12517025,Sukawana,desa,2.39,0.63,,review,,
+DESTINATION,BL0602050,Mount batur sunrise trekking,1,Q43876,Mount Batur,volcano; mountain,3.36,0.618,http://dbpedia.org/resource/Mount_Batur,review,,QID dipakai entitas lain dengan skor lebih tinggi
+DESTINATION,BL0603003,Danau Batur,1,Q13511216,Lake Batur,volcanic crater lake; lake,0.34,0.842,http://dbpedia.org/resource/Lake_Batur,review,,
+DESTINATION,BL0603003,Danau Batur,2,Q124630229,Lake Batur Cottage,guest house; geographical feature,3.35,0.62,,review,,
+DESTINATION,BL0603018,Air Terjun Langgahan,1,Q12691370,Langgahan,desa,0.45,0.9,,review,,
+DESTINATION,BL0604001,Yangapi Waterfall,1,Q25287715,Tukad Yangapi,river,1.54,0.649,,review,,
+DESTINATION,BL0604005,Air Terjun Tangkup,1,Q14750539,Tangkup,desa,4.86,0.9,,review,,
+DESTINATION,BL0701015,Pantai Kusamba,1,Q12493034,Kusamba,desa,0.87,0.9,,review,,
+DESTINATION,BL0701015,Pantai Kusamba,2,Q12488993,Kampung Kusamba,desa,0.21,0.603,,review,,
+DESTINATION,BL0701023,Pantai Segara Kusamba,1,Q12493034,Kusamba,desa,1.05,0.624,,review,,QID dipakai entitas lain dengan skor lebih tinggi
+DESTINATION,BL0701046,Pantai Jumpai,1,Q13547122,Jumpai,desa,0.62,0.9,,review,,
+DESTINATION,BL0702001,Pantai Pesinggahan,1,Q12505295,Pesinggahan,desa,0.36,0.9,,review,,
+DESTINATION,BL0702004,Bukit Abah camping ground,1,Q25287649,Bukit Abah,mountain,1.5,0.623,,review,,
+DESTINATION,BL0704007,"IKI SUNSET POIN,nusa penida",1,Q4201319,Nusa Penida,kecamatan,1.18,0.629,,review,,
+DESTINATION,BL0704008,Green Lagoon Lembongan,1,Q14636681,Lembongan,desa,3.7,0.615,,review,,
+DESTINATION,BL0704011,Crystal Bay Beach,1,Q123511638,Crystal Bay Beach,beach,0.04,1.0,,auto,,
+DESTINATION,BL0704014,Seganing Waterfall,1,Q35385841,Tukad Seganing,seasonal river; stream,0.22,0.671,,review,,
+DESTINATION,BL0704014,Seganing Waterfall,2,Q26753689,Teluk Seganing,bay,0.51,0.671,,review,,
+DESTINATION,BL0704015,Tembeling beach,1,Q116688420,Kelingking Beach,beach,3.8,0.647,,review,,
+DESTINATION,BL0704019,tanjung kuning,1,Q26753754,Tanjung Kuaji,point,4.13,0.669,,review,,
+DESTINATION,BL0704028,DIAMOND BEACH NUSA PENIDA,1,Q78336550,Diamond beach,beach,0.21,0.714,,review,,
+DESTINATION,BL0704035,Broken Beach,1,Q123511515,Broken Beach,beach,0.01,1.0,,auto,,
+DESTINATION,BL0704045,Air Terjun Guyangan,1,Q124345952,Peguyangan Waterfall,waterfall,0.12,0.893,,auto,,
+DESTINATION,BL0704047,PRAPAT BEACH,1,Q127999121,Tukad Prapat,river,0.17,0.622,,review,,
+DESTINATION,BL0704050,Blue Lagoon Nusa Ceningan,1,Q3315165,Nusa Ceningan,island,1.69,0.714,http://dbpedia.org/resource/Nusa_Ceningan,review,,
+DESTINATION,BL0704052,pantai Diamond pelilit,1,Q78336550,Diamond beach,beach,0.05,0.687,,review,,QID dipakai entitas lain dengan skor lebih tinggi
+DESTINATION,BL0704064,Puyung Beach,1,Q35385637,Tukad Puyung,seasonal river; stream,0.03,0.622,,review,,
+DESTINATION,BL0801010,Bukit Asah Desa Bugbug,1,Q25296812,Bukit Asah,hill; mountain,1.98,0.669,,review,,QID dipakai entitas lain dengan skor lebih tinggi
+DESTINATION,BL0801017,Pantai Taman Ujung,1,Q26725647,Pantai Ujung,beach,0.66,0.705,,review,,
+DESTINATION,BL0801023,Pantai Bias Tugel,1,Q124347551,Bias Tugel Beach,white sand beach,0.01,1.0,,auto,,
+DESTINATION,BL0801039,Blue Lagoon Beach,1,Q124347512,Blue Lagoon,sand beach,0.02,0.9,,auto,,
+DESTINATION,BL0801041,Pantai Jemeluk,1,Q26726647,Teluk Jemeluk,bay,0.1,0.759,,review,,
+DESTINATION,BL0801041,Pantai Jemeluk,2,Q35384483,Tukad Jemeluk,seasonal river; stream,0.06,0.649,,review,,
+DESTINATION,BL0801044,Virgin Beach,1,Q116266108,Virgin Beach,beach,0.16,1.0,,auto,,
+DESTINATION,BL0801052,Bukit Asmara,1,Q25287670,Bukit Cemara,mountain,1.94,0.609,,review,,
+DESTINATION,BL0802007,Bukit Guungan,1,Q26753666,Bukit Gungan,mountain,0.63,0.834,,review,,
+DESTINATION,BL0802009,Gunung Agung Bali,1,Q158470,Mount Agung,stratovolcano; mountain,0.15,0.705,http://dbpedia.org/resource/Mount_Agung,review,,
+DESTINATION,BL0802013,Bukit cemara,1,Q25293608,Bukit Cemara,mountain,0.01,1.0,,auto,,
+DESTINATION,BL0802014,Tanjung Beach,1,Q25020562,Tanjung Data,point,0.74,0.677,,review,,
+DESTINATION,BL0802014,Tanjung Beach,2,Q26725647,Pantai Ujung,beach,1.59,0.642,,review,,
+DESTINATION,BL0802015,Sibetan Rice Terrace,1,Q26219142,Sibetan,desa,0.96,0.9,,review,,
+DESTINATION,BL0803006,"Virgin Beach, Karangasem, Bali",1,Q116266108,Virgin Beach,beach,0.15,0.647,,review,,QID dipakai entitas lain dengan skor lebih tinggi
+DESTINATION,BL0804001,Savana Tianyar,1,Q19744162,Tianyar,desa,1.74,0.694,,review,,
+DESTINATION,BL0804002,Pantai Baturinggit,1,Q12475368,Baturinggit,desa,3.42,0.9,,review,,
+DESTINATION,BL0804005,bukit asah,1,Q25296812,Bukit Asah,hill; mountain,0.85,1.0,,auto,,
+DESTINATION,BL0804007,Pantai Tulamben Kubu,1,Q987513,Tulamben,desa,1.74,0.697,http://dbpedia.org/resource/Tulamben,review,,
+DESTINATION,BL0804014,Pantai Tukad Sayung,1,Q35385804,Tukad Sayung,seasonal river; stream,0.09,0.9,,auto,n,
+DESTINATION,BL0805002,Sengkidu Beach,1,Q12708953,Sengkidu,desa,0.58,0.9,,review,,
+DESTINATION,BL0805008,Bukit Bulgari,1,Q25296852,Bukit Bunut,hill; mountain,1.6,0.602,,review,,
+DESTINATION,BL0805011,Virgin Beach Karangasem Bali,1,Q116266108,Virgin Beach,beach,0.27,0.647,,review,,QID dipakai entitas lain dengan skor lebih tinggi
+DESTINATION,BL0806003,Bukit Jambul,1,Q25020563,Bukit Jambul,mountain,0.52,1.0,,auto,,
+DESTINATION,BL0808030,Panorama Sidemen,1,Q4201397,Sidemen,kecamatan,1.39,0.648,,review,,
+DESTINATION,BL0808030,Panorama Sidemen,2,Q14723019,Sidemen,desa,2.68,0.648,,review,,
+DESTINATION,BL0901009,Pantai Cupel 1,1,Q13505600,Cupel,desa,0.69,0.749,,review,,QID dipakai entitas lain dengan skor lebih tinggi
+DESTINATION,BL0901017,Pantai Cupel,1,Q13505600,Cupel,desa,2.65,0.9,,review,,
+DESTINATION,BL0901019,Pantai Medewi,1,Q12497714,Medewi,desa; beach,2.13,0.9,,review,,QID dipakai entitas lain dengan skor lebih tinggi
+DESTINATION,BL0901019,Pantai Medewi,2,Q127999085,Tukad Medewi,river,0.36,0.622,,review,,
+DESTINATION,BL0901023,Pantai Melaya,1,Q127990349,Pangkung Melaya Pantai,river,2.61,0.714,,review,,
+DESTINATION,BL0901023,Pantai Melaya,2,Q12497919,Melaya,desa,1.69,0.692,,review,,
+DESTINATION,BL0901025,Pengambengan Sunset View,1,Q14655914,Pengambengan,desa,1.5,0.74,,review,,
+DESTINATION,BL0901026,Pantai Baluk Rening,1,Q25301749,Teluk Rening,bay,0.42,0.665,,review,,
+DESTINATION,BL0901028,"Air Terjun Bidadari, Jembrana",1,Q17997272,Jembrana,kecamatan,1.99,0.607,,review,,
+DESTINATION,BL0901047,Pantai air kuning,1,Q13486891,Air Kuning,desa,0.65,0.9,,review,,
+DESTINATION,BL0901047,Pantai air kuning,2,Q137463297,Air Kuning Fishing Port,fishing port,0.58,0.636,,review,,
+DESTINATION,BL0901054,Perancak Sunset Point,1,Q14656084,Perancak,desa,2.28,0.605,,review,,QID dipakai entitas lain dengan skor lebih tinggi
+DESTINATION,BL0902001,Teluk Gilimanuk,1,Q24959434,Teluk Gilimanuk,bay,0.73,1.0,,auto,,
+DESTINATION,BL0902001,Teluk Gilimanuk,2,Q3106013,Gilimanuk,kelurahan,0.73,0.784,,review,,
+DESTINATION,BL0902002,Air Terjun Yeh Buah,1,Q25294187,Yeh Buah,seasonal river; river,0.76,0.9,,auto,n,
+DESTINATION,BL0902020,Pantai Pekutatan,1,Q12504158,Pekutatan,desa,1.64,0.766,,review,,
+DESTINATION,BL0903002,Pantai Pulukan,1,Q24847657,Tukad Pulukan,river,0.33,0.673,,review,,
+DESTINATION,BL0903002,Pantai Pulukan,2,Q49005555,Muara Pulukan,river mouth,0.3,0.649,,review,,
+DESTINATION,BL0903005,Pantai Medewi,1,Q12497714,Medewi,desa; beach,2.13,0.9,,review,,
+DESTINATION,BL0903005,Pantai Medewi,2,Q127999085,Tukad Medewi,river,0.36,0.622,,review,,
+DESTINATION,BL0903006,Wisata Alam Teras Pangkung Jangu,1,Q128112463,Pangkung Jangu,seasonal river,2.34,0.668,,review,,
+REGION,Provinsi_Bali,Bali,1,Q3125978,Bali,province of Indonesia,25.06,1.0,http://dbpedia.org/resource/Bali,review,y,wilayah: wajib diperiksa manual (nama kembar kecamatan/desa)
+REGION,Kab_Badung,Badung,1,Q11482,Badung,regency of Indonesia,3.72,1.0,http://dbpedia.org/resource/Badung_Regency,review,y,wilayah: wajib diperiksa manual (nama kembar kecamatan/desa)
+REGION,Kab_Bangli,Bangli,1,Q11491,Bangli,regency of Indonesia,5.76,1.0,http://dbpedia.org/resource/Bangli_Regency,review,y,wilayah: wajib diperiksa manual (nama kembar kecamatan/desa)
+REGION,Kab_Bangli,Bangli,2,Q4200392,Bangli,capital of regency; kecamatan,14.97,1.0,,review,,wilayah: wajib diperiksa manual (nama kembar kecamatan/desa)
+REGION,Kab_Buleleng,Buleleng,1,Q4200388,Buleleng,kecamatan,7.84,1.0,"http://dbpedia.org/resource/Buleleng,_Bali",review,,wilayah: wajib diperiksa manual (nama kembar kecamatan/desa)
+REGION,Kab_Buleleng,Buleleng,2,Q11495,Buleleng,regency of Indonesia,17.39,1.0,http://dbpedia.org/resource/Buleleng_Regency,review,y,wilayah: wajib diperiksa manual (nama kembar kecamatan/desa)
+REGION,Kab_Gianyar,Gianyar,1,Q11496,Gianyar,regency of Indonesia,4.58,1.0,http://dbpedia.org/resource/Gianyar_Regency,review,y,wilayah: wajib diperiksa manual (nama kembar kecamatan/desa)
+REGION,Kab_Gianyar,Gianyar,2,Q4250672,Gianyar,kecamatan; capital of regency,5.84,1.0,,review,,wilayah: wajib diperiksa manual (nama kembar kecamatan/desa)
+REGION,Kab_Jembrana,Jembrana,1,Q17997272,Jembrana,kecamatan,2.33,1.0,,review,,wilayah: wajib diperiksa manual (nama kembar kecamatan/desa)
+REGION,Kab_Jembrana,Jembrana,2,Q11499,Jembrana,regency of Indonesia,5.06,1.0,http://dbpedia.org/resource/Jembrana_Regency,review,y,wilayah: wajib diperiksa manual (nama kembar kecamatan/desa)
+REGION,Kab_Karangasem,Karangasem,1,Q11501,Karangasem,regency of Indonesia,9.0,1.0,http://dbpedia.org/resource/Karangasem_Regency,review,y,wilayah: wajib diperiksa manual (nama kembar kecamatan/desa)
+REGION,Kab_Karangasem,Karangasem,2,Q4201392,Karangasem,kecamatan,11.32,1.0,,review,,wilayah: wajib diperiksa manual (nama kembar kecamatan/desa)
+REGION,Kab_Klungkung,Klungkung,1,Q11503,Klungkung,regency of Indonesia,15.12,1.0,http://dbpedia.org/resource/Klungkung_Regency,review,y,wilayah: wajib diperiksa manual (nama kembar kecamatan/desa)
+REGION,Kab_Klungkung,Klungkung,2,Q3498889,Klungkung,kecamatan,16.53,1.0,,review,,wilayah: wajib diperiksa manual (nama kembar kecamatan/desa)
+REGION,Kab_Tabanan,Tabanan,1,Q13097588,Tabanan,kecamatan; capital of regency,11.96,1.0,,review,,wilayah: wajib diperiksa manual (nama kembar kecamatan/desa)
+REGION,Kab_Tabanan,Tabanan,2,Q11505,Tabanan,regency of Indonesia,12.85,1.0,http://dbpedia.org/resource/Tabanan_Regency,review,y,wilayah: wajib diperiksa manual (nama kembar kecamatan/desa)
+REGION,Kota_Denpasar,Denpasar,1,Q11506,Denpasar,city of Indonesia,11.79,1.0,http://dbpedia.org/resource/Denpasar,review,y,wilayah: wajib diperiksa manual (nama kembar kecamatan/desa)
+REGION,Kec_0201,Abiansemal,1,Q12470602,Abiansemal,kecamatan,2.58,1.0,http://dbpedia.org/resource/Abiansemal_District,review,,wilayah: wajib diperiksa manual (nama kembar kecamatan/desa)
+REGION,Kec_0202,Kuta,1,Q994499,Kuta,kecamatan,3.74,1.0,http://dbpedia.org/resource/Kuta_District,review,,wilayah: wajib diperiksa manual (nama kembar kecamatan/desa)
+REGION,Kec_0205,Mengwi,1,Q3028574,Mengwi,kecamatan,7.83,1.0,http://dbpedia.org/resource/Mengwi,review,,wilayah: wajib diperiksa manual (nama kembar kecamatan/desa)
+REGION,Kec_0206,Petang,1,Q37740,Petang,kecamatan,4.46,1.0,http://dbpedia.org/resource/Petang,review,,wilayah: wajib diperiksa manual (nama kembar kecamatan/desa)
+REGION,Kec_0301,Blahbatuh,1,Q4200497,Blahbatuh,kecamatan,1.88,1.0,http://dbpedia.org/resource/Blahbatuh,review,,wilayah: wajib diperiksa manual (nama kembar kecamatan/desa)
+REGION,Kec_0302,Gianyar,1,Q4250672,Gianyar,kecamatan; capital of regency,4.97,1.0,,review,,wilayah: wajib diperiksa manual (nama kembar kecamatan/desa)
+REGION,Kec_0302,Gianyar,2,Q11496,Gianyar,regency of Indonesia,5.76,1.0,http://dbpedia.org/resource/Gianyar_Regency,review,,wilayah: wajib diperiksa manual (nama kembar kecamatan/desa)
+REGION,Kec_0303,Payangan,1,Q4200506,Payangan,kecamatan,6.51,1.0,http://dbpedia.org/resource/Payangan,review,,wilayah: wajib diperiksa manual (nama kembar kecamatan/desa)
+REGION,Kec_0305,Tampaksiring,1,Q1974907,Tampaksiring,kecamatan,11.03,1.0,,review,,wilayah: wajib diperiksa manual (nama kembar kecamatan/desa)
+REGION,Kec_0306,Tegallalang,1,Q4200637,Tegallalang,kecamatan,3.46,1.0,http://dbpedia.org/resource/Tegallalang,review,,wilayah: wajib diperiksa manual (nama kembar kecamatan/desa)
+REGION,Kec_0307,Ubud,1,Q3274172,Ubud,kecamatan,1.27,1.0,http://dbpedia.org/resource/Ubud_District,review,,wilayah: wajib diperiksa manual (nama kembar kecamatan/desa)
+REGION,Kec_0401,Baturiti,1,Q4200383,Baturiti,kecamatan,3.71,1.0,http://dbpedia.org/resource/Baturiti,review,,wilayah: wajib diperiksa manual (nama kembar kecamatan/desa)
+REGION,Kec_0402,Kediri,1,Q4250600,Kediri,kecamatan,11.84,1.0,,review,,wilayah: wajib diperiksa manual (nama kembar kecamatan/desa)
+REGION,Kec_0403,Kerambitan,1,Q13094285,Kerambitan,kecamatan,7.28,1.0,,review,,wilayah: wajib diperiksa manual (nama kembar kecamatan/desa)
+REGION,Kec_0404,Marga,1,Q3090888,Marga,kecamatan,9.32,1.0,"http://dbpedia.org/resource/Marga,_Tabanan",review,,wilayah: wajib diperiksa manual (nama kembar kecamatan/desa)
+REGION,Kec_0405,Penebel,1,Q12504550,Penebel,kecamatan,4.16,1.0,http://dbpedia.org/resource/Penebel,review,,wilayah: wajib diperiksa manual (nama kembar kecamatan/desa)
+REGION,Kec_0406,Pupuan,1,Q4252282,Pupuan,kecamatan,9.27,1.0,http://dbpedia.org/resource/Pupuan,review,,wilayah: wajib diperiksa manual (nama kembar kecamatan/desa)
+REGION,Kec_0410,Tabanan,1,Q13097588,Tabanan,kecamatan; capital of regency,1.72,1.0,,review,,wilayah: wajib diperiksa manual (nama kembar kecamatan/desa)
+REGION,Kec_0410,Tabanan,2,Q11505,Tabanan,regency of Indonesia,2.43,1.0,http://dbpedia.org/resource/Tabanan_Regency,review,,wilayah: wajib diperiksa manual (nama kembar kecamatan/desa)
+REGION,Kec_0501,Banjar,1,Q4250886,Banjar,kecamatan,13.39,1.0,"http://dbpedia.org/resource/Banjar,_Buleleng",review,,wilayah: wajib diperiksa manual (nama kembar kecamatan/desa)
+REGION,Kec_0501,Banjar,2,Q1727946,Banjar,kecamatan,13.39,1.0,,review,,wilayah: wajib diperiksa manual (nama kembar kecamatan/desa)
+REGION,Kec_0502,Buleleng,1,Q4200388,Buleleng,kecamatan,6.66,1.0,"http://dbpedia.org/resource/Buleleng,_Bali",review,,wilayah: wajib diperiksa manual (nama kembar kecamatan/desa)
+REGION,Kec_0503,Busungbiu,1,Q5002222,Busungbiu,kecamatan,13.34,1.0,"http://dbpedia.org/resource/Busung_Biu,_Buleleng",review,,wilayah: wajib diperiksa manual (nama kembar kecamatan/desa)
+REGION,Kec_0504,Gerokgak,1,Q5265024,Gerokgak,kecamatan,8.12,1.0,"http://dbpedia.org/resource/Gerokgak,_Buleleng",review,,wilayah: wajib diperiksa manual (nama kembar kecamatan/desa)
+REGION,Kec_0506,Sawan,1,Q5264962,Sawan,kecamatan,14.17,1.0,"http://dbpedia.org/resource/Sawan,_Buleleng",review,,wilayah: wajib diperiksa manual (nama kembar kecamatan/desa)
+REGION,Kec_0507,Seririt,1,Q5265019,Seririt,kecamatan,8.45,1.0,http://dbpedia.org/resource/Seririt,review,,wilayah: wajib diperiksa manual (nama kembar kecamatan/desa)
+REGION,Kec_0508,Sukasada,1,Q5264999,Sukasada,kecamatan,0.98,1.0,"http://dbpedia.org/resource/Sukasada,_Buleleng",review,,wilayah: wajib diperiksa manual (nama kembar kecamatan/desa)
+REGION,Kec_0509,Tejakula,1,Q5264970,Tejakula,kecamatan,2.55,1.0,"http://dbpedia.org/resource/Tejakula,_Buleleng",review,,wilayah: wajib diperiksa manual (nama kembar kecamatan/desa)
+REGION,Kec_0601,Bangli,1,Q4200392,Bangli,capital of regency; kecamatan,7.63,1.0,,review,,wilayah: wajib diperiksa manual (nama kembar kecamatan/desa)
+REGION,Kec_0601,Bangli,2,Q11491,Bangli,regency of Indonesia,11.99,1.0,http://dbpedia.org/resource/Bangli_Regency,review,,wilayah: wajib diperiksa manual (nama kembar kecamatan/desa)
+REGION,Kec_0602,Kintamani,1,Q39173,Kintamani,kecamatan,5.69,1.0,"http://dbpedia.org/resource/Kintamani,_Bali",review,,wilayah: wajib diperiksa manual (nama kembar kecamatan/desa)
+REGION,Kec_0603,Susut,1,Q13097551,Susut,kecamatan,9.17,1.0,http://dbpedia.org/resource/Susut,review,,wilayah: wajib diperiksa manual (nama kembar kecamatan/desa)
+REGION,Kec_0604,Tembuku,1,Q3277303,Tembuku,kecamatan,4.63,1.0,http://dbpedia.org/resource/Tembuku,review,,wilayah: wajib diperiksa manual (nama kembar kecamatan/desa)
+REGION,Kec_0701,Banjarangkan,1,Q4200618,Banjarangkan,kecamatan,6.16,1.0,http://dbpedia.org/resource/Banjarangkan,review,,wilayah: wajib diperiksa manual (nama kembar kecamatan/desa)
+REGION,Kec_0702,Dawan,1,Q4200525,Dawan,kecamatan,2.41,1.0,,review,,wilayah: wajib diperiksa manual (nama kembar kecamatan/desa)
+REGION,Kec_0704,Nusa Penida,1,Q4201319,Nusa Penida,kecamatan,4.21,1.0,,review,,wilayah: wajib diperiksa manual (nama kembar kecamatan/desa)
+REGION,Kec_0801,Abang,1,Q4201409,Abang,kecamatan,6.64,1.0,,review,,wilayah: wajib diperiksa manual (nama kembar kecamatan/desa)
+REGION,Kec_0802,Bebandem,1,Q4200511,Bebandem,kecamatan,5.93,1.0,http://dbpedia.org/resource/Bebandem,review,,wilayah: wajib diperiksa manual (nama kembar kecamatan/desa)
+REGION,Kec_0803,Karangasem,1,Q4201392,Karangasem,kecamatan,14.78,1.0,,review,,wilayah: wajib diperiksa manual (nama kembar kecamatan/desa)
+REGION,Kec_0804,Kubu,1,Q4216024,Kubu,kecamatan,4.7,1.0,,review,,wilayah: wajib diperiksa manual (nama kembar kecamatan/desa)
+REGION,Kec_0805,Manggis,1,Q4250527,Manggis,kecamatan,4.46,1.0,,review,,wilayah: wajib diperiksa manual (nama kembar kecamatan/desa)
+REGION,Kec_0806,Rendang,1,Q4201333,Rendang,kecamatan,11.01,1.0,,review,,wilayah: wajib diperiksa manual (nama kembar kecamatan/desa)
+REGION,Kec_0808,Sidemen,1,Q4201397,Sidemen,kecamatan,1.16,1.0,,review,,wilayah: wajib diperiksa manual (nama kembar kecamatan/desa)
+REGION,Kec_0901,Jembrana,1,Q17997272,Jembrana,kecamatan,1.81,1.0,,review,,wilayah: wajib diperiksa manual (nama kembar kecamatan/desa)
+REGION,Kec_0901,Jembrana,2,Q11499,Jembrana,regency of Indonesia,5.92,1.0,http://dbpedia.org/resource/Jembrana_Regency,review,,wilayah: wajib diperiksa manual (nama kembar kecamatan/desa)
+REGION,Kec_0902,Melaya,1,Q4250775,Melaya,kecamatan,7.05,1.0,,review,,wilayah: wajib diperiksa manual (nama kembar kecamatan/desa)
+REGION,Kec_0903,Mendoyo,1,Q4250788,Mendoyo,kecamatan,10.14,1.0,,review,,wilayah: wajib diperiksa manual (nama kembar kecamatan/desa)
+REGION,Kec_0904,Negara,1,Q2657710,Negara,kecamatan; capital of regency,1.71,1.0,"http://dbpedia.org/resource/Negara,_Bali",review,,wilayah: wajib diperiksa manual (nama kembar kecamatan/desa)
+REGION,Kec_0905,Pekutatan,1,Q4200408,Pekutatan,kecamatan,5.66,1.0,,review,,wilayah: wajib diperiksa manual (nama kembar kecamatan/desa)
+ACTIVITY,Trekking,Trekking,1,Q12014035,hiking,"walking as a hobby, sport, or leisure activity",,,http://dbpedia.org/resource/Hiking,review,,kandidat hasil pencarian kata kunci; pilih SATU yang maknanya tepat
+ACTIVITY,Trekking,Trekking,2,Q140088878,Hiking,episode of The Four Seasons (s2 e1),,,,review,,kandidat hasil pencarian kata kunci; pilih SATU yang maknanya tepat
+ACTIVITY,Trekking,Trekking,3,Q2143825,hiking trail,itinerary for hiking in a natural environment,,,http://dbpedia.org/resource/Hiking_trail,review,,kandidat hasil pencarian kata kunci; pilih SATU yang maknanya tepat
+ACTIVITY,BirdWatching,BirdWatching,1,Q685629,birdwatching,observation of birds as a recreational activity or citizen science,,,http://dbpedia.org/resource/Birdwatching,review,,kandidat hasil pencarian kata kunci; pilih SATU yang maknanya tepat
+ACTIVITY,BirdWatching,BirdWatching,2,Q125494765,Birdwatching,2016 album by Anat Fort,,,,review,,kandidat hasil pencarian kata kunci; pilih SATU yang maknanya tepat
+ACTIVITY,BirdWatching,BirdWatching,3,Q114465152,Birdwatching,episode of Lethal Weapon (S2 E7),,,,review,,kandidat hasil pencarian kata kunci; pilih SATU yang maknanya tepat
+ACTIVITY,Snorkeling,Snorkeling,1,Q142116885,Snorkeling,card game,,,,review,,kandidat hasil pencarian kata kunci; pilih SATU yang maknanya tepat
+ACTIVITY,Snorkeling,Snorkeling,2,Q2471422,snorkeling,swimming while breathing through a snorkel,,,http://dbpedia.org/resource/Snorkeling,review,,kandidat hasil pencarian kata kunci; pilih SATU yang maknanya tepat
+ACTIVITY,Snorkeling,Snorkeling,3,Q116244091,Snorkeling,2023 film directed by Emil Nava,,,,review,,kandidat hasil pencarian kata kunci; pilih SATU yang maknanya tepat
+ACTIVITY,Diving,Diving,1,Q1096878,scuba diving,underwater diving where the diver breathes from apparatus (scuba) which is completely independent of surface supply,,,http://dbpedia.org/resource/Scuba_diving,review,,kandidat hasil pencarian kata kunci; pilih SATU yang maknanya tepat
+ACTIVITY,Diving,Diving,2,Q130473794,Scuba Diving,"2022 single by Olly, Joe Viegas and Juli",,,,review,,kandidat hasil pencarian kata kunci; pilih SATU yang maknanya tepat
+ACTIVITY,Diving,Diving,3,Q179643,underwater diving,practice of descending below the water's surface to interact with the environment,,,http://dbpedia.org/resource/Underwater_diving,review,,kandidat hasil pencarian kata kunci; pilih SATU yang maknanya tepat
+ACTIVITY,HotSpringBathing,HotSpringBathing,1,Q11562930,Hot Spring Bathing Instructor,,,,,review,,kandidat hasil pencarian kata kunci; pilih SATU yang maknanya tepat
+ACTIVITY,HotSpringBathing,HotSpringBathing,2,Q88392910,Hot-spring bathing of wild monkeys in Shiga-Heights: origin and propagation of a cultural behavior,scientific article published on 01 May 2018,,,,review,,kandidat hasil pencarian kata kunci; pilih SATU yang maknanya tepat
+ACTIVITY,DolphinWatching,DolphinWatching,1,Q55970324,Dolphin-watching tour boats change bottlenose dolphin (Tursiops truncatus) behaviour,article by Rochelle Constantine et al published May 2004 in Biological Conservation,,,,review,,kandidat hasil pencarian kata kunci; pilih SATU yang maknanya tepat
+ACTIVITY,DolphinWatching,DolphinWatching,2,Q125085421,Dolphin-Watching Boats Affect Whistle Frequency Modulation in Bottlenose Dolphins,scientific article published in 2021,,,,review,,kandidat hasil pencarian kata kunci; pilih SATU yang maknanya tepat
+ACTIVITY,Camping,Camping,1,Q37492828,Camping,family name,,,,review,,kandidat hasil pencarian kata kunci; pilih SATU yang maknanya tepat
+ACTIVITY,Camping,Camping,2,Q11963050,Camping,1999 debut studio album by Sanderfinger,,,,review,,kandidat hasil pencarian kata kunci; pilih SATU yang maknanya tepat
+ACTIVITY,Camping,Camping,3,Q455550,camping,outdoor recreational activity,,,http://dbpedia.org/resource/Camping,review,,kandidat hasil pencarian kata kunci; pilih SATU yang maknanya tepat
+ACTIVITY,Rafting,Rafting,1,Q207238,rafting,recreational outdoor activity,,,http://dbpedia.org/resource/Rafting,review,,kandidat hasil pencarian kata kunci; pilih SATU yang maknanya tepat
+ACTIVITY,Rafting,Rafting,2,Q112193934,Rafting,painting by Kawabata Ryūshi,,,,review,,kandidat hasil pencarian kata kunci; pilih SATU yang maknanya tepat
+ACTIVITY,Rafting,Rafting,3,Q122823384,Rafting Frenzy,2023 video game,,,,review,,kandidat hasil pencarian kata kunci; pilih SATU yang maknanya tepat
+ACTIVITY,ATVRide,ATVRide,1,Q210988,all-terrain vehicle,light off-road vehicle,,,http://dbpedia.org/resource/All-terrain_vehicle,review,,kandidat hasil pencarian kata kunci; pilih SATU yang maknanya tepat
+ACTIVITY,ATVRide,ATVRide,2,Q117209428,ATVs and UTVs,type of product; terrain vehicle,,,,review,,kandidat hasil pencarian kata kunci; pilih SATU yang maknanya tepat
+ACTIVITY,ATVRide,ATVRide,3,Q108806370,all-terrain vehicle rider,,,,,review,,kandidat hasil pencarian kata kunci; pilih SATU yang maknanya tepat
+ACTIVITY,Swing,Swing,1,Q859221,Swing,Java GUI widget toolkit,,,http://dbpedia.org/resource/Swing_(Java),review,,kandidat hasil pencarian kata kunci; pilih SATU yang maknanya tepat
+ACTIVITY,Swing,Swing,2,Q7658538,Swing,Hong Kong musical duo,,,http://dbpedia.org/resource/Swing_(Hong_Kong_band),review,,kandidat hasil pencarian kata kunci; pilih SATU yang maknanya tepat
+ACTIVITY,Swing,Swing,3,Q37102126,Swing,family name,,,http://dbpedia.org/resource/Swing_(surname),review,,kandidat hasil pencarian kata kunci; pilih SATU yang maknanya tepat
+ACTIVITY,Cycling,Cycling,1,Q53121,cycling,"riding a bicycle (transportation, sport, exercise, recreation...)",,,http://dbpedia.org/resource/Cycling,review,,kandidat hasil pencarian kata kunci; pilih SATU yang maknanya tepat
+ACTIVITY,Cycling,Cycling,2,Q2215841,cycle sport,competitive physical activity using bicycles,,,http://dbpedia.org/resource/Cycle_sport,review,,kandidat hasil pencarian kata kunci; pilih SATU yang maknanya tepat
+ACTIVITY,Cycling,Cycling,3,Q19726567,NSN Cycling Team,cycling team,,,http://dbpedia.org/resource/NSN_Cycling_Team,review,,kandidat hasil pencarian kata kunci; pilih SATU yang maknanya tepat
+ACTIVITY,Sightseeing,Sightseeing,1,Q1542314,sightseeing,touristic watching of tourist attractions,,,,review,,kandidat hasil pencarian kata kunci; pilih SATU yang maknanya tepat
+ACTIVITY,Sightseeing,Sightseeing,2,Q114504518,Sightseeing,episode of The Mr. Men Show (S1 E49),,,,review,,kandidat hasil pencarian kata kunci; pilih SATU yang maknanya tepat
+ACTIVITY,Sightseeing,Sightseeing,3,Q78728954,Sightseeing,painting by James Rosenquist,,,,review,,kandidat hasil pencarian kata kunci; pilih SATU yang maknanya tepat
+ACTIVITY,Farmstay,Farmstay,1,Q5435563,farm stay,type of accommodation on a working farm,,,http://dbpedia.org/resource/Farm_stay,review,,kandidat hasil pencarian kata kunci; pilih SATU yang maknanya tepat
+ACTIVITY,Farmstay,Farmstay,2,Q111070164,OYO Home Luxe 39529 Spacious 3BHK Near Auroville,"OYO Home in Pondicherry, India",,,,review,,kandidat hasil pencarian kata kunci; pilih SATU yang maknanya tepat
+ACTIVITY,Farmstay,Farmstay,3,Q112018685,Farm Stay Dolinar Krainer,"hotel in Bled, Slovenia",,,,review,,kandidat hasil pencarian kata kunci; pilih SATU yang maknanya tepat
+ACTIVITY,CulturalPerformance,CulturalPerformance,1,Q184485,performing arts,art form that is performed for an audience,,,http://dbpedia.org/resource/Performing_arts,review,,kandidat hasil pencarian kata kunci; pilih SATU yang maknanya tepat
+ACTIVITY,CulturalPerformance,CulturalPerformance,2,Q104173640,performing-arts.ch,"database by the SAPA Foundation, Swiss Archive of the Performing Arts",,,,review,,kandidat hasil pencarian kata kunci; pilih SATU yang maknanya tepat
+ACTIVITY,CulturalPerformance,CulturalPerformance,3,Q112166169,performing arts,"economic activity defined by the French nomenclature of activities, rev. 2",,,,review,,kandidat hasil pencarian kata kunci; pilih SATU yang maknanya tepat

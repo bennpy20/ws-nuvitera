@@ -1,0 +1,30 @@
+# F2 (federasi: Fuseki lokal + Wikidata) - jumlah destinasi alam per kabupaten/kota (data lokal)
+# dibandingkan dengan jumlah penduduk dari Wikidata (P1082).
+# SERVICE ditaruh di tingkat atas (bukan di dalam OPTIONAL) agar Jena mengikat ?wd per baris
+# dan hanya meminta data wilayah itu ke Wikidata, bukan seluruh dunia.
+PREFIX ex:   <http://ecotourism-bali.example.org/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX owl:  <http://www.w3.org/2002/07/owl#>
+PREFIX wdt:  <http://www.wikidata.org/prop/direct/>
+
+SELECT ?wilayah ?wd ?jumlah_destinasi (MAX(?pop) AS ?populasi_maks)
+WHERE {
+  {
+    SELECT ?wilayah ?wd (COUNT(DISTINCT ?d) AS ?jumlah_destinasi)
+    WHERE {
+      VALUES ?tipe { ex:Regency ex:City }
+      ?kab a ?tipe ;
+           rdfs:label ?wilayah ;
+           owl:sameAs ?wd .
+      FILTER(STRSTARTS(STR(?wd), "http://www.wikidata.org/entity/"))
+      ?kec ex:kecamatanOf ?kab .
+      ?d ex:locatedInKecamatan ?kec .
+    }
+    GROUP BY ?wilayah ?wd
+  }
+  SERVICE <https://query.wikidata.org/sparql> {
+    ?wd wdt:P1082 ?pop .
+  }
+}
+GROUP BY ?wilayah ?wd ?jumlah_destinasi
+ORDER BY DESC(?jumlah_destinasi)

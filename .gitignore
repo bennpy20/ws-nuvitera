@@ -1,3 +1,6 @@
 __pycache__/
 *.pyc
 .venv/
+fuseki/databases/
+fuseki/run/
+logs_demo/

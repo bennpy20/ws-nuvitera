@@ -1,4 +1,4 @@
-# nlp_pipeline.py - teks mentah -> triples RDF bersih [Tahap 2: NER + Entity Resolution + Relation Extraction]
+﻿# nlp_pipeline.py - teks mentah -> triples RDF bersih [Tahap 2: NER + Entity Resolution + Relation Extraction]
 
 # Tiga mode:
 #   1) Korpus  : python nlp_pipeline.py --corpus corpus/ --csv ../data/bali_eco_filtered.csv \
@@ -23,7 +23,7 @@ from semantic_utils import (EX, Embedder, Resolver, build_kb, decide, default_th
 
 NER_LABELS = ("DESTINATION", "ACTIVITY", "REGION")
 GENERIC_LABELS = {"GPE", "LOC", "FAC", "ORG"}                    # label NER umum spaCy yang dicoba di-resolve
-GENERIC_NAMES = {"bali", "pulau bali", "indonesia", "jawa", "java", "asia"}
+GENERIC_NAMES = {"bali", "pulau bali", "indonesia", "jawa", "java", "asia", "banjir"}
 PRIORITY = {"DESTINATION": 0, "ACTIVITY": 1, "REGION": 2}
 TRIGGERS = re.compile(r"\b(menawarkan|menyediakan|tersedia|terdapat|bisa|dapat|mencoba|offers?|offering|provides?|"
                         r"available|enjoy|try|includes?|paket|package|tours?)\b", re.I)
@@ -75,7 +75,7 @@ class GazetteerNER:
 
     def run(self, text):
         out = []
-        for para in re.split(r"\n\s*\n", text):
+        for para in re.split(r"\n+", text):
             for sent in split_sentences(para):
                 ms, taken = [], []
                 for m in self.rx.finditer(sent):
@@ -118,7 +118,7 @@ class SpacyNER:
 
     def run(self, text):
         out = []
-        for para in re.split(r"\n\s*\n", text):
+        for para in re.split(r"\n+", text):
             doc = self.nlp(para.strip())
             for sent in doc.sents:
                 ms = []
@@ -245,7 +245,7 @@ def main():
     ap.add_argument("--backend", default="auto", choices=["auto", "sbert", "char"])
     ap.add_argument("--accept", type=float)
     ap.add_argument("--review", type=float)
-    ap.add_argument("--rel-threshold", type=float, default=0.40)
+    ap.add_argument("--rel-threshold", type=float, default=0.50)
     ap.add_argument("--log-dir", default="../logs")
     a = ap.parse_args()
 
@@ -306,3 +306,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+

@@ -1,6 +1,0 @@
-doc,sent,subject,predicate,object,score,decision,text
-demo,0,Pantai Pandawa,offersActivity,Snorkeling,0.399,reject,Pandawa Beach in Badung offers snorkeling and sightseeing for visitors.
-demo,0,Pantai Pandawa,offersActivity,Sightseeing,0.399,reject,Pandawa Beach in Badung offers snorkeling and sightseeing for visitors.
-demo,1,Belimbing Rice Terraces,offersActivity,Swing,0.392,reject,Tegalalang Rice Terraces juga menawarkan bali swing dan quad bike.
-demo,1,Belimbing Rice Terraces,offersActivity,ATVRide,0.392,reject,Tegalalang Rice Terraces juga menawarkan bali swing dan quad bike.
-demo,2,Pantai Kuta,offersActivity,ATVRide,0.069,negated,Tidak ada aktivitas ATV di Pantai Kuta karena dilarang.

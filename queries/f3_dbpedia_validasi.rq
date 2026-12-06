@@ -1,0 +1,32 @@
+# F3 (federasi: Fuseki lokal + DBpedia) - validasi silang tautan owl:sameAs.
+# Untuk 5 destinasi terpopuler yang bertaut ke DBpedia DAN Wikidata, ambil label bahasa Inggris dari DBpedia
+# dan QID Wikidata menurut DBpedia, lalu bandingkan dengan QID di graf lokal.
+PREFIX ex:   <http://ecotourism-bali.example.org/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX owl:  <http://www.w3.org/2002/07/owl#>
+
+SELECT ?nama ?ulasan ?dbr ?label_dbpedia ?wd_lokal ?wd_menurut_dbpedia
+WHERE {
+  {
+    SELECT ?d ?nama ?ulasan ?dbr ?wd_lokal
+    WHERE {
+      ?d ex:destinationId ?id ;
+         rdfs:label ?nama ;
+         ex:ratingCount ?ulasan ;
+         owl:sameAs ?dbr , ?wd_lokal .
+      FILTER(STRSTARTS(STR(?dbr), "http://dbpedia.org/resource/"))
+      FILTER(STRSTARTS(STR(?wd_lokal), "http://www.wikidata.org/entity/"))
+    }
+    ORDER BY DESC(?ulasan)
+    LIMIT 5
+  }
+  SERVICE <https://dbpedia.org/sparql> {
+    ?dbr rdfs:label ?label_dbpedia .
+    FILTER(LANG(?label_dbpedia) = "en")
+    OPTIONAL {
+      ?dbr owl:sameAs ?wd_menurut_dbpedia .
+      FILTER(STRSTARTS(STR(?wd_menurut_dbpedia), "http://www.wikidata.org/entity/"))
+    }
+  }
+}
+ORDER BY DESC(?ulasan)

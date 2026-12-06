@@ -1,0 +1,6 @@
+# L2 (lokal) - daftar pemetaan owl:sameAs (entitas lokal -> Wikidata / DBpedia)
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX owl:  <http://www.w3.org/2002/07/owl#>
+SELECT ?nama ?tautan
+WHERE { ?s rdfs:label ?nama ; owl:sameAs ?tautan . }
+ORDER BY ?nama ?tautan

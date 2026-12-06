@@ -1,0 +1,45 @@
+# =============================================================================
+#  config.ttl - Konfigurasi Apache Jena Fuseki (Tahap 3)
+#  Capstone Web Semantik (IN264) - Topik 9: Eco-Tourism Bali
+#
+#  Jalankan dari folder ini:   fuseki-server --config=config.ttl
+#  Titik akhir (endpoint) dataset "ecotourism":
+#     http://localhost:3030/ecotourism/sparql   (kueri SPARQL, termasuk SERVICE federasi)
+#     http://localhost:3030/ecotourism/update   (SPARQL Update)
+#     http://localhost:3030/ecotourism/data     (Graph Store Protocol, baca-tulis)
+# =============================================================================
+
+@prefix :        <#> .
+@prefix fuseki:  <http://jena.apache.org/fuseki#> .
+@prefix rdf:     <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix ja:      <http://jena.hpl.hp.com/2005/11/Assembler#> .
+@prefix tdb2:    <http://jena.apache.org/2016/tdb#> .
+
+# ---- Pengaturan server ------------------------------------------------------
+# Federated Query: SERVICE ke endpoint luar (Wikidata/DBpedia) diizinkan.
+# Catatan: nama lama "arq:serviceAllowed" (di petunjuk capstone) sudah digantikan oleh
+# "arq:httpServiceAllowed" sejak Apache Jena 4.3.0 (nilai bawaan: true). Dituliskan eksplisit di sini.
+[] rdf:type fuseki:Server ;
+   ja:context [ ja:cxtName "arq:httpServiceAllowed" ; ja:cxtValue "true" ] ,
+              [ ja:cxtName "arq:httpServiceSendMode" ; ja:cxtValue "POST" ] ;
+   fuseki:services ( :ecotourism ) .
+
+# ---- Layanan (service) ------------------------------------------------------
+:ecotourism rdf:type fuseki:Service ;
+    fuseki:name "ecotourism" ;
+    fuseki:endpoint [ fuseki:operation fuseki:query  ; fuseki:name "sparql" ] ;
+    fuseki:endpoint [ fuseki:operation fuseki:query  ; fuseki:name "query" ] ;
+    fuseki:endpoint [ fuseki:operation fuseki:update ; fuseki:name "update" ] ;
+    fuseki:endpoint [ fuseki:operation fuseki:gsp-rw ; fuseki:name "data" ] ;
+    fuseki:endpoint [ fuseki:operation fuseki:upload ; fuseki:name "upload" ] ;
+    fuseki:dataset :dataset .
+
+# ---- Dataset persisten (TDB2) -----------------------------------------------
+# unionDefaultGraph: graf bawaan = gabungan semua graf bernama (T-Box + A-Box + tautan),
+# sehingga kueri tidak perlu klausa GRAPH.
+:dataset rdf:type tdb2:DatasetTDB2 ;
+    tdb2:location "databases/ecotourism" ;
+    tdb2:unionDefaultGraph true ;
+    # Batas waktu kueri: 120 dtk sampai hasil pertama, 300 dtk total (kueri federasi bisa lambat).
+    ja:context [ ja:cxtName "arq:queryTimeout" ; ja:cxtValue "120000,300000" ] .

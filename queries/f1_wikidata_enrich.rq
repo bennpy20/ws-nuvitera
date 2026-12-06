@@ -1,0 +1,30 @@
+# F1 (federasi: Fuseki lokal + Wikidata) - memperkaya 10 destinasi terpopuler yang bertaut owl:sameAs
+# dengan label, jenis, dan gambar dari Wikidata secara real-time.
+# Subkueri membatasi baris lokal DULU, karena Jena mengirim satu permintaan remote per baris lokal.
+PREFIX ex:   <http://ecotourism-bali.example.org/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX owl:  <http://www.w3.org/2002/07/owl#>
+PREFIX wdt:  <http://www.wikidata.org/prop/direct/>
+
+SELECT ?nama ?ulasan ?wd ?label_wikidata ?jenis ?gambar
+WHERE {
+  {
+    SELECT ?d ?nama ?ulasan ?wd
+    WHERE {
+      ?d ex:destinationId ?id ;
+         rdfs:label ?nama ;
+         ex:ratingCount ?ulasan ;
+         owl:sameAs ?wd .
+      FILTER(STRSTARTS(STR(?wd), "http://www.wikidata.org/entity/"))
+    }
+    ORDER BY DESC(?ulasan)
+    LIMIT 10
+  }
+  SERVICE <https://query.wikidata.org/sparql> {
+    ?wd rdfs:label ?label_wikidata .
+    FILTER(LANG(?label_wikidata) = "en")
+    OPTIONAL { ?wd wdt:P31 ?kelas . ?kelas rdfs:label ?jenis . FILTER(LANG(?jenis) = "en") }
+    OPTIONAL { ?wd wdt:P18 ?gambar . }
+  }
+}
+ORDER BY DESC(?ulasan)

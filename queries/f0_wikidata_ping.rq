@@ -1,0 +1,10 @@
+# F0 (federasi) - tes konektivitas ke Wikidata: seharusnya mengembalikan satu label bahasa Inggris
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX wd:   <http://www.wikidata.org/entity/>
+SELECT ?label
+WHERE {
+  SERVICE <https://query.wikidata.org/sparql> {
+    wd:Q146 rdfs:label ?label .
+    FILTER(LANG(?label) = "en")
+  }
+}

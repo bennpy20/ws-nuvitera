@@ -1,0 +1,116 @@
+@prefix exd: <http://ecotourism-bali.example.org/resource/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+
+exd:BL0101028 owl:sameAs <http://www.wikidata.org/entity/Q25326485> .
+
+exd:BL0101054 owl:sameAs <http://www.wikidata.org/entity/Q1789991> .
+
+exd:BL0202001 owl:sameAs <http://dbpedia.org/resource/Pandawa_Beach>,
+        <http://www.wikidata.org/entity/Q19746970> .
+
+exd:BL0202004 owl:sameAs <http://www.wikidata.org/entity/Q136117567> .
+
+exd:BL0202005 owl:sameAs <http://www.wikidata.org/entity/Q124394607> .
+
+exd:BL0202050 owl:sameAs <http://www.wikidata.org/entity/Q7475907> .
+
+exd:BL0205007 owl:sameAs <http://www.wikidata.org/entity/Q83528895> .
+
+exd:BL0206038 owl:sameAs <http://www.wikidata.org/entity/Q125420231> .
+
+exd:BL0301022 owl:sameAs <http://www.wikidata.org/entity/Q125471816> .
+
+exd:BL0301036 owl:sameAs <http://www.wikidata.org/entity/Q113010681> .
+
+exd:BL0301044 owl:sameAs <http://dbpedia.org/resource/Tegenungan_Waterfall>,
+        <http://www.wikidata.org/entity/Q25462922> .
+
+exd:BL0302015 owl:sameAs <http://www.wikidata.org/entity/Q136101419> .
+
+exd:BL0302020 owl:sameAs <http://www.wikidata.org/entity/Q124343186> .
+
+exd:BL0402008 owl:sameAs <http://www.wikidata.org/entity/Q124347585> .
+
+exd:BL0402009 owl:sameAs <http://www.wikidata.org/entity/Q124347575> .
+
+exd:BL0501002 owl:sameAs <http://dbpedia.org/resource/Gitgit_Waterfall>,
+        <http://www.wikidata.org/entity/Q37648> .
+
+exd:BL0501005 owl:sameAs <http://www.wikidata.org/entity/Q56392780> .
+
+exd:BL0501017 owl:sameAs <http://www.wikidata.org/entity/Q125509363> .
+
+exd:BL0502013 owl:sameAs <http://www.wikidata.org/entity/Q122203119> .
+
+exd:BL0502027 owl:sameAs <http://www.wikidata.org/entity/Q123239394> .
+
+exd:BL0502033 owl:sameAs <http://dbpedia.org/resource/Lovina_Beach>,
+        <http://www.wikidata.org/entity/Q1872519> .
+
+exd:BL0503002 owl:sameAs <http://www.wikidata.org/entity/Q110660812> .
+
+exd:BL0503009 owl:sameAs <http://dbpedia.org/resource/Lake_Tamblingan>,
+        <http://www.wikidata.org/entity/Q17999895> .
+
+exd:BL0503012 owl:sameAs <http://www.wikidata.org/entity/Q122202516> .
+
+exd:BL0503031 owl:sameAs <http://www.wikidata.org/entity/Q122947425> .
+
+exd:BL0506002 owl:sameAs <http://www.wikidata.org/entity/Q124343196> .
+
+exd:BL0508018 owl:sameAs <http://www.wikidata.org/entity/Q122202936> .
+
+exd:BL0601003 owl:sameAs <http://www.wikidata.org/entity/Q123511543> .
+
+exd:BL0602008 owl:sameAs <http://www.wikidata.org/entity/Q25017813> .
+
+exd:BL0704011 owl:sameAs <http://www.wikidata.org/entity/Q123511638> .
+
+exd:BL0704035 owl:sameAs <http://www.wikidata.org/entity/Q123511515> .
+
+exd:BL0704045 owl:sameAs <http://www.wikidata.org/entity/Q124345952> .
+
+exd:BL0801023 owl:sameAs <http://www.wikidata.org/entity/Q124347551> .
+
+exd:BL0801039 owl:sameAs <http://www.wikidata.org/entity/Q124347512> .
+
+exd:BL0801044 owl:sameAs <http://www.wikidata.org/entity/Q116266108> .
+
+exd:BL0802013 owl:sameAs <http://www.wikidata.org/entity/Q25293608> .
+
+exd:BL0804005 owl:sameAs <http://www.wikidata.org/entity/Q25296812> .
+
+exd:BL0806003 owl:sameAs <http://www.wikidata.org/entity/Q25020563> .
+
+exd:BL0902001 owl:sameAs <http://www.wikidata.org/entity/Q24959434> .
+
+exd:Kab_Badung owl:sameAs <http://dbpedia.org/resource/Badung_Regency>,
+        <http://www.wikidata.org/entity/Q11482> .
+
+exd:Kab_Bangli owl:sameAs <http://dbpedia.org/resource/Bangli_Regency>,
+        <http://www.wikidata.org/entity/Q11491> .
+
+exd:Kab_Buleleng owl:sameAs <http://dbpedia.org/resource/Buleleng_Regency>,
+        <http://www.wikidata.org/entity/Q11495> .
+
+exd:Kab_Gianyar owl:sameAs <http://dbpedia.org/resource/Gianyar_Regency>,
+        <http://www.wikidata.org/entity/Q11496> .
+
+exd:Kab_Jembrana owl:sameAs <http://dbpedia.org/resource/Jembrana_Regency>,
+        <http://www.wikidata.org/entity/Q11499> .
+
+exd:Kab_Karangasem owl:sameAs <http://dbpedia.org/resource/Karangasem_Regency>,
+        <http://www.wikidata.org/entity/Q11501> .
+
+exd:Kab_Klungkung owl:sameAs <http://dbpedia.org/resource/Klungkung_Regency>,
+        <http://www.wikidata.org/entity/Q11503> .
+
+exd:Kab_Tabanan owl:sameAs <http://dbpedia.org/resource/Tabanan_Regency>,
+        <http://www.wikidata.org/entity/Q11505> .
+
+exd:Kota_Denpasar owl:sameAs <http://dbpedia.org/resource/Denpasar>,
+        <http://www.wikidata.org/entity/Q11506> .
+
+exd:Provinsi_Bali owl:sameAs <http://dbpedia.org/resource/Bali>,
+        <http://www.wikidata.org/entity/Q3125978> .
+

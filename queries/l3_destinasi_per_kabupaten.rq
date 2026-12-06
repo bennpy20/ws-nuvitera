@@ -1,0 +1,10 @@
+# L3 (lokal, tanpa reasoning) - jumlah destinasi per kabupaten/kota lewat property path
+PREFIX ex:   <http://ecotourism-bali.example.org/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?kabupaten (COUNT(DISTINCT ?d) AS ?jumlah_destinasi)
+WHERE {
+  ?d ex:locatedInKecamatan/ex:kecamatanOf ?kab .
+  ?kab rdfs:label ?kabupaten .
+}
+GROUP BY ?kabupaten
+ORDER BY DESC(?jumlah_destinasi)

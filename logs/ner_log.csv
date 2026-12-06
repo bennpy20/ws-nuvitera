@@ -1,71 +1,49 @@
 doc,sent,mention,label,source
-contoh_uji,0,Tegallalang Rice Terrace,DESTINATION,EntityRuler
-contoh_uji,0,ayunan,ACTIVITY,EntityRuler
-contoh_uji,0,ATV,ACTIVITY,EntityRuler
-contoh_uji,3,quad bike,ACTIVITY,EntityRuler
-contoh_uji,3,jeep tour,ACTIVITY,EntityRuler
-contoh_uji,3,Gunung Batur,DESTINATION,EntityRuler
-contoh_uji,3,Bangli,REGION,EntityRuler
-contoh_uji,4,Pandawa Beach,DESTINATION,EntityRuler
-contoh_uji,4,Badung,REGION,EntityRuler
-contoh_uji,4,snorkeling,ACTIVITY,EntityRuler
-contoh_uji,4,sightseeing,ACTIVITY,EntityRuler
-contoh_uji,5,Air Terjun Tegenungan,DESTINATION,EntityRuler
-contoh_uji,5,ATV,ACTIVITY,EntityRuler
-contoh_uji,5,Pantai Kuta,DESTINATION,EntityRuler
-contoh_uji,5,lumba lumba,ACTIVITY,EntityRuler
-contoh_uji,5,Pantai Lovina,DESTINATION,EntityRuler
-contoh_uji,6,Sekumpul Waterfall,DESTINATION,EntityRuler
-contoh_uji,6,trekking,ACTIVITY,EntityRuler
-contoh_uji,6,Buleleng,REGION,EntityRuler
-contoh_uji,7,berendam,ACTIVITY,EntityRuler
-contoh_uji,7,Pemandian Air Panas Banjar,DESTINATION,EntityRuler
-contoh_uji,7,Buleleng,REGION,EntityRuler
-contoh_uji,9,Sacred Monkey Forest,DESTINATION,EntityRuler
-contoh_uji,9,Ubud,REGION,EntityRuler
 K01,0,Bali,CANDIDATE,transformer:GPE
 K01,1,Bali,CANDIDATE,transformer:GPE
 K02,0,Banjir,CANDIDATE,transformer:GPE
 K02,0,Denpasar,REGION,EntityRuler
-K02,2,Bali,CANDIDATE,transformer:GPE
+K02,1,Bali,CANDIDATE,transformer:GPE
 K03,0,Bali,CANDIDATE,transformer:GPE
-K03,2,Bali,CANDIDATE,transformer:GPE
 K04,0,Bali,CANDIDATE,transformer:GPE
 K05,0,ayunan,ACTIVITY,EntityRuler
 K05,0,Tegallalang Rice Terrace,DESTINATION,EntityRuler
 K05,0,pemandangan,ACTIVITY,EntityRuler
 K05,0,panorama,ACTIVITY,EntityRuler
-K05,2,Tegallalang,REGION,EntityRuler
-K05,4,ayunan,ACTIVITY,EntityRuler
-K05,5,Bali,CANDIDATE,transformer:GPE
-K05,7,Transnational Institute,CANDIDATE,transformer:ORG
+K05,1,Tegallalang,REGION,EntityRuler
+K05,2,ayunan,ACTIVITY,EntityRuler
+K05,4,laporan Transnational Institute,CANDIDATE,transformer:ORG
 K05,7,Bali,CANDIDATE,transformer:GPE
-K05,9,Bali,CANDIDATE,transformer:GPE
-K06,2,Tegallalang Rice Terrace,DESTINATION,EntityRuler
-K07,0,UU Nomor,CANDIDATE,transformer:ORG
-K09,0,Bali,CANDIDATE,transformer:GPE
+K06,1,Tegallalang Rice Terrace,DESTINATION,EntityRuler
+K09,0,Bali diatur,CANDIDATE,transformer:GPE
 K09,0,Bali,CANDIDATE,transformer:GPE
 K10,0,Peraturan Gubernur,CANDIDATE,transformer:ORG
 K11,0,Peraturan Gubernur,CANDIDATE,transformer:ORG
 K11,0,Peraturan Gubernur,CANDIDATE,transformer:ORG
-K12,2,Bali,CANDIDATE,transformer:GPE
-K12,2,Lombok,CANDIDATE,transformer:GPE
+K12,1,bahwa Bali,CANDIDATE,transformer:GPE
+K12,1,Lombok,CANDIDATE,transformer:GPE
 K14,0,Bali,CANDIDATE,transformer:GPE
 K14,1,Penta-Helix,CANDIDATE,transformer:ORG
 K14,3,SEM-PLS,CANDIDATE,transformer:ORG
 K14,3,Penta-Helix,CANDIDATE,transformer:ORG
 K15,0,ATV,ACTIVITY,EntityRuler
-K15,2,Tegallalang Rice Terrace,DESTINATION,EntityRuler
-K15,4,ayunan,ACTIVITY,EntityRuler
-K15,6,antar-jemput hotel,CANDIDATE,transformer:ORG
+K15,0,jalan berlumpur,CANDIDATE,transformer:GPE
+K15,1,Tegallalang Rice Terrace,DESTINATION,EntityRuler
+K15,2,pilihan satu,CANDIDATE,transformer:GPE
+K15,2,ayunan,ACTIVITY,EntityRuler
+K15,2,perahu lagoon,CANDIDATE,transformer:GPE
+K15,3,Paket ini sudah,CANDIDATE,transformer:GPE
+K15,3,makan siang,CANDIDATE,transformer:GPE
+K15,3,antar-jemput hotel,CANDIDATE,transformer:ORG
+K15,3,pribadi,CANDIDATE,transformer:GPE
 K16,0,Tegallalang,REGION,EntityRuler
 K16,0,Kabupaten Gianyar,REGION,EntityRuler
-K16,2,ayunan,ACTIVITY,EntityRuler
-K16,2,Tegallalang Rice Terrace,DESTINATION,EntityRuler
-K16,2,pemandangan,ACTIVITY,EntityRuler
-K16,3,ATV,ACTIVITY,EntityRuler
-K16,3,Ubud,REGION,EntityRuler
-K16,3,Pura Tirta Empul,CANDIDATE,transformer:FAC
+K16,1,ayunan,ACTIVITY,EntityRuler
+K16,1,Tegallalang Rice Terrace,DESTINATION,EntityRuler
+K16,1,pemandangan,ACTIVITY,EntityRuler
+K16,2,ATV,ACTIVITY,EntityRuler
+K16,2,Ubud,REGION,EntityRuler
+K16,2,Pura Tirta Empul,CANDIDATE,transformer:GPE
 K17,0,Top Bali Day Tours,CANDIDATE,transformer:ORG
 K17,0,Bali,CANDIDATE,transformer:GPE
 K17,1,ATV,ACTIVITY,EntityRuler

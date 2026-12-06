@@ -1,0 +1,5 @@
+# L1 (lokal) - jumlah triples per graf: bukti T-Box, A-Box, dan tautan sudah terunggah
+SELECT ?graph (COUNT(*) AS ?triples)
+WHERE { GRAPH ?graph { ?s ?p ?o } }
+GROUP BY ?graph
+ORDER BY ?graph

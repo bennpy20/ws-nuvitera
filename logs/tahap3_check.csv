@@ -1,0 +1,8 @@
+﻿kueri,jenis,status,baris,detik,galat
+f0_wikidata_ping.rq,federasi,OK,1,0.86,
+f1_wikidata_enrich.rq,federasi,OK,10,44.0,
+f2_wilayah_populasi.rq,federasi,OK,9,14.19,
+f3_dbpedia_validasi.rq,federasi,ERROR,0,0.0,HTTP 502: POST https://dbpedia.org/sparql
+l1_graph_counts.rq,lokal,OK,3,0.08,
+l2_sameas_list.rq,lokal,OK,64,0.05,
+l3_destinasi_per_kabupaten.rq,lokal,OK,9,0.06,
